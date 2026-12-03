@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { loadSvg } from '../lib/svgLoader';
+import { PRODUCT_ID_MAP } from '../config';
 
 /**
  * Renders one catalogue page as an inline, live SVG (never rasterised).
@@ -115,8 +116,11 @@ export default function SvgPage({
       e.stopPropagation();
       const rawId = videoBtn.getAttribute('data-group-id') || videoBtn.id || '';
       const slug = rawId.replace(/^button-/, '');
+      const resolvedSlug = resolveAssetSlug(slug);
+      const productId = PRODUCT_ID_MAP[resolvedSlug] || PRODUCT_ID_MAP[slug] || null;
       window.openVideoPopup?.({
-        title: slugToTitle(slug),
+        productId,
+        title: slugToTitle(resolvedSlug),
       });
       return;
     }

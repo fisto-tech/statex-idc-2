@@ -30,21 +30,24 @@ try {
             ");
             $stmt->execute([$productId]);
         } else {
-            // Match exact or flexible name (prioritize exact match)
+            // Match exact, flexible, or punctuation-normalized name
+            $normalizedInput = strtolower(preg_replace('/[^a-zA-Z0-9]/', '', $productName));
             $stmt = $pdo->prepare("
                 SELECT p.id, p.product_name, p.description, p.category_id, c.category_name 
                 FROM products p 
                 INNER JOIN categories c ON p.category_id = c.id 
-                WHERE p.product_name = ? OR p.product_name LIKE ?
+                WHERE p.product_name = ?
+                   OR p.product_name LIKE ?
+                   OR LOWER(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(p.product_name, ' ', ''), '-', ''), ',', ''), '/', ''), '(', ''), ')', '')) = ?
                 ORDER BY (p.product_name = ?) DESC, p.id ASC
                 LIMIT 1
             ");
-            $stmt->execute([$productName, '%' . $productName . '%', $productName]);
+            $stmt->execute([$productName, '%' . $productName . '%', $normalizedInput, $productName]);
         }
 
         $product = $stmt->fetch();
         if (!$product) {
-            jsonResponse(['success' => false, 'message' => 'Product not found.'], 404);
+            jsonResponse(['success' => false, 'product' => null, 'message' => 'Product not found.'], 200);
         }
 
         // Fetch video media

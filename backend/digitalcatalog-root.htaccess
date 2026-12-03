@@ -1,0 +1,11 @@
+# Place this file at /DigitalCatalog/.htaccess in WP File Manager
+RewriteEngine On
+
+# Clean shareable media URLs:
+#   statex.com/DigitalCatalog/media/video/12  -> backend/api/stream-media.php?id=12&type=video
+#   statex.com/DigitalCatalog/media/pdf/12    -> backend/api/stream-media.php?id=12&type=pdf
+RewriteRule ^media/(video|pdf)/([0-9]+)/?$ backend/api/stream-media.php?type=$1&id=$2 [L,QSA,NC]
+
+# Clean product media JSON endpoint:
+#   statex.com/DigitalCatalog/products/12     -> backend/api/public-product-media.php?product_id=12
+RewriteRule ^products/([0-9]+)/?$ backend/api/public-product-media.php?product_id=$1 [L,QSA,NC]

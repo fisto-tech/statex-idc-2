@@ -1,6 +1,11 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
 
-export default function VideoPopupModal({ open, onClose, videoUrl, title }) {
+const API_BASE = (import.meta.env.VITE_API_BASE_URL || 'http://localhost:8000').replace(/\/+$/, '');
+
+export default function VideoPopupModal({ open, onClose, videoUrl, title, productId }) {
+  const [fetchedUrl, setFetchedUrl] = useState(null);
+  const [loading, setLoading] = useState(false);
+
   useEffect(() => {
     if (!open) return;
     const onKey = (e) => {
@@ -10,7 +15,55 @@ export default function VideoPopupModal({ open, onClose, videoUrl, title }) {
     return () => window.removeEventListener('keydown', onKey);
   }, [open, onClose]);
 
+  useEffect(() => {
+    if (!open) {
+      setFetchedUrl(null);
+      setLoading(false);
+      return;
+    }
+    if (videoUrl || (!productId && !title)) {
+      setFetchedUrl(null);
+      setLoading(false);
+      return;
+    }
+
+    let cancelled = false;
+    setLoading(true);
+    setFetchedUrl(null);
+
+    const query = productId
+      ? `product_id=${encodeURIComponent(productId)}`
+      : `name=${encodeURIComponent(title)}`;
+
+    fetch(`${API_BASE}/api/public-product-media.php?${query}`)
+      .then((res) => res.json())
+      .then((data) => {
+        if (cancelled) return;
+        const filePath = data?.success ? data?.product?.video?.file_path : null;
+        if (filePath) {
+          const resolved = /^https?:\/\//i.test(filePath)
+            ? filePath
+            : `${API_BASE}/${filePath.replace(/^\/+/, '')}`;
+          setFetchedUrl(resolved);
+        } else {
+          setFetchedUrl(null);
+        }
+      })
+      .catch(() => {
+        if (!cancelled) setFetchedUrl(null);
+      })
+      .finally(() => {
+        if (!cancelled) setLoading(false);
+      });
+
+    return () => {
+      cancelled = true;
+    };
+  }, [open, title, productId, videoUrl]);
+
   if (!open) return null;
+
+  const activeVideoUrl = videoUrl || fetchedUrl;
 
   return (
     <div
@@ -35,9 +88,13 @@ export default function VideoPopupModal({ open, onClose, videoUrl, title }) {
       </button>
 
       <div className="video-modal__frame">
-        {videoUrl ? (
+        {loading ? (
+          <div className="video-modal__empty">
+            <h3>Loading Video...</h3>
+          </div>
+        ) : activeVideoUrl ? (
           <video
-            src={videoUrl}
+            src={activeVideoUrl}
             controls
             autoPlay
             playsInline

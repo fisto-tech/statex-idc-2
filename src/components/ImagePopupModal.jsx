@@ -32,7 +32,10 @@ export default function ImagePopupModal({
       else if (e.key === '0') setZoom(1);
     };
     window.addEventListener('keydown', onKey);
-    return () => window.removeEventListener('keydown', onKey);
+    const images = Array.isArray(svgSrc) ? svgSrc.filter(Boolean) : svgSrc ? [svgSrc] : [];
+  const isMultiImage = images.length > 1;
+
+  return () => window.removeEventListener('keydown', onKey);
   }, [open, onClose]);
 
   if (!open) return null;
@@ -52,6 +55,9 @@ export default function ImagePopupModal({
     a.click();
     a.remove();
   };
+
+  const images = Array.isArray(svgSrc) ? svgSrc.filter(Boolean) : svgSrc ? [svgSrc] : [];
+  const isMultiImage = images.length > 1;
 
   return (
     <div
@@ -77,27 +83,38 @@ export default function ImagePopupModal({
 
       <div
         className="image-modal__stage"
+        style={isMultiImage ? { alignItems: 'flex-start', overflowY: 'auto', paddingTop: '24px', paddingBottom: '96px' } : undefined}
         onClick={(e) => {
           if (e.target === e.currentTarget) onClose();
         }}
       >
         <div
           className="image-modal__canvas"
-          style={{ transform: `scale(${zoom})` }}
+          style={{
+            transform: `scale(${zoom})`,
+            ...(isMultiImage ? { display: 'flex', flexDirection: 'column', gap: '16px', alignItems: 'center', transformOrigin: 'top center' } : {}),
+          }}
         >
           {loading && (
             <div className="image-modal__spinner" aria-label="Loading image">
               <div className="image-modal__spinner-ring" />
             </div>
           )}
-          <img
-            src={svgSrc}
-            alt={title || 'Product specification'}
-            className={`image-modal__img ${loading ? 'is-loading' : ''}`}
-            onLoad={() => setLoading(false)}
-            onError={() => setLoading(false)}
-            draggable={false}
-          />
+          {images.map((src, idx) => (
+            <img
+              key={src + idx}
+              src={src}
+              alt={`${title || 'Product specification'}${isMultiImage ? ` (${idx + 1}/${images.length})` : ''}`}
+              className={`image-modal__img ${loading ? 'is-loading' : ''}`}
+              onLoad={() => {
+                if (idx === 0) setLoading(false);
+              }}
+              onError={() => {
+                if (idx === 0) setLoading(false);
+              }}
+              draggable={false}
+            />
+          ))}
         </div>
       </div>
 
