@@ -1,13 +1,8 @@
 {
   "rewrites": [
     {
-      "source": "/Digital_Catalogue/(.*)",
-      "destination": "/Digital_Catalogue/index.html"
-    },
-    {
       "source": "/(.*)",
       "destination": "/index.html"
     }
   ]
 }
-
