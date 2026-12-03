@@ -91,59 +91,52 @@ export default function ShareModal({ open, onClose, url, title, description, toa
     setTimeout(() => setCopied(false), 2200);
   };
 
-  return (
-    <Modal
-      open={open}
-      onClose={onClose}
-      title="Share this catalogue"
-      subtitle="Anyone with the link gets the full flipbook"
-      labelId="share-title"
-    >
-      <div className="share-link">
-        <input
-          readOnly
-          value={pageUrl}
-          aria-label="Catalogue link"
-          onFocus={(e) => e.target.select()}
-        />
-        <button className="btn-primary" onClick={copy}>
-          <span style={{ display: 'inline-flex', alignItems: 'center', gap: 7 }}>
-            {copied ? <IconCheck width={15} height={15} /> : <IconCopy width={15} height={15} />}
-            {copied ? 'Copied' : 'Copy link'}
-          </span>
-        </button>
-      </div>
+  if (!open) return null;
 
-      <div className="share-sub">Share to</div>
-      <div className="socials">
-        {links.map(({ key, label, cls, Icon, href }) => (
+  return (
+    <div
+      className="ui-share-box show-ui-share-box"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Share this catalogue"
+      onClick={(e) => {
+        if (e.target === e.currentTarget) onClose();
+      }}
+    >
+      <button
+        type="button"
+        className="ui-share-close"
+        onClick={onClose}
+        aria-label="Close share"
+        title="Close"
+      >
+        ×
+      </button>
+
+      <div className="ui-share-options">
+        {links.map(({ key, label, Icon, href }) => (
           <a
             key={key}
-            className={`social ${cls}`}
+            className="ui-icon"
             href={href}
             target={key === 'em' ? undefined : '_blank'}
-            rel="noopener noreferrer"
-            onClick={() => toast?.(`Opening ${label}…`)}
+            rel={key === 'em' ? undefined : 'noopener noreferrer'}
+            title={`Share via ${label}`}
+            aria-label={`Share via ${label}`}
           >
-            <Icon />
-            {label}
+            <Icon width={32} height={32} />
           </a>
         ))}
+        <button
+          type="button"
+          className="ui-icon"
+          onClick={copy}
+          title={copied ? 'Copied!' : 'Copy link'}
+          aria-label={copied ? 'Copied!' : 'Copy link'}
+        >
+          {copied ? <IconCheck width={30} height={30} /> : <IconCopy width={30} height={30} />}
+        </button>
       </div>
-
-      {typeof navigator !== 'undefined' && navigator.share && (
-        <div style={{ padding: '10px 22px 0' }}>
-          <button
-            className="btn-primary btn-primary--ghost"
-            style={{ width: '100%' }}
-            onClick={() => navigator.share({ title, text, url: pageUrl }).catch(() => {})}
-          >
-            More options…
-          </button>
-        </div>
-      )}
-
-      <div className="modal__foot">{text}</div>
-    </Modal>
+    </div>
   );
 }

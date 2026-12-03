@@ -43,12 +43,12 @@ async function optimizeSvg(svgText) {
     const webpBuf = await sharp(inputBuf)
       .rotate()
       .resize({
-        width: 1600,
-        height: 2260,
+        width: 1200,
+        height: 1700,
         fit: 'inside',
         withoutEnlargement: true,
       })
-      .webp({ quality: 86, effort: 4 })
+      .webp({ quality: 75, effort: 4 })
       .toBuffer();
 
     result += `data:image/webp;base64,${webpBuf.toString('base64')}`;

@@ -19,8 +19,6 @@ export default function SvgPage({
   revealTrigger = 0,
 }) {
   const hostRef = useRef(null);
-  const [revealing, setRevealing] = useState(false);
-  const [preReveal, setPreReveal] = useState(false);
 
   useEffect(() => {
     let cancelled = false;
@@ -53,27 +51,6 @@ export default function SvgPage({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [src]);
 
-  useEffect(() => {
-    if (!reveal) {
-      setPreReveal(false);
-      setRevealing(false);
-      return;
-    }
-    setPreReveal(true);
-    setRevealing(false);
-    const raf = requestAnimationFrame(() => {
-      setPreReveal(false);
-      setRevealing(true);
-    });
-    const timer = setTimeout(() => {
-      setRevealing(false);
-    }, 1350);
-    return () => {
-      cancelAnimationFrame(raf);
-      clearTimeout(timer);
-    };
-  }, [src, reveal, revealTrigger]);
-
   const handleClick = (e) => {
     const popupTarget = e.target.closest('[data-popup]');
     if (popupTarget) {
@@ -93,9 +70,7 @@ export default function SvgPage({
   return (
     <div
       ref={hostRef}
-      className={`page-svg ${pendingReveal || preReveal ? 'page-svg--pending' : ''} ${
-        revealing ? 'page-svg--reveal' : ''
-      } ${className}`}
+      className={`page-svg ${className}`}
       style={style}
       onClick={handleClick}
       role="img"

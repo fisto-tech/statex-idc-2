@@ -1,27 +1,453 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link
-      rel="icon"
-      type="image/svg+xml"
-      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231e88e5' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 6.5C10.4 5.2 8.3 4.6 5 4.6v13c3.3 0 5.4.6 7 1.9 1.6-1.3 3.7-1.9 7-1.9v-13c-3.3 0-5.4.6-7 1.9Z'/%3E%3Cpath d='M12 6.5v13'/%3E%3C/svg%3E"
-    />
-    <title>Atlas — Azure Series Digital Catalogue</title>
+    <link rel="icon" type="image/png" href="/logo.png" />
+    <title>Statex Engineering â€” Digital Catalogue</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Nosifer&family=Outfit:wght@300;400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600;700;800&family=Nosifer&family=Oleo+Script:wght@400;700&family=Open+Sans+Condensed:wght@300;700&family=Outfit:wght@300;400;500;600;700&display=swap"
       rel="stylesheet"
     />
     <meta
       name="description"
-      content="Interactive vector SVG flipbook digital catalogue with group-hover scaling, responsive spreads, zoom, autoplay, table of contents, and social sharing."
+      content="Explore Statex Engineering Pvt. Ltd.'s interactive Digital Catalogue featuring precision textile testing instruments, cotton & yarn testing systems, automation, and bio-tech equipment."
     />
+    <meta
+      name="keywords"
+      content="Statex Engineering, Statex Digital Catalogue, textile testing instruments, cotton testing, HVI, MVI, yarn testing, evenness tester, tensile strength, spinning automation, bio-tech equipment, Coimbatore"
+    />
+    <meta property="og:title" content="Statex Engineering â€” Digital Catalogue" />
+    <meta
+      property="og:description"
+      content="Interactive digital product catalogue for Statex Engineering Pvt. Ltd. â€” textile testing instruments, cotton & yarn testing, automation, and bio-tech solutions."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/logo.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Statex Engineering â€” Digital Catalogue" />
+    <meta
+      name="twitter:description"
+      content="Interactive digital product catalogue for Statex Engineering Pvt. Ltd. â€” textile testing instruments, cotton & yarn testing, automation, and bio-tech solutions."
+    />
+  <style>
+        /* ==================== STATEX MINIMAL LUXURY WHITE PRELOADER (LOGO + SPARKLE + PROGRESS LINE) ==================== */
+        #preloader {
+            position: fixed;
+            inset: 0;
+            width: 100vw;
+            height: 100vh;
+            height: 100dvh;
+            background:
+                radial-gradient(ellipse 60% 45% at 50% 46%, rgba(230, 30, 42, 0.03) 0%, rgba(255, 255, 255, 0) 70%),
+                #ffffff;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            z-index: 99999999999;
+            overflow: hidden;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            color: #0f172a;
+            transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .preloader-card {
+            position: relative;
+            z-index: 2;
+            width: 100%;
+            max-width: 380px;
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 34px;
+        }
+
+        /* Logo Showcase with Smooth Float + Sparkles + Light Sweep */
+        .logo-stage {
+            position: relative;
+            width: 240px;
+            max-width: 72vw;
+            height: 98px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .logo-stage::after {
+            content: "";
+            position: absolute;
+            inset: -20%;
+            background: linear-gradient(
+                115deg,
+                transparent 36%,
+                rgba(212, 175, 55, 0.16) 45%,
+                rgba(255, 255, 255, 0.92) 50%,
+                rgba(212, 175, 55, 0.16) 55%,
+                transparent 64%
+            );
+            transform: translateX(-130%);
+            pointer-events: none;
+            z-index: 4;
+        }
+
+        @media (prefers-reduced-motion: no-preference) {
+            .logo-stage::after {
+                animation: logoSheen 4.4s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+            }
+        }
+
+        @keyframes logoSheen {
+            0% { transform: translateX(-130%); }
+            77%, 100% { transform: translateX(130%); }
+        }
+
+        /* Crisp 4-point sparkle accents around the logo (staggered cadence) */
+        .logo-sparkle {
+            position: absolute;
+            width: 14px;
+            height: 14px;
+            pointer-events: none;
+            z-index: 5;
+            opacity: 0;
+            transform: scale(0.35) rotate(0deg);
+            color: #d4af37;
+        }
+
+        .logo-sparkle-1 { top: 8px; right: 16px; width: 15px; height: 15px; color: #e61e2a; }
+        .logo-sparkle-2 { bottom: 10px; left: 18px; width: 12px; height: 12px; color: #d4af37; }
+        .logo-sparkle-3 { top: 18px; left: 32px; width: 10px; height: 10px; color: #0f172a; }
+
+        @media (prefers-reduced-motion: no-preference) {
+            .logo-sparkle-1 { animation: sparkleTwinkle 3.8s ease-in-out 0.2s infinite; }
+            .logo-sparkle-2 { animation: sparkleTwinkle 3.8s ease-in-out 1.4s infinite; }
+            .logo-sparkle-3 { animation: sparkleTwinkle 3.8s ease-in-out 2.5s infinite; }
+        }
+
+        @keyframes sparkleTwinkle {
+            0%, 100% { opacity: 0; transform: scale(0.35) rotate(0deg); }
+            35% { opacity: 0.9; transform: scale(1.05) rotate(45deg); }
+            65% { opacity: 0; transform: scale(0.35) rotate(90deg); }
+        }
+
+        .preloader-logo-img {
+            position: relative;
+            z-index: 2;
+            width: 210px;
+            max-width: 100%;
+            height: auto;
+            object-fit: contain;
+            display: block;
+            user-select: none;
+        }
+
+        @media (prefers-reduced-motion: no-preference) {
+            .preloader-logo-img {
+                animation: logoSmoothFloat 3.6s ease-in-out infinite;
+            }
+        }
+
+        @keyframes logoSmoothFloat {
+            0%, 100% { transform: translateY(0) scale(1); }
+            50% { transform: translateY(-4px) scale(1.018); }
+        }
+
+        /* Minimal Progress Line + Editorial Percentage */
+        .luxury-progress-section {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .loader-header-row {
+            width: 100%;
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 12px;
+        }
+
+        .loader-brand-label {
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: #334155;
+        }
+
+        .loader-percent-row {
+            display: inline-flex;
+            align-items: baseline;
+            gap: 2px;
+            line-height: 1;
+        }
+
+        .loader-percent-value {
+            font-size: 36px;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            font-variant-numeric: tabular-nums;
+            color: #0f172a;
+        }
+
+        .loader-percent-symbol {
+            font-size: 18px;
+            font-weight: 800;
+            color: #E61E2A;
+        }
+
+        /* Sleek Hairline <progress> Track */
+        .progress-line-shell {
+            position: relative;
+            width: 100%;
+            overflow: hidden;
+            border-radius: 999px;
+        }
+
+        progress.loader-progress-bar {
+            --progress-bar-radius: 999px;
+            --progress-bar-track: #e2e8f0;
+            --progress-bar-fill: linear-gradient(90deg, #0f172a 0%, #991b1b 55%, #E61E2A 100%);
+            appearance: none;
+            border: 0 solid;
+            width: 100%;
+            height: 3px;
+            border-radius: var(--progress-bar-radius);
+            background: var(--progress-bar-track);
+            overflow: clip;
+            display: block;
+        }
+
+        progress.loader-progress-bar::-webkit-progress-bar {
+            background: transparent;
+        }
+
+        progress.loader-progress-bar::-webkit-progress-value {
+            background: var(--progress-bar-fill);
+            border-radius: var(--progress-bar-radius);
+        }
+
+        progress.loader-progress-bar::-moz-progress-bar {
+            background: var(--progress-bar-fill);
+            border-radius: var(--progress-bar-radius);
+        }
+
+        @media (prefers-reduced-motion: no-preference) {
+            progress.loader-progress-bar::-webkit-progress-value {
+                transition: inline-size 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+            }
+            progress.loader-progress-bar::-moz-progress-bar {
+                transition: inline-size 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+            }
+        }
+
+        /* Subtle light pulse sliding over progress line */
+        .progress-line-glint {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 34%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.78), transparent);
+            transform: translateX(-100%);
+            pointer-events: none;
+        }
+
+        @media (prefers-reduced-motion: no-preference) {
+            .progress-line-glint {
+                animation: lineGlint 3.2s ease-in-out infinite;
+            }
+        }
+
+        @keyframes lineGlint {
+            0% { transform: translateX(-120%); }
+            68%, 100% { transform: translateX(340%); }
+        }
+
+        @media (forced-colors: active) {
+            progress.loader-progress-bar {
+                forced-color-adjust: none;
+                --progress-bar-fill: Highlight;
+                --progress-bar-track: Canvas;
+                border: 1px solid CanvasText;
+            }
+        }
+
+        .loader-meta-row {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: #475569;
+        }
+
+        .loader-status-text {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: #334155;
+        }
+
+        .status-line-accent {
+            width: 14px;
+            height: 1.5px;
+            background: #E61E2A;
+            transform-origin: left center;
+        }
+
+        @media (prefers-reduced-motion: no-preference) {
+            .status-line-accent {
+                animation: lineBreathe 1.6s ease-in-out infinite;
+            }
+        }
+
+        @keyframes lineBreathe {
+            0%, 100% { transform: scaleX(0.5); opacity: 0.55; }
+            50% { transform: scaleX(1); opacity: 1; }
+        }
+
+        .fade-out {
+            opacity: 0 !important;
+            transform: translateY(-8px);
+            pointer-events: none;
+        }
+
+        @media (max-width: 480px) {
+            .preloader-card {
+                max-width: calc(100vw - 36px);
+                gap: 28px;
+            }
+            .logo-stage {
+                width: 196px;
+                height: 84px;
+            }
+            .preloader-logo-img {
+                width: 180px;
+            }
+            .loader-percent-value {
+                font-size: 34px;
+            }
+        }
+</style>
   </head>
   <body>
+    <!-- ==================== STATEX MINIMAL LUXURY WHITE PRELOADER ==================== -->
+    <div id="preloader" role="region" aria-label="Application loading">
+        <div class="preloader-card">
+            <div class="logo-stage">
+                <svg class="logo-sparkle logo-sparkle-1" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 1L14.6 9.4L23 12L14.6 14.6L12 23L9.4 14.6L1 12L9.4 9.4Z"/>
+                </svg>
+                <svg class="logo-sparkle logo-sparkle-2" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 1L14.6 9.4L23 12L14.6 14.6L12 23L9.4 14.6L1 12L9.4 9.4Z"/>
+                </svg>
+                <svg class="logo-sparkle logo-sparkle-3" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 1L14.6 9.4L23 12L14.6 14.6L12 23L9.4 14.6L1 12L9.4 9.4Z"/>
+                </svg>
+                <img src="/logo.png" alt="Statex Logo" class="preloader-logo-img" />
+            </div>
+
+            <div class="luxury-progress-section">
+                <div class="loader-header-row">
+                    <span class="loader-brand-label">Statex IDC</span>
+                    <div class="loader-percent-row" aria-hidden="true">
+                        <span class="loader-percent-value" id="loader-percent-num">01</span>
+                        <span class="loader-percent-symbol">%</span>
+                    </div>
+                </div>
+
+                <div class="progress-line-shell">
+                    <progress id="loaderProgressBar"
+                              class="loader-progress-bar"
+                              value="1"
+                              max="100"
+                              aria-label="Loading Statex IDC catalog"
+                              aria-valuetext="1%"></progress>
+                    <div class="progress-line-glint" aria-hidden="true"></div>
+                </div>
+
+                <div class="loader-meta-row">
+                    <span class="loader-status-text" id="loader-status-text" role="status" aria-live="polite">
+                        <span class="status-line-accent" aria-hidden="true"></span>
+                        <span id="loader-phase">Loading</span>
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
+      <script>
+      (function () {
+        const preloader = document.getElementById('preloader');
+        const progressBar = document.getElementById('loaderProgressBar');
+        const percentNum = document.getElementById('loader-percent-num');
+        const phaseLabel = document.getElementById('loader-phase');
+        let progress = 1;
+        let done = false;
+
+        const phases = [
+          { at: 1, text: 'Loading' },
+          { at: 35, text: 'Preparing Catalogue' },
+          { at: 75, text: 'Rendering Pages' },
+          { at: 100, text: 'Ready' }
+        ];
+
+        function updateUI(val) {
+          const rounded = Math.min(100, Math.max(1, Math.round(val)));
+          if (progressBar) {
+            progressBar.value = rounded;
+            progressBar.setAttribute('aria-valuetext', rounded + '%');
+          }
+          if (percentNum) {
+            percentNum.textContent = String(rounded).padStart(2, '0');
+          }
+          if (phaseLabel) {
+            for (let i = phases.length - 1; i >= 0; i--) {
+              if (rounded >= phases[i].at) {
+                phaseLabel.textContent = phases[i].text;
+                break;
+              }
+            }
+          }
+        }
+
+        const timer = setInterval(() => {
+          if (done) return;
+          progress = Math.min(92, progress + (92 - progress) * 0.14 + 0.8);
+          updateUI(progress);
+        }, 70);
+
+        function finishPreloader() {
+          if (done) return;
+          done = true;
+          clearInterval(timer);
+          updateUI(100);
+          setTimeout(() => {
+            if (preloader) {
+              preloader.classList.add('fade-out');
+              setTimeout(() => preloader.remove(), 700);
+            }
+          }, 260);
+        }
+
+        if (document.readyState === 'complete') {
+          finishPreloader();
+        } else {
+          window.addEventListener('load', finishPreloader, { once: true });
+          setTimeout(finishPreloader, 4500);
+        }
+      })();
+    </script>
   </body>
 </html>
+

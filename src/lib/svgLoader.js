@@ -252,3 +252,31 @@ export function registerInlineSvg(key, svgText) {
 export function clearSvgCache() {
   cache.clear();
 }
+
+/** Preload and cache SVG pages during browser idle time so flips never stall. */
+export function preloadSvgs(urls) {
+  if (typeof window === 'undefined' || !Array.isArray(urls)) return () => {};
+  let cancelled = false;
+  let index = 0;
+
+  const schedule = window.requestIdleCallback || ((cb) => setTimeout(cb, 120));
+  const cancel = window.cancelIdleCallback || clearTimeout;
+  let handle = null;
+
+  const step = () => {
+    if (cancelled || index >= urls.length) return;
+    const src = urls[index++];
+    if (src && !cache.has(src)) {
+      loadSvg(src).catch(() => {});
+    }
+    if (index < urls.length) {
+      handle = schedule(step);
+    }
+  };
+
+  handle = schedule(step);
+  return () => {
+    cancelled = true;
+    if (handle !== null) cancel(handle);
+  };
+}

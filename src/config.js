@@ -12,23 +12,29 @@
  * tablet / phone.
  */
 export const catalogue = {
-  id: 'azure-2026',
-  title: 'Azure Series',
-  subtitle: 'Digital Catalogue 2026',
-  issuer: 'Atlas',
+  id: 'statex-2026',
+  title: 'Digital Catalogue',
+  subtitle: 'Textile Testing & Automation',
+  issuer: 'Statex',
   edition: 'Volume 01',
   link: typeof window !== 'undefined' ? window.location.href : '',
 
   // Reading order = flip order.
   pages: [
-    { src: '/pages/home-1.svg', title: 'Cover' },
-    { src: '/pages/toc-1.svg', title: 'Contents' },
-    { src: '/pages/about-1.svg', title: 'About' },
-    { src: '/pages/page-4-smple.svg', title: 'Showcase 04' },
-    { src: '/pages/page-5-smple.svg', title: 'Showcase 05' },
-    { src: '/pages/page-6-smple.svg', title: 'Showcase 06' },
-    { src: '/pages/page-7-smple.svg', title: 'Showcase 07' },
-    { src: '/pages/contactus-last.svg', title: 'Contact' },
+    { src: '/pages/home.svg', title: 'Cover' },
+    { src: '/pages/about.svg', title: 'About' },
+    { src: '/pages/toc.svg', title: 'Contents' },
+    { src: '/pages/automation.svg', title: 'Automation' },
+    { src: '/pages/cotton.svg', title: 'Cotton' },
+    { src: '/pages/cotton-2.svg', title: 'Cotton 2' },
+    { src: '/pages/cotton-3.svg', title: 'Cotton 3' },
+    { src: '/pages/yarn.svg', title: 'Yarn' },
+    { src: '/pages/yarn-2.svg', title: 'Yarn 2' },
+    { src: '/pages/yarn-3.svg', title: 'Yarn 3' },
+    { src: '/pages/yarn-4.svg', title: 'Yarn 4' },
+    { src: '/pages/yarn-5.svg', title: 'Yarn 5' },
+    { src: '/pages/bio-tech.svg', title: 'Bio-Tech' },
+    { src: '/pages/contact.svg', title: 'Contact' },
   ],
 
   /**

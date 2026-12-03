@@ -1,7 +1,7 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { catalogue } from './config';
 import { useFlipbook } from './lib/useFlipbook';
-import { registerInlineSvg } from './lib/svgLoader';
+import { registerInlineSvg, preloadSvgs } from './lib/svgLoader';
 import Flipbook from './components/Flipbook';
 import ContentsModal from './components/ContentsModal';
 import ThumbnailsModal from './components/ThumbnailsModal';
@@ -28,9 +28,39 @@ const AUTOPLAY_MS = 3200;
 
 export default function App() {
   const [pages] = useState(() => catalogue.pages);
+
+  useEffect(() => {
+    return preloadSvgs(pages.map((p) => p.src));
+  }, [pages]);
+
+  useEffect(() => {
+    if (!mobileMenuOpen) return;
+    const onPointerDown = (e) => {
+      if (mobileMenuRef.current && !mobileMenuRef.current.contains(e.target)) {
+        setMobileMenuOpen(false);
+      }
+    };
+    document.addEventListener('pointerdown', onPointerDown);
+    return () => document.removeEventListener('pointerdown', onPointerDown);
+  }, [mobileMenuOpen]);
+
+  const handleDownload = useCallback(() => {
+    const idx = Math.max(0, (flip.currentPages[0] || 1) - 1);
+    const page = pages[idx] || pages[0];
+    if (!page) return;
+    const a = document.createElement('a');
+    a.href = page.src;
+    a.download = `${catalogue.issuer}-${page.title || `page-${idx + 1}`}.svg`;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    showToast(`Downloading ${page.title || `Page ${idx + 1}`}`);
+  }, [flip.currentPages, pages, showToast]);
   const [tocOpen, setTocOpen] = useState(false);
   const [thumbsOpen, setThumbsOpen] = useState(false);
   const [shareOpen, setShareOpen] = useState(false);
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const mobileMenuRef = useRef(null);
   const [bgmOn, setBgmOn] = useState(false);
   const [isFullscreen, setIsFullscreen] = useState(false);
   const bgmRef = useRef(null);
@@ -258,50 +288,36 @@ export default function App() {
 
   return (
     <div className="app">
-      {/* External Top Bar & Controls (outside the flipbook, in the same window) */}
+      {/* External Top Bar & Controls (matching For_Desc template) */}
       <header className="topbar">
         <div className="brand">
-          <div className="brand__mark" aria-hidden="true">
-            <IconBook width={20} height={20} />
-          </div>
-          <div className="brand__text">
-            <div className="brand__title">
-              {catalogue.issuer} — {catalogue.title}
-            </div>
-            <div className="brand__sub">
-              {catalogue.subtitle} · {catalogue.edition}
-            </div>
-          </div>
+          <img
+            src="/logo.png"
+            alt="Statex"
+            className="brand__logo"
+          />
         </div>
 
-        <nav className="toolbar" aria-label="Catalogue controls">
+        <nav className="toolbar toolbar--center" aria-label="Catalogue controls">
           <button
             type="button"
-            className="tool"
-            onClick={() => setTocOpen(true)}
-            aria-haspopup="dialog"
-            aria-expanded={tocOpen}
-            title="Table of contents"
+            className="tool tool--icon"
+            onClick={() => {
+              setAutoplay(false);
+              flip.goToPage(1);
+            }}
+            title="First page"
+            aria-label="First page"
           >
-            <IconMenu />
-            <span className="tool__label">Contents</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+              <polyline points="11 17 6 12 11 7" />
+              <polyline points="18 17 13 12 18 7" />
+            </svg>
           </button>
 
           <button
             type="button"
-            className="tool"
-            onClick={() => setThumbsOpen(true)}
-            aria-haspopup="dialog"
-            aria-expanded={thumbsOpen}
-            title="Page thumbnails"
-          >
-            <IconGrid />
-            <span className="tool__label">Thumbnails</span>
-          </button>
-
-          <button
-            type="button"
-            className="tool"
+            className="tool tool--icon"
             aria-pressed={autoplay}
             onClick={() => {
               setAutoplay((a) => {
@@ -311,83 +327,183 @@ export default function App() {
               });
             }}
             title={autoplay ? 'Pause autoplay' : 'Start autoplay'}
+            aria-label={autoplay ? 'Pause autoplay' : 'Start autoplay'}
           >
             {autoplay ? <IconPause /> : <IconPlay />}
-            <span className="tool__label">
-              {autoplay ? 'Autoplay On' : 'Autoplay'}
-            </span>
           </button>
-
-          <div className="tool-divider" aria-hidden="true" />
 
           <button
             type="button"
-            className="tool"
-            onClick={zoomOut}
-            disabled={zoom <= ZOOM_MIN}
-            aria-label="Zoom out"
-            title="Zoom out (-)"
+            className="tool tool--icon"
+            onClick={() => {
+              setAutoplay(false);
+              flip.goToPage(pages.length);
+            }}
+            title="Last page"
+            aria-label="Last page"
           >
-            <IconZoomOut />
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+              <polyline points="13 17 18 12 13 7" />
+              <polyline points="6 17 11 12 6 7" />
+            </svg>
           </button>
 
           <button
             type="button"
-            className="tool zoom-readout"
-            onClick={resetZoom}
-            title="Reset zoom (0)"
-            aria-label={`Current zoom ${Math.round(zoom * 100)} percent. Click to reset.`}
+            className="tool tool--icon"
+            onClick={() => setTocOpen(true)}
+            aria-haspopup="dialog"
+            aria-expanded={tocOpen}
+            title="Table of contents"
+            aria-label="Table of contents"
           >
-            {Math.round(zoom * 100)}%
+            <IconMenu />
           </button>
 
           <button
             type="button"
-            className="tool"
-            onClick={zoomIn}
-            disabled={zoom >= ZOOM_MAX}
-            aria-label="Zoom in"
-            title="Zoom in (+)"
+            className="tool tool--icon"
+            onClick={() => setThumbsOpen(true)}
+            aria-haspopup="dialog"
+            aria-expanded={thumbsOpen}
+            title="Page thumbnails"
+            aria-label="Page thumbnails"
           >
-            <IconZoomIn />
+            <IconGrid />
           </button>
-
-          <div className="tool-divider" aria-hidden="true" />
 
           <button
             type="button"
-            className="tool"
+            className="tool tool--icon"
             onClick={toggleBgm}
             aria-pressed={bgmOn}
             title={bgmOn ? 'Mute background music' : 'Play background music'}
+            aria-label={bgmOn ? 'Mute background music' : 'Play background music'}
           >
             {bgmOn ? <IconVolumeOn /> : <IconVolumeOff />}
-            <span className="tool__label">BGM</span>
           </button>
+        </nav>
 
+        <div className="toolbar toolbar--right">
           <button
             type="button"
-            className="tool"
+            className="tool tool--icon"
             onClick={toggleFullscreen}
             aria-pressed={isFullscreen}
             title={isFullscreen ? 'Exit fullscreen' : 'Enter fullscreen'}
+            aria-label={isFullscreen ? 'Exit fullscreen' : 'Enter fullscreen'}
           >
             {isFullscreen ? <IconExitFullscreen /> : <IconFullscreen />}
-            <span className="tool__label">{isFullscreen ? 'Exit' : 'Fullscreen'}</span>
           </button>
 
           <button
             type="button"
-            className="tool"
+            className="tool tool--icon"
             onClick={() => setShareOpen(true)}
             aria-haspopup="dialog"
             aria-expanded={shareOpen}
             title="Share catalogue"
+            aria-label="Share catalogue"
           >
             <IconShare />
-            <span className="tool__label">Share</span>
           </button>
-        </nav>
+        </div>
+
+        {/* Mobile & Tablet Topbar (<= 1024px) */}
+        <div className="mobile-topbar" ref={mobileMenuRef}>
+          <button
+            type="button"
+            className="mobile-topbar__btn"
+            onClick={() => {
+              setMobileMenuOpen(false);
+              setTocOpen(true);
+            }}
+            aria-label="Table of contents"
+          >
+            <IconMenu />
+          </button>
+
+          <img
+            src="/logo.png"
+            alt="Statex"
+            className="mobile-topbar__logo"
+          />
+
+          <div className="mobile-topbar__right">
+            <div className="mobile-topbar__pager">
+              <strong>{flip.currentPages[0] || 1}</strong> / {pages.length}
+            </div>
+            <button
+              type="button"
+              className={`mobile-topbar__btn mobile-topbar__more ${mobileMenuOpen ? 'is-open' : ''}`}
+              onClick={() => setMobileMenuOpen((v) => !v)}
+              aria-haspopup="menu"
+              aria-expanded={mobileMenuOpen}
+              aria-label="More options"
+            >
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <circle cx="12" cy="5" r="2" />
+                <circle cx="12" cy="12" r="2" />
+                <circle cx="12" cy="19" r="2" />
+              </svg>
+            </button>
+          </div>
+
+          {mobileMenuOpen && (
+            <div className="mobile-menu" role="menu">
+              <button
+                type="button"
+                className="mobile-menu__item"
+                role="menuitem"
+                onClick={toggleBgm}
+              >
+                <span className="mobile-menu__icon">
+                  {bgmOn ? <IconVolumeOn /> : <IconVolumeOff />}
+                </span>
+                <span className="mobile-menu__label">Music</span>
+                <span className={`mobile-menu__pill ${bgmOn ? 'is-on' : ''}`}>
+                  {bgmOn ? 'ON' : 'OFF'}
+                </span>
+              </button>
+
+              <button
+                type="button"
+                className="mobile-menu__item"
+                role="menuitem"
+                onClick={() => {
+                  setMobileMenuOpen(false);
+                  setShareOpen(true);
+                }}
+              >
+                <span className="mobile-menu__icon">
+                  <IconShare />
+                </span>
+                <span className="mobile-menu__label">Share</span>
+                <span className="mobile-menu__arrow">›</span>
+              </button>
+
+              <button
+                type="button"
+                className="mobile-menu__item"
+                role="menuitem"
+                onClick={() => {
+                  setMobileMenuOpen(false);
+                  handleDownload();
+                }}
+              >
+                <span className="mobile-menu__icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                    <polyline points="7 10 12 15 17 10" />
+                    <line x1="12" y1="15" x2="12" y2="3" />
+                  </svg>
+                </span>
+                <span className="mobile-menu__label">Download</span>
+                <span className="mobile-menu__arrow">›</span>
+              </button>
+            </div>
+          )}
+        </div>
       </header>
 
       {/* Flipbook Stage */}
@@ -403,7 +519,6 @@ export default function App() {
       {/* Floating Page Indicator (bottom-left) */}
       <div className="pager-dock">
         <div className="pager">
-          <span>PAGE</span>
           <input
             type="text"
             inputMode="numeric"
@@ -412,7 +527,7 @@ export default function App() {
             value={
               pageInput != null
                 ? pageInput
-                : String(currentPageNum).padStart(2, '0')
+                : String(currentPageNum)
             }
             onFocus={(e) => {
               setPageInput(String(currentPageNum));
@@ -429,7 +544,52 @@ export default function App() {
             }}
             onBlur={commitPageInput}
           />
-          <span>/ {totalPagesStr}</span>
+          <span className="pager-total">{totalPagesStr}</span>
+          <button
+            type="button"
+            className="pager-go"
+            onClick={commitPageInput}
+            aria-label="Go to page"
+            title="Go to page"
+          >
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      {/* Floating Zoom Controls (bottom-right) */}
+      <div className="zoom-dock">
+        <div className="zoom-pill">
+          <button
+            type="button"
+            className="zoom-label"
+            onClick={resetZoom}
+            title="Reset zoom (0)"
+          >
+            Zoom :
+          </button>
+          <button
+            type="button"
+            className="tool tool--icon"
+            onClick={zoomOut}
+            disabled={zoom <= ZOOM_MIN}
+            aria-label="Zoom out"
+            title="Zoom out (-)"
+          >
+            <IconZoomOut />
+          </button>
+          <button
+            type="button"
+            className="tool tool--icon"
+            onClick={zoomIn}
+            disabled={zoom >= ZOOM_MAX}
+            aria-label="Zoom in"
+            title="Zoom in (+)"
+          >
+            <IconZoomIn />
+          </button>
         </div>
       </div>
 
