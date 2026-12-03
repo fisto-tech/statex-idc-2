@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 
-const API_BASE = (import.meta.env.VITE_API_BASE_URL || 'http://localhost:8000').replace(/\/+$/, '');
+const API_BASE = (import.meta.env.VITE_API_BASE_URL || 'http://statexengg.com/DigitalCatalogue/backend').replace(/\/+$/, '');
 
 export default function VideoPopupModal({ open, onClose, videoUrl, title, productId }) {
   const [fetchedUrl, setFetchedUrl] = useState(null);
