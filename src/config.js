@@ -11,6 +11,21 @@
  * Everything in between is shown two-up on desktop and one-up on
  * tablet / phone.
  */
+import homeSvg from './assets/pages/home.svg';
+import aboutSvg from './assets/pages/about.svg';
+import tocSvg from './assets/pages/toc.svg';
+import automationSvg from './assets/pages/automation.svg';
+import cottonSvg from './assets/pages/cotton.svg';
+import cotton2Svg from './assets/pages/cotton-2.svg';
+import cotton3Svg from './assets/pages/cotton-3.svg';
+import yarnSvg from './assets/pages/yarn.svg';
+import yarn2Svg from './assets/pages/yarn-2.svg';
+import yarn3Svg from './assets/pages/yarn-3.svg';
+import yarn4Svg from './assets/pages/yarn-4.svg';
+import yarn5Svg from './assets/pages/yarn-5.svg';
+import bioTechSvg from './assets/pages/bio-tech.svg';
+import contactSvg from './assets/pages/contact.svg';
+
 export const catalogue = {
   id: 'statex-2026',
   title: 'Digital Catalogue',
@@ -21,20 +36,20 @@ export const catalogue = {
 
   // Reading order = flip order.
   pages: [
-    { src: '/pages/home.svg', title: 'Cover' },
-    { src: '/pages/about.svg', title: 'About' },
-    { src: '/pages/toc.svg', title: 'Contents' },
-    { src: '/pages/automation.svg', title: 'Automation' },
-    { src: '/pages/cotton.svg', title: 'Cotton' },
-    { src: '/pages/cotton-2.svg', title: 'Cotton 2' },
-    { src: '/pages/cotton-3.svg', title: 'Cotton 3' },
-    { src: '/pages/yarn.svg', title: 'Yarn' },
-    { src: '/pages/yarn-2.svg', title: 'Yarn 2' },
-    { src: '/pages/yarn-3.svg', title: 'Yarn 3' },
-    { src: '/pages/yarn-4.svg', title: 'Yarn 4' },
-    { src: '/pages/yarn-5.svg', title: 'Yarn 5' },
-    { src: '/pages/bio-tech.svg', title: 'Bio-Tech' },
-    { src: '/pages/contact.svg', title: 'Contact' },
+    { src: homeSvg, title: 'Cover' },
+    { src: aboutSvg, title: 'About' },
+    { src: tocSvg, title: 'Contents' },
+    { src: automationSvg, title: 'Automation' },
+    { src: cottonSvg, title: 'Cotton' },
+    { src: cotton2Svg, title: 'Cotton 2' },
+    { src: cotton3Svg, title: 'Cotton 3' },
+    { src: yarnSvg, title: 'Yarn' },
+    { src: yarn2Svg, title: 'Yarn 2' },
+    { src: yarn3Svg, title: 'Yarn 3' },
+    { src: yarn4Svg, title: 'Yarn 4' },
+    { src: yarn5Svg, title: 'Yarn 5' },
+    { src: bioTechSvg, title: 'Bio-Tech' },
+    { src: contactSvg, title: 'Contact' },
   ],
 
   /**

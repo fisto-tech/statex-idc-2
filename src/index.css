@@ -70,7 +70,7 @@ button { font-family: inherit; }
   align-items: center;
   justify-content: space-between;
   gap: 14px;
-  padding: 10px clamp(16px, 3vw, 34px) 6px;
+  padding: 4px clamp(16px, 3vw, 34px) 2px;
 }
 
 .brand {
@@ -81,7 +81,7 @@ button { font-family: inherit; }
 }
 
 .brand__logo {
-  height: 44px;
+  height: 64px;
   width: auto;
   display: block;
   object-fit: contain;
@@ -190,7 +190,7 @@ button { font-family: inherit; }
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  padding: 2px clamp(12px, 3vw, 40px) 10px;
+  padding: 0 clamp(12px, 2vw, 24px) 4px;
   min-height: 0;
   overflow: hidden;
 }
@@ -949,7 +949,7 @@ button { font-family: inherit; }
 }
 
 .mobile-topbar__logo {
-  height: 26px;
+  height: 36px;
   width: auto;
   object-fit: contain;
   display: block;

@@ -2,6 +2,7 @@ import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { catalogue } from './config';
 import { useFlipbook } from './lib/useFlipbook';
 import { registerInlineSvg, preloadSvgs } from './lib/svgLoader';
+import logoImg from './assets/logo.png';
 import Flipbook from './components/Flipbook';
 import ContentsModal from './components/ContentsModal';
 import ThumbnailsModal from './components/ThumbnailsModal';
@@ -33,6 +34,9 @@ export default function App() {
     return preloadSvgs(pages.map((p) => p.src));
   }, [pages]);
 
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const mobileMenuRef = useRef(null);
+
   useEffect(() => {
     if (!mobileMenuOpen) return;
     const onPointerDown = (e) => {
@@ -44,23 +48,9 @@ export default function App() {
     return () => document.removeEventListener('pointerdown', onPointerDown);
   }, [mobileMenuOpen]);
 
-  const handleDownload = useCallback(() => {
-    const idx = Math.max(0, (flip.currentPages[0] || 1) - 1);
-    const page = pages[idx] || pages[0];
-    if (!page) return;
-    const a = document.createElement('a');
-    a.href = page.src;
-    a.download = `${catalogue.issuer}-${page.title || `page-${idx + 1}`}.svg`;
-    document.body.appendChild(a);
-    a.click();
-    a.remove();
-    showToast(`Downloading ${page.title || `Page ${idx + 1}`}`);
-  }, [flip.currentPages, pages, showToast]);
   const [tocOpen, setTocOpen] = useState(false);
   const [thumbsOpen, setThumbsOpen] = useState(false);
   const [shareOpen, setShareOpen] = useState(false);
-  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-  const mobileMenuRef = useRef(null);
   const [bgmOn, setBgmOn] = useState(false);
   const [isFullscreen, setIsFullscreen] = useState(false);
   const bgmRef = useRef(null);
@@ -78,6 +68,19 @@ export default function App() {
     clearTimeout(toastTimer.current);
     toastTimer.current = setTimeout(() => setToastMsg(null), 2600);
   }, []);
+
+  const handleDownload = useCallback(() => {
+    const idx = Math.max(0, (flip.currentPages[0] || 1) - 1);
+    const page = pages[idx] || pages[0];
+    if (!page) return;
+    const a = document.createElement('a');
+    a.href = page.src;
+    a.download = `${catalogue.issuer}-${page.title || `page-${idx + 1}`}.svg`;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    showToast(`Downloading ${page.title || `Page ${idx + 1}`}`);
+  }, [flip.currentPages, pages, showToast]);
 
   useEffect(() => () => clearTimeout(toastTimer.current), []);
 
@@ -292,7 +295,7 @@ export default function App() {
       <header className="topbar">
         <div className="brand">
           <img
-            src="/logo.png"
+            src={logoImg}
             alt="Statex"
             className="brand__logo"
           />
@@ -424,7 +427,7 @@ export default function App() {
           </button>
 
           <img
-            src="/logo.png"
+            src={logoImg}
             alt="Statex"
             className="mobile-topbar__logo"
           />

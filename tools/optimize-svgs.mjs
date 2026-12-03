@@ -5,7 +5,7 @@ import sharp from 'sharp';
 
 const ROOT = process.cwd();
 const SRC_DIR = path.join(ROOT, 'svg-image');
-const OUT_DIR = path.join(ROOT, 'public', 'pages');
+const OUT_DIR = path.join(ROOT, 'src', 'assets', 'pages');
 const CACHE_FILE = path.join(ROOT, 'tools', '.svg-opt-cache.json');
 
 const DATA_URI_RE = /data:image\/(png|jpeg|jpg);base64,([A-Za-z0-9+/=\s]+)/gi;
