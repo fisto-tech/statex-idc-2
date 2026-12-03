@@ -81,14 +81,25 @@ export default function ThumbnailsModal({
                 }}
               >
                 <div className="thumbs-dock__pages">
-                  {pair.map((idx) => (
-                    <img
-                      key={idx}
-                      src={pages[idx]?.src}
-                      alt={`Page ${idx + 1}`}
-                      loading="lazy"
-                    />
-                  ))}
+                  {pair.map((idx) => {
+                    const page = pages[idx];
+                    const fileName = page?.src ? page.src.split('/').pop()?.split('?')[0] : '';
+                    const baseName = fileName ? fileName.replace(/-[A-Za-z0-9_-]{8}\.svg$/i, '').replace(/\.svg$/i, '') : '';
+                    const thumbSrc = page?.thumbSrc || (baseName ? `/thumbnails/${baseName}.webp` : page?.src);
+                    return (
+                      <img
+                        key={idx}
+                        src={thumbSrc}
+                        alt={`Page ${idx + 1}`}
+                        loading="lazy"
+                        onError={(e) => {
+                          if (page?.src && e.currentTarget.src !== page.src) {
+                            e.currentTarget.src = page.src;
+                          }
+                        }}
+                      />
+                    );
+                  })}
                 </div>
                 <span className="thumbs-dock__label">{label}</span>
               </button>

@@ -589,7 +589,7 @@ export default function App() {
             }}
             onBlur={commitPageInput}
           />
-          <span className="pager-total">{totalPagesStr}</span>
+          <span className="pager-total">/ {totalPagesStr}</span>
           <button
             type="button"
             className="pager-go"
@@ -682,6 +682,7 @@ export default function App() {
         onClose={() => setVideoPopup(null)}
         videoUrl={videoPopup?.videoUrl}
         title={videoPopup?.title}
+        productId={videoPopup?.productId}
       />
 
       {/* Image (SVG) Popup Modal */}
@@ -691,10 +692,10 @@ export default function App() {
         svgSrc={imagePopup?.svgSrc}
         pdfSrc={imagePopup?.pdfSrc}
         title={imagePopup?.title}
-        onShare={() =>
+        onShare={(url) =>
           setPopupShareData({
             title: imagePopup?.title || `${catalogue.issuer} — ${catalogue.title}`,
-            url: shareUrl,
+            url: typeof url === 'string' && url ? url : shareUrl,
             description: `Check out ${imagePopup?.title || 'this Statex instrument'}:`,
           })
         }

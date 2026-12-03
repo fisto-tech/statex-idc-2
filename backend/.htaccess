@@ -4,3 +4,6 @@
 </FilesMatch>
 
 RedirectMatch 403 ^.*/config/.*$
+
+RewriteEngine On
+RewriteRule ^media/([a-zA-Z0-9_-]+)/?$ media.php?slug=$1 [L,QSA,NC]

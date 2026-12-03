@@ -2,6 +2,9 @@
 RewriteEngine On
 
 # Clean shareable media URLs:
+#   statexengg.com/digitalcatalog/media/<slug> -> backend/media.php?slug=<slug> (redirects to Vercel PDF)
+RewriteRule ^media/([a-zA-Z0-9_-]+)/?$ backend/media.php?slug=$1 [L,QSA,NC]
+
 #   statex.com/DigitalCatalog/media/video/12  -> backend/api/stream-media.php?id=12&type=video
 #   statex.com/DigitalCatalog/media/pdf/12    -> backend/api/stream-media.php?id=12&type=pdf
 RewriteRule ^media/(video|pdf)/([0-9]+)/?$ backend/api/stream-media.php?type=$1&id=$2 [L,QSA,NC]

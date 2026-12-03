@@ -55,7 +55,11 @@ export default function Modal({ open, onClose, title, subtitle, children, labelI
   if (!open) return null;
 
   return (
-    <div className="overlay" onMouseDown={(e) => e.target === e.currentTarget && onClose()}>
+    <div
+      className="overlay"
+      style={{ zIndex: 1300 }}
+      onMouseDown={(e) => e.target === e.currentTarget && onClose()}
+    >
       <div
         className="modal"
         role="dialog"

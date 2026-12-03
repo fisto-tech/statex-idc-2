@@ -2119,7 +2119,27 @@ button { font-family: inherit; }
   align-items: flex-end;
   gap: 10px;
   overflow-x: auto;
-  padding-bottom: 4px;
+  padding-bottom: 8px;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.28) transparent;
+}
+
+.thumbs-dock__strip::-webkit-scrollbar {
+  height: 6px;
+}
+
+.thumbs-dock__strip::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 999px;
+}
+
+.thumbs-dock__strip::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.28);
+  border-radius: 999px;
+}
+
+.thumbs-dock__strip::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.45);
 }
 
 .thumbs-dock__card {

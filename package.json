@@ -5,8 +5,9 @@
   "type": "module",
   "scripts": {
     "optimize:svgs": "node tools/optimize-svgs.mjs",
-    "predev": "node tools/optimize-svgs.mjs",
-    "prebuild": "node tools/optimize-svgs.mjs",
+    "generate:thumbnails": "node tools/generate-thumbnails.mjs",
+    "predev": "node tools/optimize-svgs.mjs && node tools/generate-thumbnails.mjs",
+    "prebuild": "node tools/optimize-svgs.mjs && node tools/generate-thumbnails.mjs",
     "dev": "vite --host 0.0.0.0 --port 5173",
     "build": "vite build",
     "preview": "vite preview --host 0.0.0.0 --port 4173"

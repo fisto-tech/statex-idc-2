@@ -40,8 +40,18 @@ export default function ImagePopupModal({
 
   if (!open) return null;
 
+  const getShareUrl = () => {
+    if (pdfSrc) {
+      const match = pdfSrc.match(/\/([^/]+)\.pdf$/i);
+      if (match) {
+        return `https://www.statexengg.com/DigitalCatalogue/backend/media/${match[1]}`;
+      }
+    }
+    return window.location.href;
+  };
+
   const handleWhatsApp = () => {
-    const shareText = `Check out ${title || 'this Statex instrument'}: ${window.location.href}`;
+    const shareText = `Check out ${title || 'this Statex instrument'}: ${getShareUrl()}`;
     window.open(`https://wa.me/?text=${encodeURIComponent(shareText)}`, '_blank', 'noopener,noreferrer');
   };
 
@@ -169,7 +179,7 @@ export default function ImagePopupModal({
         <button
           type="button"
           className="image-modal__btn image-modal__btn--teal"
-          onClick={() => onShare?.()}
+          onClick={() => onShare?.(getShareUrl())}
           aria-label="Share"
           title="Share"
         >
