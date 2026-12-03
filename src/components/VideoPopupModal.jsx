@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 
-const API_BASE = (import.meta.env.VITE_API_BASE_URL || 'http://statexengg.com/DigitalCatalogue/backend').replace(/\/+$/, '');
+const API_BASE = (import.meta.env.VITE_API_BASE_URL || 'http://localhost:8000').replace(/\/+$/, '');
 
 export default function VideoPopupModal({ open, onClose, videoUrl, title, productId }) {
   const [fetchedUrl, setFetchedUrl] = useState(null);
@@ -35,7 +35,7 @@ export default function VideoPopupModal({ open, onClose, videoUrl, title, produc
       ? `product_id=${encodeURIComponent(productId)}`
       : `name=${encodeURIComponent(title)}`;
 
-    fetch(`${API_BASE}/api/public-product-media.php?${query}`)
+    fetch(`http://statexengg.com/DigitalCatalogue/backend/api/public-product-media.php?${query}`)
       .then((res) => res.json())
       .then((data) => {
         if (cancelled) return;
@@ -43,7 +43,7 @@ export default function VideoPopupModal({ open, onClose, videoUrl, title, produc
         if (filePath) {
           const resolved = /^https?:\/\//i.test(filePath)
             ? filePath
-            : `${API_BASE}/${filePath.replace(/^\/+/, '')}`;
+            : `http://statexengg.com/DigitalCatalogue/backend/${filePath.replace(/^\/+/, '')}`;
           setFetchedUrl(resolved);
         } else {
           setFetchedUrl(null);
