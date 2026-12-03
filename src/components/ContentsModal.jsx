@@ -1,40 +1,61 @@
-import React from 'react';
-import Modal from './Modal';
+import React, { useEffect } from 'react';
 
 export default function ContentsModal({ open, onClose, entries, currentPages, onSelect }) {
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (e) => {
+      if (e.key === 'Escape') onClose();
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [open, onClose]);
+
+  if (!open) return null;
+
   return (
-    <Modal
-      open={open}
-      onClose={onClose}
-      title="Table of contents"
-      subtitle={`${entries.length} sections`}
-      labelId="toc-title"
+    <div
+      className="toc-overlay"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Table of Contents"
+      onClick={(e) => {
+        if (e.target === e.currentTarget) onClose();
+      }}
     >
-      <nav className="toc" aria-label="Catalogue sections">
-        {entries.map((entry) => {
-          const active = currentPages.includes(entry.page);
-          return (
-            <button
-              key={`${entry.page}-${entry.label}`}
-              className="toc__item"
-              aria-current={active ? 'true' : undefined}
-              onClick={() => {
-                onSelect(entry);
-                onClose();
-              }}
-            >
-              <span className="toc__num">{String(entry.page + 1).padStart(2, '0')}</span>
-              <span>
-                <span className="toc__name">{entry.label}</span>
-                <div className="toc__meta">
-                  {entry.note || `Page ${entry.page + 1}`}
-                </div>
-              </span>
-              <span aria-hidden="true" style={{ color: '#9dbdd8', fontSize: 16 }}>→</span>
-            </button>
-          );
-        })}
-      </nav>
-    </Modal>
+      <div className="toc-card">
+        <div className="toc-card__head">
+          <h2 className="toc-card__title">TABLE OF CONTENTS</h2>
+          <button
+            type="button"
+            className="toc-card__close"
+            onClick={onClose}
+            aria-label="Close table of contents"
+          >
+            ×
+          </button>
+        </div>
+
+        <nav className="toc-card__body" aria-label="Catalogue sections">
+          {entries.map((entry, idx) => {
+            const active = currentPages.includes(entry.page);
+            return (
+              <button
+                key={`${entry.page}-${entry.label}`}
+                type="button"
+                className={`toc-card__item ${active ? 'is-active' : ''}`}
+                aria-current={active ? 'true' : undefined}
+                onClick={() => {
+                  onSelect(entry);
+                  onClose();
+                }}
+              >
+                <span className="toc-card__num">{String(idx + 1).padStart(2, '0')}</span>
+                <span className="toc-card__name">{entry.label}</span>
+              </button>
+            );
+          })}
+        </nav>
+      </div>
+    </div>
   );
 }

@@ -47,7 +47,7 @@
 <text id="Robotic Hank Analyzer with Al Software" fill="#666666" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="9.33333" font-weight="bold" letter-spacing="0em"><tspan x="97.0312" y="204.313">Robotic Hank Analyzer </tspan><tspan x="127.611" y="215.313">with Al Software</tspan></text>
 <text id="Fully automatic hank testing machine fitted on a trolley to test near the production machine" fill="#434343" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.6" letter-spacing="0em"><tspan x="134.527" y="236.036">Fully automatic hank testing </tspan><tspan x="121.128" y="244.036">machine fitted on a trolley to test </tspan><tspan x="132.591" y="252.036">near the production machine</tspan></text>
 <g id="Frame 178">
-<g id="yarn-video-button" filter="url(#filter2_d_448_585)">
+<g id="button-robotic-hank-analyzer-with-ai-software" filter="url(#filter2_d_448_585)">
 <rect x="118" y="260.801" width="36.3781" height="10.2808" rx="2.37249" fill="#085417" shape-rendering="crispEdges"/>
 <g id="Frame 8">
 <g id="boxicons:play-filled">
@@ -56,7 +56,7 @@
 <text id="VIDEO" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="4.74498" font-weight="600" letter-spacing="0em"><tspan x="132.778" y="268.062">VIDEO</tspan></text>
 </g>
 </g>
-<g id="yarn-image-button" filter="url(#filter3_d_448_585)">
+<g id="view-details-robotic-hank-analyzer-with-ai-software" filter="url(#filter3_d_448_585)">
 <rect x="159.045" y="260.808" width="49.4667" height="10.2667" rx="2.37249" fill="#E4E4E4" shape-rendering="crispEdges"/>
 <g id="Frame 9">
 <g id="carbon:folder-details-reference" clip-path="url(#clip1_448_585)">
@@ -80,7 +80,7 @@
 <text id="Transit hank analyzer" fill="#666666" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="9.33333" font-weight="bold" letter-spacing="0em"><tspan x="235" y="273.846">Transit hank </tspan><tspan x="235" y="284.846">analyzer</tspan></text>
 <text id="Manual hank testing machine fitted on a trolley to test near the production machine" fill="#434343" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.6" letter-spacing="0em"><tspan x="235" y="304.036">Manual hank testing machine fitted on a </tspan><tspan x="235" y="312.036">trolley to test near the production </tspan><tspan x="235" y="320.036">machine</tspan></text>
 <g id="Frame 178_2">
-<g id="yarn-video-button_2" filter="url(#filter5_d_448_585)">
+<g id="button-transit-hank-analyzer" filter="url(#filter5_d_448_585)">
 <rect x="235" y="329" width="36.3781" height="10.2808" rx="2.37249" fill="#085417" shape-rendering="crispEdges"/>
 <g id="Frame 8_2">
 <g id="boxicons:play-filled_2">
@@ -89,7 +89,7 @@
 <text id="VIDEO_2" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="4.74498" font-weight="600" letter-spacing="0em"><tspan x="249.778" y="336.261">VIDEO</tspan></text>
 </g>
 </g>
-<g id="yarn-image-button_2" filter="url(#filter6_d_448_585)">
+<g id="view-details-transit-hank-analyzer" filter="url(#filter6_d_448_585)">
 <rect x="276.045" y="329.007" width="49.4667" height="10.2667" rx="2.37249" fill="#E4E4E4" shape-rendering="crispEdges"/>
 <g id="Frame 9_2">
 <g id="carbon:folder-details-reference_2" clip-path="url(#clip2_448_585)">
@@ -113,7 +113,7 @@
 <text id="Transit Hank analyzer- Micromatic" fill="#666666" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="9.33333" font-weight="bold" letter-spacing="0em"><tspan x="91.4648" y="374.313">Transit Hank analyzer- </tspan><tspan x="145.451" y="385.313">Micromatic</tspan></text>
 <text id="Semi - automatic hank testing machine fitted on a trolley to test near the production machine." fill="#434343" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.6" letter-spacing="0em"><tspan x="121.807" y="406.036">Semi - automatic hank testing </tspan><tspan x="113.462" y="414.036">machine fitted on a trolley to test </tspan><tspan x="123.382" y="422.036">near the production machine.</tspan></text>
 <g id="Frame 178_3">
-<g id="yarn-video-button_3" filter="url(#filter8_d_448_585)">
+<g id="button-transit-hank-analyzer-micromatic" filter="url(#filter8_d_448_585)">
 <rect x="110" y="430.801" width="36.3781" height="10.2808" rx="2.37249" fill="#085417" shape-rendering="crispEdges"/>
 <g id="Frame 8_3">
 <g id="boxicons:play-filled_3">
@@ -122,7 +122,7 @@
 <text id="VIDEO_3" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="4.74498" font-weight="600" letter-spacing="0em"><tspan x="124.778" y="438.062">VIDEO</tspan></text>
 </g>
 </g>
-<g id="yarn-image-button_3" filter="url(#filter9_d_448_585)">
+<g id="view-details-transit-hank-analyzer-micromatic" filter="url(#filter9_d_448_585)">
 <rect x="151.045" y="430.808" width="49.4667" height="10.2667" rx="2.37249" fill="#E4E4E4" shape-rendering="crispEdges"/>
 <g id="Frame 9_3">
 <g id="carbon:folder-details-reference_3" clip-path="url(#clip3_448_585)">
@@ -146,7 +146,7 @@
 <text id="Micromatic Wrap Block" fill="#666666" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="9.33333" font-weight="bold" letter-spacing="0em"><tspan x="228" y="443.846">Micromatic Wrap </tspan><tspan x="228" y="454.846">Block</tspan></text>
 <text id="Semi-automatic wrap block to measure sliver and roving for hank testing." fill="#434343" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.6" letter-spacing="0em"><tspan x="228" y="474.036">Semi-automatic wrap block to measure sliver and roving for </tspan><tspan x="228" y="482.036">hank testing.</tspan></text>
 <g id="Frame 178_4">
-<g id="yarn-video-button_4" filter="url(#filter11_d_448_585)">
+<g id="button-micromatic-wrap-block" filter="url(#filter11_d_448_585)">
 <rect x="228" y="499" width="36.3781" height="10.2808" rx="2.37249" fill="#085417" shape-rendering="crispEdges"/>
 <g id="Frame 8_4">
 <g id="boxicons:play-filled_4">
@@ -155,7 +155,7 @@
 <text id="VIDEO_4" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="4.74498" font-weight="600" letter-spacing="0em"><tspan x="242.778" y="506.261">VIDEO</tspan></text>
 </g>
 </g>
-<g id="yarn-image-button_4" filter="url(#filter12_d_448_585)">
+<g id="view-details-micromatic-wrap-block" filter="url(#filter12_d_448_585)">
 <rect x="269.045" y="499.007" width="49.4667" height="10.2667" rx="2.37249" fill="#E4E4E4" shape-rendering="crispEdges"/>
 <g id="Frame 9_4">
 <g id="carbon:folder-details-reference_4" clip-path="url(#clip4_448_585)">

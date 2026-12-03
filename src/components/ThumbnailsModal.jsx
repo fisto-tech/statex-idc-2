@@ -1,5 +1,4 @@
-import React from 'react';
-import Modal from './Modal';
+import React, { useEffect, useMemo } from 'react';
 
 export default function ThumbnailsModal({
   open,
@@ -8,40 +7,95 @@ export default function ThumbnailsModal({
   currentPages,
   onSelect,
 }) {
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (e) => {
+      if (e.key === 'Escape') onClose();
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [open, onClose]);
+
+  const spreads = useMemo(() => {
+    const list = [];
+    if (!pages.length) return list;
+    list.push([0]);
+    for (let i = 1; i < pages.length; i += 2) {
+      if (i + 1 < pages.length - 1) {
+        list.push([i, i + 1]);
+      } else if (i + 1 === pages.length - 1) {
+        list.push([i, i + 1]);
+      } else {
+        list.push([i]);
+      }
+    }
+    return list;
+  }, [pages.length]);
+
+  if (!open) return null;
+
   return (
-    <Modal
-      open={open}
-      onClose={onClose}
-      title="Page thumbnails"
-      subtitle={`${pages.length} pages`}
-      labelId="thumbs-title"
+    <div
+      className="thumbs-dock-backdrop"
+      onClick={(e) => {
+        if (e.target === e.currentTarget) onClose();
+      }}
     >
-      <div className="thumbs" role="list" aria-label="Page thumbnails">
-        {pages.map((p, idx) => {
-          const active = currentPages.includes(idx);
-          return (
-            <button
-              key={p.src + idx}
-              type="button"
-              className="thumb"
-              aria-current={active ? 'true' : undefined}
-              onClick={() => {
-                onSelect(idx);
-                onClose();
-              }}
-            >
-              <div className="thumb__preview">
-                <img src={p.src} alt={`Page ${idx + 1}`} loading="lazy" />
-              </div>
-              <div className="thumb__label">
-                <span>{String(idx + 1).padStart(2, '0')}</span>
-                <span>{p.title || `Page ${idx + 1}`}</span>
-              </div>
-            </button>
-          );
-        })}
+      <div
+        className="thumbs-dock"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Page thumbnails"
+      >
+        <div className="thumbs-dock__header">
+          <span className="thumbs-dock__title">PAGE THUMBNAILS</span>
+          <button
+            type="button"
+            className="thumbs-dock__close"
+            onClick={onClose}
+            aria-label="Close thumbnails"
+          >
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round">
+              <line x1="18" y1="6" x2="6" y2="18" />
+              <line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
+          </button>
+        </div>
+
+        <div className="thumbs-dock__strip" role="list">
+          {spreads.map((pair) => {
+            const active = pair.some((idx) => currentPages.includes(idx));
+            const label =
+              pair.length === 1
+                ? `PAGE ${pair[0] + 1}`
+                : `PAGE ${pair[0] + 1}-${pair[1] + 1}`;
+            return (
+              <button
+                key={pair.join('-')}
+                type="button"
+                className={`thumbs-dock__card ${active ? 'is-active' : ''}`}
+                aria-current={active ? 'true' : undefined}
+                onClick={() => {
+                  onSelect(pair[0]);
+                  onClose();
+                }}
+              >
+                <div className="thumbs-dock__pages">
+                  {pair.map((idx) => (
+                    <img
+                      key={idx}
+                      src={pages[idx]?.src}
+                      alt={`Page ${idx + 1}`}
+                      loading="lazy"
+                    />
+                  ))}
+                </div>
+                <span className="thumbs-dock__label">{label}</span>
+              </button>
+            );
+          })}
+        </div>
       </div>
-    </Modal>
+    </div>
   );
 }
-

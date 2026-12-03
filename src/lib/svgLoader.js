@@ -16,8 +16,8 @@ function uniquifyIds(svgEl) {
 
   svgEl.querySelectorAll('[id]').forEach((el) => {
     const old = el.id;
-    if (!el.dataset.groupId) {
-      el.dataset.groupId = old;
+    if (!el.getAttribute('data-group-id')) {
+      el.setAttribute('data-group-id', old);
     }
     const next = prefix + old;
     map.set(old, next);
@@ -96,6 +96,14 @@ const PAGE_LINK_MAP = {
   'page-1': 0, // page 1
   'page-2': 3, // page 4
   'page-3': 5, // page 6
+  'automation-icon': 3,
+  'automation-text': 3,
+  'cotton-icon': 4,
+  'cotton-text': 4,
+  'yarn-icon': 7,
+  'yarn-text': 7,
+  'biotech-icon': 12,
+  'biotech-text': 12,
 };
 
 function tagInteractiveAndReveal(svgEl) {

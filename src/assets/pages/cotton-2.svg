@@ -1,5 +1,5 @@
 <svg width="449" height="558" viewBox="0 0 449 558" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-<g id="cotton-2" clip-path="url(#clip0_448_1717)">
+<g id="cotton" clip-path="url(#clip0_448_1717)">
 <rect width="449" height="558" fill="#23ACE2"/>
 <rect id="image 320" width="128" height="252" transform="matrix(-1 0 0 1 453 279)" fill="url(#pattern0_448_1717)" fill-opacity="0.42"/>
 <rect id="image 321" x="138.862" y="-164.376" width="272" height="252" transform="rotate(61.8269 138.862 -164.376)" fill="url(#pattern1_448_1717)" fill-opacity="0.42"/>
@@ -19,7 +19,7 @@
 <path d="M22 37H213V179.428L193.397 197H22.0001L22 37Z" fill="#0F398B"/>
 </g>
 <g id="Frame 152">
-<g id="Frame 10" filter="url(#filter1_d_448_1717)">
+<g id="button-auto-trash-separator-enhanced" filter="url(#filter1_d_448_1717)">
 <rect x="31" y="109" width="38.9766" height="11.0151" rx="2.54195" fill="#22ABE1" shape-rendering="crispEdges"/>
 <g id="Frame 8">
 <g id="boxicons:play-filled">
@@ -28,7 +28,7 @@
 <text id="VIDEO" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.0839" font-weight="600" letter-spacing="0em"><tspan x="46.8334" y="116.78">VIDEO</tspan></text>
 </g>
 </g>
-<g id="Frame 12" filter="url(#filter2_d_448_1717)">
+<g id="view-details-auto-trash-separator-enhanced" filter="url(#filter2_d_448_1717)">
 <rect x="31" y="125.015" width="53" height="11" rx="2.54195" fill="#E4E4E4" shape-rendering="crispEdges"/>
 <g id="Frame 9">
 <g id="carbon:folder-details-reference" clip-path="url(#clip1_448_1717)">
@@ -64,7 +64,7 @@
 </g>
 </g>
 <g id="Frame 152_2">
-<g id="Frame 10_2" filter="url(#filter6_d_448_1717)">
+<g id="button-supreme-trash-separator" filter="url(#filter6_d_448_1717)">
 <rect x="242" y="109" width="38.9766" height="11.0151" rx="2.54195" fill="#22ABE1" shape-rendering="crispEdges"/>
 <g id="Frame 8_2">
 <g id="boxicons:play-filled_2">
@@ -73,7 +73,7 @@
 <text id="VIDEO_2" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.0839" font-weight="600" letter-spacing="0em"><tspan x="257.833" y="116.78">VIDEO</tspan></text>
 </g>
 </g>
-<g id="Frame 12_2" filter="url(#filter7_d_448_1717)">
+<g id="view-details-supreme-trash-separator" filter="url(#filter7_d_448_1717)">
 <rect x="242" y="125.015" width="53" height="11" rx="2.54195" fill="#E4E4E4" shape-rendering="crispEdges"/>
 <g id="Frame 9_2">
 <g id="carbon:folder-details-reference_2" clip-path="url(#clip3_448_1717)">
@@ -101,7 +101,7 @@
 </g>
 </g>
 <g id="Frame 168">
-<g id="Frame 10_3" filter="url(#filter10_d_448_1717)">
+<g id="button-trash-separator-600" filter="url(#filter10_d_448_1717)">
 <rect x="31" y="284" width="38.9766" height="11.0151" rx="2.54195" fill="#22ABE1" shape-rendering="crispEdges"/>
 <g id="Frame 8_3">
 <g id="boxicons:play-filled_3">
@@ -110,7 +110,7 @@
 <text id="VIDEO_3" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.0839" font-weight="600" letter-spacing="0em"><tspan x="46.8334" y="291.78">VIDEO</tspan></text>
 </g>
 </g>
-<g id="Frame 12_3" filter="url(#filter11_d_448_1717)">
+<g id="view-details-trash-separator-600" filter="url(#filter11_d_448_1717)">
 <rect x="31" y="300.015" width="53" height="11" rx="2.54195" fill="#E4E4E4" shape-rendering="crispEdges"/>
 <g id="Frame 9_3">
 <g id="carbon:folder-details-reference_3" clip-path="url(#clip4_448_1717)">
@@ -138,7 +138,7 @@
 </g>
 </g>
 <g id="Frame 169">
-<g id="Frame 10_4" filter="url(#filter14_d_448_1717)">
+<g id="button-trash-separator-400" filter="url(#filter14_d_448_1717)">
 <rect x="242" y="284" width="38.9766" height="11.0151" rx="2.54195" fill="#22ABE1" shape-rendering="crispEdges"/>
 <g id="Frame 8_4">
 <g id="boxicons:play-filled_4">
@@ -147,7 +147,7 @@
 <text id="VIDEO_4" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.0839" font-weight="600" letter-spacing="0em"><tspan x="257.833" y="291.78">VIDEO</tspan></text>
 </g>
 </g>
-<g id="Frame 12_4" filter="url(#filter15_d_448_1717)">
+<g id="view-details-trash-separator-400" filter="url(#filter15_d_448_1717)">
 <rect x="242" y="300.015" width="53" height="11" rx="2.54195" fill="#E4E4E4" shape-rendering="crispEdges"/>
 <g id="Frame 9_4">
 <g id="carbon:folder-details-reference_4" clip-path="url(#clip5_448_1717)">
@@ -186,7 +186,7 @@
 </g>
 </g>
 <g id="Frame 170">
-<g id="Frame 10_5" filter="url(#filter18_d_448_1717)">
+<g id="button-carry-mic-model-400" filter="url(#filter18_d_448_1717)">
 <rect x="31" y="444" width="38.9766" height="11.0151" rx="2.54195" fill="#22ABE1" shape-rendering="crispEdges"/>
 <g id="Frame 8_5">
 <g id="boxicons:play-filled_5">
@@ -195,7 +195,7 @@
 <text id="VIDEO_5" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.0839" font-weight="600" letter-spacing="0em"><tspan x="46.8334" y="451.78">VIDEO</tspan></text>
 </g>
 </g>
-<g id="Frame 12_5" filter="url(#filter19_d_448_1717)">
+<g id="view-details-carry-mic-model-400" filter="url(#filter19_d_448_1717)">
 <rect x="31" y="460.015" width="53" height="11" rx="2.54195" fill="#E4E4E4" shape-rendering="crispEdges"/>
 <g id="Frame 9_5">
 <g id="carbon:folder-details-reference_5" clip-path="url(#clip6_448_1717)">
@@ -223,7 +223,7 @@
 </g>
 </g>
 <g id="Frame 171">
-<g id="Frame 10_6" filter="url(#filter22_d_448_1717)">
+<g id="button-digital-fiber-fineness-tester-500-model" filter="url(#filter22_d_448_1717)">
 <rect x="242" y="444" width="38.9766" height="11.0151" rx="2.54195" fill="#22ABE1" shape-rendering="crispEdges"/>
 <g id="Frame 8_6">
 <g id="boxicons:play-filled_6">
@@ -232,7 +232,7 @@
 <text id="VIDEO_6" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.0839" font-weight="600" letter-spacing="0em"><tspan x="257.833" y="451.78">VIDEO</tspan></text>
 </g>
 </g>
-<g id="Frame 12_6" filter="url(#filter23_d_448_1717)">
+<g id="view-details-digital-fiber-fineness-tester-500-model" filter="url(#filter23_d_448_1717)">
 <rect x="242" y="460.015" width="53" height="11" rx="2.54195" fill="#E4E4E4" shape-rendering="crispEdges"/>
 <g id="Frame 9_6">
 <g id="carbon:folder-details-reference_6" clip-path="url(#clip7_448_1717)">

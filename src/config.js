@@ -58,7 +58,16 @@ export const catalogue = {
    * Keys starting with `#` jump to a group inside an SVG, e.g.
    *   { label: 'Meridian lamp', page: 4, target: '#p-meridian' }
    */
-  contents: null,
+  contents: [
+    { label: 'Home', page: 0 },
+    { label: 'About Us', page: 1 },
+    { label: 'Table of Contents', page: 2 },
+    { label: 'Automation', page: 3 },
+    { label: 'Cotton Testing', page: 4 },
+    { label: 'Yarn Testing', page: 7 },
+    { label: 'Bio-Tech Instruments', page: 12 },
+    { label: 'Contact Us', page: 13 },
+  ],
 };
 
 export const THEME = {

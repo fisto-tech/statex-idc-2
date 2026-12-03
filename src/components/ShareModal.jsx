@@ -93,49 +93,65 @@ export default function ShareModal({ open, onClose, url, title, description, toa
 
   if (!open) return null;
 
+  const cardLinks = links.filter((l) => ['wa', 'x', 'fb', 'li'].includes(l.key));
+
   return (
     <div
-      className="ui-share-box show-ui-share-box"
+      className="share-overlay"
       role="dialog"
       aria-modal="true"
-      aria-label="Share this catalogue"
+      aria-label="Share Catalogue"
       onClick={(e) => {
         if (e.target === e.currentTarget) onClose();
       }}
     >
-      <button
-        type="button"
-        className="ui-share-close"
-        onClick={onClose}
-        aria-label="Close share"
-        title="Close"
-      >
-        ×
-      </button>
-
-      <div className="ui-share-options">
-        {links.map(({ key, label, Icon, href }) => (
-          <a
-            key={key}
-            className="ui-icon"
-            href={href}
-            target={key === 'em' ? undefined : '_blank'}
-            rel={key === 'em' ? undefined : 'noopener noreferrer'}
-            title={`Share via ${label}`}
-            aria-label={`Share via ${label}`}
+      <div className="share-card">
+        <div className="share-card__head">
+          <h2 className="share-card__title">Share Catalogue</h2>
+          <button
+            type="button"
+            className="share-card__close"
+            onClick={onClose}
+            aria-label="Close share"
           >
-            <Icon width={32} height={32} />
-          </a>
-        ))}
-        <button
-          type="button"
-          className="ui-icon"
-          onClick={copy}
-          title={copied ? 'Copied!' : 'Copy link'}
-          aria-label={copied ? 'Copied!' : 'Copy link'}
-        >
-          {copied ? <IconCheck width={30} height={30} /> : <IconCopy width={30} height={30} />}
-        </button>
+            ×
+          </button>
+        </div>
+
+        <div className="share-card__body">
+          <div className="share-card__label">DOCUMENT URL</div>
+          <div className="share-card__url-row">
+            <input
+              readOnly
+              value={pageUrl}
+              aria-label="Document URL"
+              onFocus={(e) => e.target.select()}
+            />
+            <button type="button" className="share-card__copy" onClick={copy}>
+              {copied ? 'Copied' : 'Copy'}
+            </button>
+          </div>
+
+          <div className="share-card__divider">
+            <span>SEND VIA</span>
+          </div>
+
+          <div className="share-card__grid">
+            {cardLinks.map(({ key, label, Icon, href }) => (
+              <a
+                key={key}
+                className={`share-card__item share-card__item--${key}`}
+                href={href}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => toast?.(`Opening ${label}…`)}
+              >
+                <Icon width={22} height={22} />
+                <span>{key === 'x' ? 'Twitter' : label}</span>
+              </a>
+            ))}
+          </div>
+        </div>
       </div>
     </div>
   );

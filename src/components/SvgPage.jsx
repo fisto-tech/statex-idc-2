@@ -51,7 +51,91 @@ export default function SvgPage({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [src]);
 
+  const SLUG_ALIASES = {
+    'statex-ultra-unipack-234': 'statex-robatic-unipack-909',
+    'dna-rna-extractor-ht-900': 'dna-rna-extractor-ht-900-fully-automatic-compact',
+    'dna-rna-extractor-ht-400': 'dna-rna-extractor-ht-400-semi-automatic-compact',
+    'tissuelyser-model-600': 'statex-tissuelyser-model-600-bead-beater-instrument',
+    'auto-trash-separator-enhanced': 'statex-auto-trash-separator',
+    'supreme-trash-separator': 'statex-supreme-trash-separator',
+    'trash-separator-600': 'statex-trash-separator-600',
+    'trash-separator-400': 'statex-trash-separator-400',
+    'carry-mic-model-400': 'statex-carry-mic-model-400',
+    'digital-fiber-fineness-tester-500-model': 'statex-digital-fiber-fineness-tester-500-model',
+    'fiber-fineness-tester-model-900-all-inbuilt': 'statex-fiber-fineness-tester-model-900-all-inbuilt',
+    'digital-cellular-moisture-meter': 'statex-digital-cellular-moisture-meter',
+    'mini-ginning-machine': 'statex-mini-ginning-machine',
+    'fiber-bundle-strength-tester': 'statex-fiber-bundle-strength-tester',
+    'vegum-fully-automatic-high-volume-instrument': 'statex-vegum-fully-automatic-high-volume-instrument',
+    'compact-high-volume-instrument': 'statex-compact-high-volume-instrument',
+    'yarn-hairiness-tester': 'statex-yarn-hairiness-tester',
+    'mechanical-wrap-block-with-electronic-counter': 'statex-mechanical-wrap-block',
+    'weetwo-evenness-tester': 'statex-weetwo-evenness-tester',
+    'csp-table-top': 'statex-csp-table-top',
+    'evenness-tester-600': 'statex-evenness-tester-600',
+    'precision-csp-777': 'statex-precision-csp-777',
+    'universal-csp-2000': 'statex-universal-csp-2000',
+    'electronic-lea-strength-tester-505': 'statex-electronic-lea-strength-tester-505',
+    'mechanical-lea-strengthtester-504': 'statex-mechanical-lea-strength-tester-504',
+    'combined-csp-789': 'statex-combined-csp-789',
+    'tensostate-junior': 'statex-tensostate-junior',
+    'tensostate-fully-automatic-single-yarn-strength-tester': 'statex-tensostate-fully-automatic-single-yarn-strength-tester',
+    'auto-twist-tester-609': 'statex-auto-twist-tester-609',
+    'next-gen-twist-tester': 'statex-next-gen-twist-tester',
+    'multiple-yarn-twist-tester': 'statex-multiple-yarn-twist-tester',
+    'elegant-wrap-reel': 'statex-elegant-wrap-reel',
+    'electro-mechanical-wrap-reel-with-counter': 'statex-electro-mechanical-wrap-reel',
+    'synchronised-yarn-appearance-board-winder': 'statex-synchronised-yarn-appearance-board-winder',
+    'motorised-yarn-appearance-board-winder': 'statex-motorised-yarn-appearance-board-winder',
+    'fabric-strength-tester': 'statex-fabric-strength-tester',
+    'robotic-hank-analyzer-with-ai-software': 'statex-robotic-hank-analyzer-with-ai-software',
+    'micromatic-wrap-block': 'statex-micromatic-wrap-block',
+  };
+
+  const resolveAssetSlug = (slug) => SLUG_ALIASES[slug] || slug;
+
+  const getCategoryFromSrc = (pageSrc) => {
+    const lower = (pageSrc || '').toLowerCase();
+    if (lower.includes('automation')) return 'automation';
+    if (lower.includes('cotton')) return 'cotton';
+    if (lower.includes('yarn')) return 'yarn';
+    if (lower.includes('bio-tech') || lower.includes('biotech')) return 'bio-tech';
+    return 'cotton';
+  };
+
+  const slugToTitle = (slug) =>
+    slug
+      .split('-')
+      .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
+      .join(' ');
+
   const handleClick = (e) => {
+    const videoBtn = e.target.closest?.('[data-group-id^="button-"], g[id^="button-"]');
+    if (videoBtn) {
+      e.stopPropagation();
+      const rawId = videoBtn.getAttribute('data-group-id') || videoBtn.id || '';
+      const slug = rawId.replace(/^button-/, '');
+      window.openVideoPopup?.({
+        title: slugToTitle(slug),
+      });
+      return;
+    }
+
+    const detailsBtn = e.target.closest?.('[data-group-id^="view-details-"], g[id^="view-details-"]');
+    if (detailsBtn) {
+      e.stopPropagation();
+      const rawId = detailsBtn.getAttribute('data-group-id') || detailsBtn.id || '';
+      const rawSlug = rawId.replace(/^view-details-/, '');
+      const slug = resolveAssetSlug(rawSlug);
+      const category = getCategoryFromSrc(src);
+      window.openImagePopup?.({
+        title: slugToTitle(rawSlug),
+        svgSrc: `/popup-images/${category}/${slug}.svg`,
+        pdfSrc: `/pdfs/${category}/${slug}.pdf`,
+      });
+      return;
+    }
+
     const popupTarget = e.target.closest('[data-popup]');
     if (popupTarget) {
       e.stopPropagation();
@@ -67,11 +151,18 @@ export default function SvgPage({
     onNavigatePage?.(pageIndex);
   };
 
+  const handlePointerDown = (e) => {
+    if (e.target.closest?.('[data-group-id^="button-"], [data-group-id^="view-details-"], g[id^="button-"], g[id^="view-details-"]')) {
+      e.stopPropagation();
+    }
+  };
+
   return (
     <div
       ref={hostRef}
       className={`page-svg ${className}`}
       style={style}
+      onPointerDown={handlePointerDown}
       onClick={handleClick}
       role="img"
       aria-label={label || 'Catalogue page'}

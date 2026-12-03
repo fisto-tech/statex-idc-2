@@ -18,7 +18,7 @@
 <text id="Yarn Hairiness Tester" fill="#666666" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="9.33333" font-weight="bold" letter-spacing="0em"><tspan x="238" y="144.846">Yarn Hairiness Tester</tspan></text>
 <text id="To measure the yarn hairiness in number, from 1 to 30 mm in steps of 1 mm" fill="#434343" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.6" letter-spacing="0em"><tspan x="238" y="170.036">To measure the yarn hairiness in number, from 1 to 30 mm in </tspan><tspan x="238" y="178.036">steps of 1 mm</tspan></text>
 <g id="Frame 178">
-<g id="yarn-video-button" filter="url(#filter1_d_448_685)">
+<g id="button-yarn-hairiness-tester" filter="url(#filter1_d_448_685)">
 <rect x="238" y="187" width="36.3781" height="10.2808" rx="2.37249" fill="#085417" shape-rendering="crispEdges"/>
 <g id="Frame 8">
 <g id="boxicons:play-filled">
@@ -27,7 +27,7 @@
 <text id="VIDEO" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="4.74498" font-weight="600" letter-spacing="0em"><tspan x="252.778" y="194.261">VIDEO</tspan></text>
 </g>
 </g>
-<g id="yarn-image-button" filter="url(#filter2_d_448_685)">
+<g id="view-details-yarn-hairiness-tester" filter="url(#filter2_d_448_685)">
 <rect x="279.045" y="187.007" width="49.4667" height="10.2667" rx="2.37249" fill="#E4E4E4" shape-rendering="crispEdges"/>
 <g id="Frame 9">
 <g id="carbon:folder-details-reference" clip-path="url(#clip1_448_685)">
@@ -52,7 +52,7 @@
 <text id="Mechanical Wrap Block With Electronic counter" fill="#666666" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="9.33333" font-weight="bold" letter-spacing="0em"><tspan x="95" y="101.846">Mechanical Wrap Block&#10;</tspan><tspan x="95" y="112.846">With Electronic counter</tspan></text>
 <text id="Wrap block to measure sliver and roving for hank testing." fill="#434343" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.6" letter-spacing="0em"><tspan x="124.795" y="132.036">Wrap block to measure sliver and </tspan><tspan x="151.701" y="140.036">roving for hank testing.</tspan></text>
 <g id="Frame 178_2">
-<g id="yarn-video-button_2" filter="url(#filter4_d_448_685)">
+<g id="button-mechanical-wrap-block-with-electronic-counter" filter="url(#filter4_d_448_685)">
 <rect x="111.533" y="156.801" width="36.3781" height="10.2808" rx="2.37249" fill="#085417" shape-rendering="crispEdges"/>
 <g id="Frame 8_2">
 <g id="boxicons:play-filled_2">
@@ -61,7 +61,7 @@
 <text id="VIDEO_2" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="4.74498" font-weight="600" letter-spacing="0em"><tspan x="126.311" y="164.062">VIDEO</tspan></text>
 </g>
 </g>
-<g id="yarn-image-button_2" filter="url(#filter5_d_448_685)">
+<g id="view-details-mechanical-wrap-block-with-electronic-counter" filter="url(#filter5_d_448_685)">
 <rect x="152.578" y="156.808" width="49.4667" height="10.2667" rx="2.37249" fill="#E4E4E4" shape-rendering="crispEdges"/>
 <g id="Frame 9_2">
 <g id="carbon:folder-details-reference_2" clip-path="url(#clip2_448_685)">
@@ -85,7 +85,7 @@
 <text id="Weetwo Evenness Tester" fill="#666666" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="9.33333" font-weight="bold" letter-spacing="0em"><tspan x="110.258" y="244.846">Weetwo Evenness </tspan><tspan x="170.086" y="255.846">Tester</tspan></text>
 <text id="To measure the unevenness, imperfections, and hairiness in yarn, roving, and sliver with two measuring head" fill="#434343" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.6" letter-spacing="0em"><tspan x="124.209" y="272.036">To measure the unevenness, </tspan><tspan x="104.587" y="280.036">imperfections, and hairiness in yarn, </tspan><tspan x="130.82" y="288.036">roving, and sliver with two </tspan><tspan x="157.661" y="296.036">measuring head</tspan></text>
 <g id="Frame 178_3">
-<g id="yarn-video-button_3" filter="url(#filter7_d_448_685)">
+<g id="button-weetwo-evenness-tester" filter="url(#filter7_d_448_685)">
 <rect x="100.533" y="299.801" width="36.3781" height="10.2808" rx="2.37249" fill="#085417" shape-rendering="crispEdges"/>
 <g id="Frame 8_3">
 <g id="boxicons:play-filled_3">
@@ -94,7 +94,7 @@
 <text id="VIDEO_3" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="4.74498" font-weight="600" letter-spacing="0em"><tspan x="115.311" y="307.062">VIDEO</tspan></text>
 </g>
 </g>
-<g id="yarn-image-button_3" filter="url(#filter8_d_448_685)">
+<g id="view-details-weetwo-evenness-tester" filter="url(#filter8_d_448_685)">
 <rect x="141.578" y="299.808" width="49.4667" height="10.2667" rx="2.37249" fill="#E4E4E4" shape-rendering="crispEdges"/>
 <g id="Frame 9_3">
 <g id="carbon:folder-details-reference_3" clip-path="url(#clip3_448_685)">
@@ -121,7 +121,7 @@
 <text id="CSP Table Top" fill="#666666" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="9.33333" font-weight="bold" letter-spacing="0em"><tspan x="131.975" y="407.313">CSP Table Top</tspan></text>
 <text id="Microprocessor-based to test lea strength and yarn count to calculate count strength product (CSP)" fill="#434343" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.6" letter-spacing="0em"><tspan x="113.139" y="431.036">Microprocessor-based to test lea&#10;</tspan><tspan x="105.253" y="439.036">strength and yarn count to calculate&#10;</tspan><tspan x="123.037" y="447.036">count strength product (CSP)</tspan></text>
 <g id="Frame 178_4">
-<g id="yarn-video-button_4" filter="url(#filter10_d_448_685)">
+<g id="button-csp-table-top" filter="url(#filter10_d_448_685)">
 <rect x="103.533" y="455.801" width="36.3781" height="10.2808" rx="2.37249" fill="#085417" shape-rendering="crispEdges"/>
 <g id="Frame 8_4">
 <g id="boxicons:play-filled_4">
@@ -130,7 +130,7 @@
 <text id="VIDEO_4" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="4.74498" font-weight="600" letter-spacing="0em"><tspan x="118.311" y="463.062">VIDEO</tspan></text>
 </g>
 </g>
-<g id="yarn-image-button_4" filter="url(#filter11_d_448_685)">
+<g id="view-details-csp-table-top" filter="url(#filter11_d_448_685)">
 <rect x="144.578" y="455.808" width="49.4667" height="10.2667" rx="2.37249" fill="#E4E4E4" shape-rendering="crispEdges"/>
 <g id="Frame 9_4">
 <g id="carbon:folder-details-reference_4" clip-path="url(#clip4_448_685)">
@@ -157,7 +157,7 @@
 <text id="Evenness Tester 600" fill="#666666" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="9.33333" font-weight="bold" letter-spacing="0em"><tspan x="228" y="286.246">Evenness Tester 600</tspan></text>
 <text id="To measure the unevenness, imperfections, and hairiness in yarn, roving, and sliver with single measuring head" fill="#434343" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.6" letter-spacing="0em"><tspan x="228" y="309.036">To measure the unevenness, imperfections, </tspan><tspan x="228" y="317.036">and hairiness in yarn, roving, and sliver with </tspan><tspan x="228" y="325.036">single measuring head</tspan></text>
 <g id="Frame 178_5">
-<g id="yarn-video-button_5" filter="url(#filter13_d_448_685)">
+<g id="button-evenness-tester-600" filter="url(#filter13_d_448_685)">
 <rect x="228" y="334.4" width="36.3781" height="10.2808" rx="2.37249" fill="#085417" shape-rendering="crispEdges"/>
 <g id="Frame 8_5">
 <g id="boxicons:play-filled_5">
@@ -166,7 +166,7 @@
 <text id="VIDEO_5" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="4.74498" font-weight="600" letter-spacing="0em"><tspan x="242.778" y="341.661">VIDEO</tspan></text>
 </g>
 </g>
-<g id="yarn-image-button_5" filter="url(#filter14_d_448_685)">
+<g id="view-details-evenness-tester-600" filter="url(#filter14_d_448_685)">
 <rect x="269.045" y="334.408" width="49.4667" height="10.2667" rx="2.37249" fill="#E4E4E4" shape-rendering="crispEdges"/>
 <g id="Frame 9_5">
 <g id="carbon:folder-details-reference_5">
@@ -195,7 +195,7 @@
 <text id="Precision CSP 777" fill="#666666" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="9.33333" font-weight="bold" letter-spacing="0em"><tspan x="234" y="433.846">Precision CSP </tspan><tspan x="234" y="444.846">777</tspan></text>
 <text id="Computer controlled , high precision mechanical component to achieve lea strength and yarn count to calculate count strength product (CSP)" fill="#434343" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.6" letter-spacing="0em"><tspan x="234" y="464.036">Computer controlled , high precision </tspan><tspan x="234" y="472.036">mechanical component to achieve lea </tspan><tspan x="234" y="480.036">strength and yarn count to calculate </tspan><tspan x="234" y="488.036">count strength product (CSP)</tspan></text>
 <g id="Frame 178_6">
-<g id="yarn-video-button_6" filter="url(#filter17_d_448_685)">
+<g id="button-precision-csp-777" filter="url(#filter17_d_448_685)">
 <rect x="231" y="495.4" width="36.3781" height="10.2808" rx="2.37249" fill="#085417" shape-rendering="crispEdges"/>
 <g id="Frame 8_6">
 <g id="boxicons:play-filled_6">
@@ -204,7 +204,7 @@
 <text id="VIDEO_6" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="4.74498" font-weight="600" letter-spacing="0em"><tspan x="245.778" y="502.661">VIDEO</tspan></text>
 </g>
 </g>
-<g id="yarn-image-button_6" filter="url(#filter18_d_448_685)">
+<g id="view-details-precision-csp-777" filter="url(#filter18_d_448_685)">
 <rect x="272.045" y="495.408" width="49.4667" height="10.2667" rx="2.37249" fill="#E4E4E4" shape-rendering="crispEdges"/>
 <g id="Frame 9_6">
 <g id="carbon:folder-details-reference_6">

@@ -24,7 +24,7 @@
 <text id="Synchronised Yarn Appearance Board Winder" fill="#666666" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="9" font-weight="bold" letter-spacing="0em"><tspan x="54.9062" y="98.7265">Synchronised Yarn Appearance </tspan><tspan x="135.994" y="109.726">Board Winder</tspan></text>
 <text id="Dual-motor, touch-screen controlled instrument that precisely winds yarn onto inspection boards with synchronized accuracy, variable speed, and automatic length control." fill="#434343" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.6" letter-spacing="0em"><tspan x="38.2875" y="126.036">Dual-motor, touch-screen controlled instrument that precisely </tspan><tspan x="34.0492" y="134.036">winds yarn onto inspection boards with synchronized accuracy, </tspan><tspan x="82.5625" y="142.036">variable speed, and automatic length control.</tspan></text>
 <g id="Frame 178">
-<g id="yarn-video-button" filter="url(#filter1_d_448_1069)">
+<g id="button-synchronised-yarn-appearance-board-winder" filter="url(#filter1_d_448_1069)">
 <rect x="109" y="151" width="36.3781" height="10.2808" rx="2.37249" fill="#085417" shape-rendering="crispEdges"/>
 <g id="Frame 8">
 <g id="boxicons:play-filled">
@@ -33,7 +33,7 @@
 <text id="VIDEO" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="4.74498" font-weight="600" letter-spacing="0em"><tspan x="123.778" y="158.261">VIDEO</tspan></text>
 </g>
 </g>
-<g id="yarn-image-button" filter="url(#filter2_d_448_1069)">
+<g id="view-details-synchronised-yarn-appearance-board-winder" filter="url(#filter2_d_448_1069)">
 <rect x="150.045" y="151.007" width="49.4667" height="10.2667" rx="2.37249" fill="#E4E4E4" shape-rendering="crispEdges"/>
 <g id="Frame 9">
 <g id="carbon:folder-details-reference" clip-path="url(#clip1_448_1069)">
@@ -57,7 +57,7 @@
 <text id="Motorised yarn Appearance Board Winder" fill="#666666" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="9.33333" font-weight="bold" letter-spacing="0em"><tspan x="231" y="222.846">Motorised yarn </tspan><tspan x="231" y="233.846">Appearance Board Winder</tspan></text>
 <text id="Table-top instrument that smoothly and accurately winds yarn onto inspection boards with adjustable wraps per inch." fill="#434343" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.6" letter-spacing="0em"><tspan x="231" y="253.036">Table-top instrument that smoothly and </tspan><tspan x="231" y="261.036">accurately winds yarn onto inspection </tspan><tspan x="231" y="269.036">boards with adjustable wraps per inch.</tspan></text>
 <g id="Frame 178_2">
-<g id="yarn-video-button_2" filter="url(#filter4_d_448_1069)">
+<g id="button-motorised-yarn-appearance-board-winder" filter="url(#filter4_d_448_1069)">
 <rect x="231" y="284.4" width="36.3781" height="10.2808" rx="2.37249" fill="#085417" shape-rendering="crispEdges"/>
 <g id="Frame 8_2">
 <g id="boxicons:play-filled_2">
@@ -66,7 +66,7 @@
 <text id="VIDEO_2" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="4.74498" font-weight="600" letter-spacing="0em"><tspan x="245.778" y="291.661">VIDEO</tspan></text>
 </g>
 </g>
-<g id="yarn-image-button_2" filter="url(#filter5_d_448_1069)">
+<g id="view-details-motorised-yarn-appearance-board-winder" filter="url(#filter5_d_448_1069)">
 <rect x="272.045" y="284.408" width="49.4667" height="10.2667" rx="2.37249" fill="#E4E4E4" shape-rendering="crispEdges"/>
 <g id="Frame 9_2">
 <g id="carbon:folder-details-reference_2">
@@ -90,7 +90,7 @@
 <text id="Fabric Strength Tester" fill="#666666" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="9.33333" font-weight="bold" letter-spacing="0em"><tspan x="241" y="456.846">Fabric Strength Tester</tspan></text>
 <text id="Rugged, microcontroller-based CRE instrument that accurately measures fabric strength up to 350 kg , optional upto 2000 kg." fill="#434343" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.6" letter-spacing="0em"><tspan x="241" y="479.036">Rugged, microcontroller-based CRE instrument that accurately </tspan><tspan x="241" y="487.036">measures fabric strength up to 350 kg , optional upto 2000 kg.</tspan></text>
 <g id="Frame 178_3">
-<g id="yarn-video-button_3" filter="url(#filter7_d_448_1069)">
+<g id="button-fabric-strength-tester" filter="url(#filter7_d_448_1069)">
 <rect x="241" y="497.4" width="36.3781" height="10.2808" rx="2.37249" fill="#085417" shape-rendering="crispEdges"/>
 <g id="Frame 8_3">
 <g id="boxicons:play-filled_3">
@@ -99,7 +99,7 @@
 <text id="VIDEO_3" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="4.74498" font-weight="600" letter-spacing="0em"><tspan x="255.778" y="504.661">VIDEO</tspan></text>
 </g>
 </g>
-<g id="yarn-image-button_3" filter="url(#filter8_d_448_1069)">
+<g id="view-details-fabric-strength-tester" filter="url(#filter8_d_448_1069)">
 <rect x="282.045" y="497.408" width="49.4667" height="10.2667" rx="2.37249" fill="#E4E4E4" shape-rendering="crispEdges"/>
 <g id="Frame 9_3">
 <g id="carbon:folder-details-reference_3">
@@ -126,7 +126,7 @@
 </g>
 <text id="Yarn appearance board winder -ECNO is used to wind the yarn evenly on black board for visual inspection" fill="#434343" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.6" letter-spacing="0em"><tspan x="73.4242" y="354.036">Yarn appearance board winder -ECNO is used to </tspan><tspan x="80.7797" y="362.036">wind the yarn evenly on black board for visual </tspan><tspan x="174.689" y="370.036">inspection</tspan></text>
 <g id="Frame 178_4">
-<g id="yarn-video-button_4" filter="url(#filter10_d_448_1069)">
+<g id="button-yarn-appearance-board-winder-ecno" filter="url(#filter10_d_448_1069)">
 <rect x="114" y="379" width="36.3781" height="10.2808" rx="2.37249" fill="#085417" shape-rendering="crispEdges"/>
 <g id="Frame 8_4">
 <g id="boxicons:play-filled_4">
@@ -135,7 +135,7 @@
 <text id="VIDEO_4" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="4.74498" font-weight="600" letter-spacing="0em"><tspan x="128.778" y="386.261">VIDEO</tspan></text>
 </g>
 </g>
-<g id="yarn-image-button_4" filter="url(#filter11_d_448_1069)">
+<g id="view-details-yarn-appearance-board-winder-ecno" filter="url(#filter11_d_448_1069)">
 <rect x="155.045" y="379.007" width="49.4667" height="10.2667" rx="2.37249" fill="#E4E4E4" shape-rendering="crispEdges"/>
 <g id="Frame 9_4">
 <g id="carbon:folder-details-reference_4" clip-path="url(#clip2_448_1069)">

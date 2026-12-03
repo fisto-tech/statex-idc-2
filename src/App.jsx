@@ -7,6 +7,8 @@ import Flipbook from './components/Flipbook';
 import ContentsModal from './components/ContentsModal';
 import ThumbnailsModal from './components/ThumbnailsModal';
 import ShareModal from './components/ShareModal';
+import VideoPopupModal from './components/VideoPopupModal';
+import ImagePopupModal from './components/ImagePopupModal';
 import {
   IconBook,
   IconMenu,
@@ -51,6 +53,22 @@ export default function App() {
   const [tocOpen, setTocOpen] = useState(false);
   const [thumbsOpen, setThumbsOpen] = useState(false);
   const [shareOpen, setShareOpen] = useState(false);
+  const [videoPopup, setVideoPopup] = useState(null);
+  const [imagePopup, setImagePopup] = useState(null);
+  const [popupShareData, setPopupShareData] = useState(null);
+
+  useEffect(() => {
+    const onOpenVideo = (e) => setVideoPopup(e.detail || {});
+    const onOpenImage = (e) => setImagePopup(e.detail || {});
+    window.addEventListener('statex:open-video', onOpenVideo);
+    window.addEventListener('statex:open-image', onOpenImage);
+    window.openVideoPopup = (detail) => setVideoPopup(detail || {});
+    window.openImagePopup = (detail) => setImagePopup(detail || {});
+    return () => {
+      window.removeEventListener('statex:open-video', onOpenVideo);
+      window.removeEventListener('statex:open-image', onOpenImage);
+    };
+  }, []);
   const [bgmOn, setBgmOn] = useState(false);
   const [isFullscreen, setIsFullscreen] = useState(false);
   const bgmRef = useRef(null);
@@ -62,6 +80,29 @@ export default function App() {
   const toastTimer = useRef(null);
 
   const flip = useFlipbook(pages.length, { duration: 860 });
+  const flipSoundRef = useRef(null);
+  const prevPageKeyRef = useRef(null);
+
+  useEffect(() => {
+    const sound = new Audio('/pageflip.mp3');
+    sound.volume = 0.55;
+    flipSoundRef.current = sound;
+    return () => {
+      flipSoundRef.current = null;
+    };
+  }, []);
+
+  useEffect(() => {
+    const key = flip.currentPages.join(',');
+    if (prevPageKeyRef.current !== null && prevPageKeyRef.current !== key) {
+      const sound = flipSoundRef.current;
+      if (sound) {
+        sound.currentTime = 0;
+        sound.play().catch(() => {});
+      }
+    }
+    prevPageKeyRef.current = key;
+  }, [flip.currentPages]);
 
   const showToast = useCallback((msg) => {
     setToastMsg(msg);
@@ -307,10 +348,10 @@ export default function App() {
             className="tool tool--icon"
             onClick={() => {
               setAutoplay(false);
-              flip.goToPage(1);
+              flip.goToPage(0);
             }}
-            title="First page"
-            aria-label="First page"
+            title="Home page"
+            aria-label="Home page"
           >
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
               <polyline points="11 17 6 12 11 7" />
@@ -434,7 +475,28 @@ export default function App() {
 
           <div className="mobile-topbar__right">
             <div className="mobile-topbar__pager">
-              <strong>{flip.currentPages[0] || 1}</strong> / {pages.length}
+              <input
+                type="text"
+                inputMode="numeric"
+                className="mobile-topbar__input"
+                aria-label="Current page number"
+                value={pageInput != null ? pageInput : String(currentPageNum)}
+                onFocus={(e) => {
+                  setPageInput(String(currentPageNum));
+                  e.target.select();
+                }}
+                onChange={(e) => setPageInput(e.target.value.replace(/\D/g, ''))}
+                onKeyDown={(e) => {
+                  if (e.key === 'Enter') {
+                    e.currentTarget.blur();
+                  } else if (e.key === 'Escape') {
+                    setPageInput(null);
+                    e.currentTarget.blur();
+                  }
+                }}
+                onBlur={commitPageInput}
+              />
+              <span>/ {pages.length}</span>
             </div>
             <button
               type="button"
@@ -482,26 +544,6 @@ export default function App() {
                   <IconShare />
                 </span>
                 <span className="mobile-menu__label">Share</span>
-                <span className="mobile-menu__arrow">›</span>
-              </button>
-
-              <button
-                type="button"
-                className="mobile-menu__item"
-                role="menuitem"
-                onClick={() => {
-                  setMobileMenuOpen(false);
-                  handleDownload();
-                }}
-              >
-                <span className="mobile-menu__icon">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
-                    <polyline points="7 10 12 15 17 10" />
-                    <line x1="12" y1="15" x2="12" y2="3" />
-                  </svg>
-                </span>
-                <span className="mobile-menu__label">Download</span>
                 <span className="mobile-menu__arrow">›</span>
               </button>
             </div>
@@ -567,11 +609,22 @@ export default function App() {
         <div className="zoom-pill">
           <button
             type="button"
+            className="tool tool--icon"
+            onClick={zoomIn}
+            disabled={zoom >= ZOOM_MAX}
+            aria-label="Zoom in"
+            title="Zoom in (+)"
+          >
+            <IconZoomIn />
+          </button>
+          <button
+            type="button"
             className="zoom-label"
             onClick={resetZoom}
-            title="Reset zoom (0)"
+            title="Reset zoom to 100%"
+            style={{ background: 'transparent', border: 0, cursor: 'pointer', color: 'inherit' }}
           >
-            Zoom :
+            {Math.round(zoom * 100)}%
           </button>
           <button
             type="button"
@@ -582,16 +635,6 @@ export default function App() {
             title="Zoom out (-)"
           >
             <IconZoomOut />
-          </button>
-          <button
-            type="button"
-            className="tool tool--icon"
-            onClick={zoomIn}
-            disabled={zoom >= ZOOM_MAX}
-            aria-label="Zoom in"
-            title="Zoom in (+)"
-          >
-            <IconZoomIn />
           </button>
         </div>
       </div>
@@ -619,12 +662,42 @@ export default function App() {
 
       {/* Share Modal */}
       <ShareModal
-        open={shareOpen}
-        onClose={() => setShareOpen(false)}
-        url={shareUrl}
-        title={`${catalogue.issuer} — ${catalogue.title}`}
-        description={`Explore the interactive ${catalogue.title} (${catalogue.subtitle}) digital flipbook catalogue:`}
+        open={shareOpen || Boolean(popupShareData)}
+        onClose={() => {
+          setShareOpen(false);
+          setPopupShareData(null);
+        }}
+        url={popupShareData?.url || shareUrl}
+        title={popupShareData?.title || `${catalogue.issuer} — ${catalogue.title}`}
+        description={
+          popupShareData?.description ||
+          `Explore the interactive ${catalogue.title} (${catalogue.subtitle}) digital flipbook catalogue:`
+        }
         toast={showToast}
+      />
+
+      {/* Video Popup Modal */}
+      <VideoPopupModal
+        open={Boolean(videoPopup)}
+        onClose={() => setVideoPopup(null)}
+        videoUrl={videoPopup?.videoUrl}
+        title={videoPopup?.title}
+      />
+
+      {/* Image (SVG) Popup Modal */}
+      <ImagePopupModal
+        open={Boolean(imagePopup)}
+        onClose={() => setImagePopup(null)}
+        svgSrc={imagePopup?.svgSrc}
+        pdfSrc={imagePopup?.pdfSrc}
+        title={imagePopup?.title}
+        onShare={() =>
+          setPopupShareData({
+            title: imagePopup?.title || `${catalogue.issuer} — ${catalogue.title}`,
+            url: shareUrl,
+            description: `Check out ${imagePopup?.title || 'this Statex instrument'}:`,
+          })
+        }
       />
 
       {toastMsg && (
