@@ -1,0 +1,26 @@
+{
+  "name": "flipbook-catalogue",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "optimize:svgs": "node tools/optimize-svgs.mjs",
+    "predev": "node tools/optimize-svgs.mjs",
+    "prebuild": "node tools/optimize-svgs.mjs",
+    "dev": "vite --host 0.0.0.0 --port 5173",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 4173"
+  },
+  "dependencies": {
+    "jquery": "^3.8.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "turn.js": "^1.0.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "playwright": "^1.49.0",
+    "sharp": "^0.35.5",
+    "vite": "^5.4.11"
+  }
+}

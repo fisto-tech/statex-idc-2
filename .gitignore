@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+.env
+.env.*
+tools/.svg-opt-cache.json
+
+
+svg-image/
+*.zip
