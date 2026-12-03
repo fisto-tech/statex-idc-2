@@ -143,6 +143,44 @@ export default function SvgPage({
       return;
     }
 
+    const addressEl = e.target.closest?.('[data-group-id="address-group"], #address-group');
+    if (addressEl) {
+      e.stopPropagation();
+      window.open(
+        'https://www.google.com/maps/search/?api=1&query=Statex+Electronics+E-49+SIDCO+Industrial+Estate+Kurichi+Coimbatore+641021+India',
+        '_blank',
+        'noopener,noreferrer'
+      );
+      return;
+    }
+
+    const phoneEl = e.target.closest?.('[data-group-id^="phone-"], [id^="phone-"]');
+    if (phoneEl) {
+      e.stopPropagation();
+      const rawPhoneId = phoneEl.getAttribute('data-group-id') || phoneEl.id || '';
+      const num = rawPhoneId.replace(/^phone-/, '').replace(/\s+/g, '');
+      window.location.href = `tel:${num}`;
+      return;
+    }
+
+    const emailEl = e.target.closest?.(
+      '[data-group-id="sales.statex@statexengg.com"], [id="sales.statex@statexengg.com"]'
+    );
+    if (emailEl) {
+      e.stopPropagation();
+      window.location.href = 'mailto:sales.statex@statexengg.com';
+      return;
+    }
+
+    const websiteEl = e.target.closest?.(
+      '[data-group-id="www.statexengg.com"], [id="www.statexengg.com"]'
+    );
+    if (websiteEl) {
+      e.stopPropagation();
+      window.open('https://www.statexengg.com', '_blank', 'noopener,noreferrer');
+      return;
+    }
+
     const target = e.target.closest('[data-go-to-page]');
     if (!target) return;
     const pageIndex = parseInt(target.dataset.goToPage, 10);
@@ -152,20 +190,51 @@ export default function SvgPage({
   };
 
   const handlePointerDown = (e) => {
-    if (e.target.closest?.('[data-group-id^="button-"], [data-group-id^="view-details-"], g[id^="button-"], g[id^="view-details-"]')) {
+    if (
+      e.target.closest?.(
+        '[data-group-id^="button-"], [data-group-id^="view-details-"], g[id^="button-"], g[id^="view-details-"], [data-group-id="address-group"], #address-group, [data-group-id^="phone-"], [id^="phone-"], [data-group-id="sales.statex@statexengg.com"], [id="sales.statex@statexengg.com"], [data-group-id="www.statexengg.com"], [id="www.statexengg.com"]'
+      )
+    ) {
       e.stopPropagation();
     }
   };
 
+  const isContactPage =
+    (src && src.toLowerCase().includes('contact')) ||
+    (label && label.toLowerCase().includes('contact'));
+
   return (
     <div
-      ref={hostRef}
       className={`page-svg ${className}`}
       style={style}
       onPointerDown={handlePointerDown}
       onClick={handleClick}
       role="img"
       aria-label={label || 'Catalogue page'}
-    />
+    >
+      <div
+        ref={hostRef}
+        style={{ position: 'absolute', inset: 0, width: '100%', height: '100%' }}
+      />
+      {isContactPage && (
+        <iframe
+          title="Statex Electronics Location Map"
+          src="https://maps.google.com/maps?q=Statex+Electronics,+E-49,+SIDCO+Industrial+Estate,+Kurichi,+Coimbatore,+Tamil+Nadu+641021,+India&t=&z=15&ie=UTF8&iwloc=&output=embed"
+          loading="lazy"
+          referrerPolicy="no-referrer-when-downgrade"
+          onPointerDown={(e) => e.stopPropagation()}
+          style={{
+            position: 'absolute',
+            left: '4.12%',
+            top: '70.34%',
+            width: '34.97%',
+            height: '15.77%',
+            border: '1px solid #23B2B9',
+            zIndex: 5,
+            background: '#f7fafd',
+          }}
+        />
+      )}
+    </div>
   );
 }

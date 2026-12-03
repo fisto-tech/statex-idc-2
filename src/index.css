@@ -740,8 +740,6 @@ button { font-family: inherit; }
   width: 100%;
   height: 100%;
   overflow: hidden;
-  contain: layout style paint;
-  transform: translateZ(0);
 }
 .page-svg > svg {
   display: block;
@@ -749,6 +747,17 @@ button { font-family: inherit; }
   height: 100%;
   text-rendering: optimizeSpeed;
   shape-rendering: optimizeSpeed;
+}
+
+[data-group-id="address-group"],
+#address-group,
+[data-group-id^="phone-"],
+[id^="phone-"],
+[data-group-id="sales.statex@statexengg.com"],
+[id="sales.statex@statexengg.com"],
+[data-group-id="www.statexengg.com"],
+[id="www.statexengg.com"] {
+  cursor: pointer;
 }
 
 /* Interactive SVG image hover scaling (group hover removed, images scale on hover) */

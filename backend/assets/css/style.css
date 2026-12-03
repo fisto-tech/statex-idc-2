@@ -1,0 +1,1154 @@
+/* Statex-IDC Minimal Theme Stylesheet */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  /* Client Minimal Color Palette */
+  --brand-cyan: #00bcba;
+  --ink-dark: #172554;
+  --ink-slate: #1E293B;
+  --surface-light: #FAF7F2;
+  --accent-orange: #FF6B35;
+  --accent-coral: #FF4343;
+  --accent-gold: #FFB000;
+
+  /* Semantic UI Tokens */
+  --bg-main: #FFFFFF;
+  --bg-secondary: var(--surface-light);
+  --text-main: var(--ink-dark);
+  --text-body: var(--ink-slate);
+  --text-muted: #64748B;
+  --border-color: #E2E8F0;
+
+  /* Theme Compatibility Tokens */
+  --gold-primary: var(--brand-cyan);
+  --gold-dark: var(--ink-dark);
+  --gold-light: var(--brand-cyan);
+  --gold-50: var(--surface-light);
+  --gold-100: rgba(0, 188, 186, 0.08);
+  --text-secondary: var(--text-muted);
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: var(--bg-secondary);
+  color: var(--text-body);
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+@media (min-width: 768px) {
+  body {
+    overflow: hidden;
+    height: 100vh;
+    height: 100dvh;
+  }
+}
+
+/* Custom Table Scroll Styling (Modern Web Guidance) */
+.custom-table-scroll {
+  overflow-y: auto;
+  overflow-x: auto;
+  scrollbar-gutter: stable;
+  overscroll-behavior: contain;
+}
+
+.product-catalog-table {
+  border-collapse: separate;
+  border-spacing: 0;
+  border-top: 1px solid #CBD5E1;
+}
+
+.product-catalog-table thead {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 20;
+}
+
+.product-catalog-table thead th {
+  border-bottom: 1px solid #334155;
+  border-right: 1px solid #334155;
+}
+
+.product-catalog-table thead th:last-child {
+  border-right: none;
+}
+
+.category-sticky-cell {
+  position: sticky;
+  top: var(--thead-h, 36px);
+  z-index: 10;
+  background-color: #e5e5e7;
+  color: #172554;
+  border-bottom: 1px solid #CBD5E1;
+}
+
+.product-catalog-table tbody.category-group tr.product-row {
+  background-color: #FFFFFF;
+}
+
+.product-catalog-table tbody.category-group tr.product-row td {
+  background-color: #FFFFFF;
+  border-bottom: 1px solid #CBD5E1;
+  border-right: 1px solid #CBD5E1;
+}
+
+.product-catalog-table tbody.category-group tr.product-row td:last-child {
+  border-right: none;
+}
+
+.mobile-category-sticky {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background-color: #e5e5e7;
+  color: #172554;
+  border: 1px solid #CBD5E1;
+}
+
+.custom-table-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.custom-table-scroll::-webkit-scrollbar-track {
+  background: var(--surface-light);
+}
+.custom-table-scroll::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 4px;
+}
+.custom-table-scroll::-webkit-scrollbar-thumb:hover {
+  background: var(--brand-cyan);
+}
+
+/* Heading & Brand Text Utilities */
+.golden-heading {
+  color: var(--ink-dark);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.golden-subheading {
+  color: var(--brand-cyan);
+  font-weight: 600;
+}
+
+.golden-border {
+  border-color: var(--border-color);
+}
+
+.golden-border-active {
+  border-color: var(--brand-cyan);
+}
+
+.bg-gold-subtle {
+  background-color: var(--surface-light);
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--surface-light);
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--brand-cyan);
+}
+
+/* Modern Dialog Styling (Adhering to Modern Web Guidance) */
+dialog:modal {
+  overscroll-behavior: contain;
+  border: 1px solid var(--border-color);
+  box-shadow: 0 25px 50px -12px rgba(37, 37, 37, 0.25);
+  padding: 0;
+  background: #FFFFFF;
+  border-radius: 1rem;
+  margin: auto !important;
+}
+
+/* Explicit Dialog Width Constraints to prevent overstretching */
+#confirmModal {
+  width: 90vw !important;
+  max-width: 390px !important;
+  border-radius: 1.25rem !important;
+  margin: auto !important;
+}
+
+#editMetaModal {
+  width: 90vw !important;
+  max-width: 440px !important;
+  margin: auto !important;
+}
+
+#viewModal {
+  width: 90vw !important;
+  max-width: 600px !important;
+  margin: auto !important;
+}
+
+#mediaModal {
+  width: 90vw !important;
+  max-width: 560px !important;
+  margin: auto !important;
+}
+
+dialog::backdrop {
+  background: rgba(25, 25, 25, 0.6);
+  backdrop-filter: blur(4px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+/* Top-Right Popover Toast Notifications (Modern Web Guidance) */
+.statex-toast-popover {
+  position: fixed;
+  inset: 1.25rem 1.25rem auto auto;
+  margin: 0;
+  z-index: 1000000;
+  opacity: 0;
+  transform: translateY(-0.75rem);
+  transition: opacity 0.22s ease, transform 0.22s ease, display 0.22s ease, overlay 0.22s ease;
+  transition-behavior: allow-discrete;
+}
+
+.statex-toast-popover:is(:popover-open, .\:popover-open) {
+  display: flex;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@starting-style {
+  .statex-toast-popover:is(:popover-open, .\:popover-open) {
+    opacity: 0;
+    transform: translateY(-0.75rem);
+  }
+}
+
+@supports not selector(:popover-open) {
+  [popover].statex-toast-popover:not(.\:popover-open) {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .statex-toast-popover {
+    transition: none;
+    transform: none;
+  }
+}
+
+/* Smooth fade in for dialog */
+dialog[open] {
+  animation: modal-fade-in 0.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes modal-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Drag and Drop Upload Box Highlight */
+.dropzone-active {
+  border-color: var(--brand-cyan) !important;
+  background-color: rgba(0, 188, 186, 0.05) !important;
+  transform: scale(1.005);
+}
+
+/* Desktop VW Scaling Mode: strictly applies VW units for layout, padding, font sizes, margins */
+@media (min-width: 1024px) {
+  /* ========================================================= */
+  /* Modals VW Scaling System for Desktop */
+  /* ========================================================= */
+  dialog:modal {
+    border-radius: 0.8vw !important;
+    margin: auto !important;
+    box-shadow: 0 1.5vw 3vw -0.8vw rgba(37, 37, 37, 0.25) !important;
+  }
+
+  /* 1. Confirmation Modal (#confirmModal) */
+  #confirmModal {
+    width: 24vw !important;
+    max-width: 26vw !important;
+    border-radius: 0.8vw !important;
+  }
+  .confirm-modal-content {
+    padding: 1.3vw !important;
+  }
+  .confirm-modal-icon {
+    width: 2.6vw !important;
+    height: 2.6vw !important;
+    border-radius: 0.6vw !important;
+    margin-bottom: 0.6vw !important;
+  }
+  .confirm-modal-icon svg {
+    width: 1.3vw !important;
+    height: 1.3vw !important;
+  }
+  .confirm-modal-title {
+    font-size: 1.05vw !important;
+    line-height: 1.3vw !important;
+  }
+  .confirm-modal-desc {
+    font-size: 0.72vw !important;
+    line-height: 1vw !important;
+    margin-top: 0.3vw !important;
+    max-width: 18vw !important;
+  }
+  .confirm-modal-actions {
+    margin-top: 0.9vw !important;
+    gap: 0.5vw !important;
+  }
+  .confirm-modal-btn {
+    padding: 0.4vw 0.85vw !important;
+    font-size: 0.75vw !important;
+    border-radius: 0.4vw !important;
+  }
+
+  /* 2. Product Form Modal (#productFormModal) */
+  #productFormModal {
+    width: 34vw !important;
+    max-width: 36vw !important;
+    border-radius: 0.8vw !important;
+  }
+  #productFormModal > form > div:first-child {
+    padding: 0.85vw 1.2vw !important;
+  }
+  #productFormModalTitle {
+    font-size: 1.1vw !important;
+    line-height: 1.35vw !important;
+  }
+  #productFormCloseBtn,
+  #productFormModal > form > div:first-child button[command="close"] {
+    width: 1.6vw !important;
+    height: 1.6vw !important;
+    border-radius: 0.38vw !important;
+    color: var(--accent-coral, #FF4343) !important;
+    background-color: rgba(255, 67, 67, 0.12) !important;
+    border: 0.08vw solid rgba(255, 67, 67, 0.28) !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    cursor: pointer !important;
+    transition: all 0.2s ease !important;
+  }
+  #productFormCloseBtn:hover,
+  #productFormModal > form > div:first-child button[command="close"]:hover {
+    color: #ffffff !important;
+    background-color: var(--accent-coral, #FF4343) !important;
+    border-color: var(--accent-coral, #FF4343) !important;
+  }
+  #productFormCloseBtn svg,
+  #productFormModal > form > div:first-child button[command="close"] svg {
+    width: 0.95vw !important;
+    height: 0.95vw !important;
+    color: inherit !important;
+    stroke: currentColor !important;
+    stroke-width: 2.2 !important;
+  }
+  #productFormModal .space-y-4 {
+    padding: 0.9vw 1.2vw !important;
+    gap: 0.65vw !important;
+  }
+  #productFormModal label {
+    font-size: 0.75vw !important;
+    margin-bottom: 0.22vw !important;
+  }
+  #productFormModal input,
+  #productFormModal select,
+  #productFormModal textarea {
+    padding: 0.45vw 0.75vw !important;
+    font-size: 0.78vw !important;
+    border-radius: 0.4vw !important;
+  }
+  #productFormModal textarea {
+    min-height: 4vw !important;
+  }
+  #productFormModal > form > div:last-child {
+    padding: 0.6vw 1.2vw !important;
+    gap: 0.5vw !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+  }
+  #productFormCancelBtn {
+    width: auto !important;
+    height: auto !important;
+    padding: 0.4vw 0.95vw !important;
+    font-size: 0.8vw !important;
+    line-height: 1vw !important;
+    font-weight: 600 !important;
+    border-radius: 0.4vw !important;
+    color: #64748B !important;
+    background-color: #ffffff !important;
+    border: 0.08vw solid #E2E8F0 !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    cursor: pointer !important;
+    transition: all 0.15s ease !important;
+  }
+  #productFormCancelBtn:hover {
+    background-color: #FAF7F2 !important;
+    color: #172554 !important;
+    border-color: #CBD5E1 !important;
+  }
+  #saveProductSubmitBtn {
+    width: auto !important;
+    height: auto !important;
+    padding: 0.4vw 1.1vw !important;
+    font-size: 0.8vw !important;
+    line-height: 1vw !important;
+    font-weight: 600 !important;
+    border-radius: 0.4vw !important;
+    background-color: var(--brand-cyan, #00bcba) !important;
+    color: #ffffff !important;
+    border: none !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    box-shadow: 0 0.1vw 0.25vw rgba(0, 188, 186, 0.25) !important;
+    cursor: pointer !important;
+    transition: all 0.15s ease !important;
+  }
+  #saveProductSubmitBtn:hover {
+    background-color: #00a3a1 !important;
+  }
+
+  /* 3. Edit Metadata Modal (#editMetaModal) */
+  #editMetaModal {
+    width: 30vw !important;
+    max-width: 32vw !important;
+    border-radius: 0.8vw !important;
+  }
+  #editMetaModal > form > div:first-child {
+    padding: 0.85vw 1.2vw !important;
+  }
+  #editMetaModalTitle {
+    font-size: 1.1vw !important;
+    line-height: 1.35vw !important;
+  }
+  #editMetaCloseBtn,
+  #editMetaModal > form > div:first-child button[command="close"] {
+    width: 1.6vw !important;
+    height: 1.6vw !important;
+    border-radius: 0.38vw !important;
+    color: var(--accent-coral, #FF4343) !important;
+    background-color: rgba(255, 67, 67, 0.12) !important;
+    border: 0.08vw solid rgba(255, 67, 67, 0.28) !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    cursor: pointer !important;
+    transition: all 0.2s ease !important;
+  }
+  #editMetaCloseBtn:hover,
+  #editMetaModal > form > div:first-child button[command="close"]:hover {
+    color: #ffffff !important;
+    background-color: var(--accent-coral, #FF4343) !important;
+    border-color: var(--accent-coral, #FF4343) !important;
+  }
+  #editMetaCloseBtn svg,
+  #editMetaModal > form > div:first-child button[command="close"] svg {
+    width: 0.95vw !important;
+    height: 0.95vw !important;
+    color: inherit !important;
+    stroke: currentColor !important;
+    stroke-width: 2.2 !important;
+  }
+  #editMetaModal .space-y-4 {
+    padding: 0.9vw 1.2vw !important;
+    gap: 0.65vw !important;
+  }
+  #editMetaModal label {
+    font-size: 0.75vw !important;
+    margin-bottom: 0.22vw !important;
+  }
+  #editMetaModal input {
+    padding: 0.45vw 0.75vw !important;
+    font-size: 0.78vw !important;
+    border-radius: 0.4vw !important;
+  }
+  #editMetaModal > form > div:last-child {
+    padding: 0.6vw 1.2vw !important;
+    gap: 0.5vw !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+  }
+  #editMetaCancelBtn {
+    width: auto !important;
+    height: auto !important;
+    padding: 0.4vw 0.95vw !important;
+    font-size: 0.8vw !important;
+    line-height: 1vw !important;
+    font-weight: 600 !important;
+    border-radius: 0.4vw !important;
+    color: #64748B !important;
+    background-color: #ffffff !important;
+    border: 0.08vw solid #E2E8F0 !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    cursor: pointer !important;
+    transition: all 0.15s ease !important;
+  }
+  #editMetaCancelBtn:hover {
+    background-color: #FAF7F2 !important;
+    color: #172554 !important;
+    border-color: #CBD5E1 !important;
+  }
+  #saveMetaSubmitBtn,
+  #editMetaModal button[type="submit"] {
+    width: auto !important;
+    height: auto !important;
+    padding: 0.4vw 1.1vw !important;
+    font-size: 0.8vw !important;
+    line-height: 1vw !important;
+    font-weight: 600 !important;
+    border-radius: 0.4vw !important;
+    background-color: var(--brand-cyan, #00bcba) !important;
+    color: #ffffff !important;
+    border: none !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    box-shadow: 0 0.1vw 0.25vw rgba(0, 188, 186, 0.25) !important;
+    cursor: pointer !important;
+    transition: all 0.15s ease !important;
+  }
+  #saveMetaSubmitBtn:hover,
+  #editMetaModal button[type="submit"]:hover {
+    background-color: #00a3a1 !important;
+  }
+
+  /* 4. Product Media Preview Modal (#viewModal) */
+  #viewModal {
+    width: 58vw !important;
+    max-width: 62vw !important;
+    max-height: 92dvh !important;
+    border-radius: 0.8vw !important;
+  }
+  #viewModal > div > div:first-child {
+    padding: 0.9vw 1.25vw !important;
+  }
+  #viewProductCategory {
+    font-size: 0.68vw !important;
+    padding: 0.14vw 0.5vw !important;
+    border-radius: 0.25vw !important;
+  }
+  #viewModalTitle {
+    font-size: 1.15vw !important;
+    line-height: 1.4vw !important;
+    margin-top: 0.15vw !important;
+  }
+  #viewModal button[command="close"] {
+    width: 1.75vw !important;
+    height: 1.75vw !important;
+    border-radius: 0.38vw !important;
+    color: var(--accent-coral, #FF4343) !important;
+    background-color: rgba(255, 67, 67, 0.1) !important;
+  }
+  #viewModal button[command="close"]:hover {
+    color: #ffffff !important;
+    background-color: var(--accent-coral, #FF4343) !important;
+  }
+  #viewModal button[command="close"] svg {
+    width: 0.95vw !important;
+    height: 0.95vw !important;
+    color: inherit !important;
+    stroke: currentColor !important;
+  }
+  #viewModal > div > div:nth-child(2) {
+    padding: 0 !important;
+  }
+  #viewProductDescription {
+    padding: 0.6vw 1.25vw !important;
+    font-size: 0.78vw !important;
+    line-height: 1.1vw !important;
+  }
+  #viewVideoContainer {
+    border-radius: 0 !important;
+    font-size: 0.8vw !important;
+  }
+
+  /* 5. Product Media Management Modal (#mediaModal) */
+  #mediaModal {
+    width: 36vw !important;
+    max-width: 38vw !important;
+    max-height: 90vh !important;
+    border-radius: 0.8vw !important;
+  }
+  #mediaModal > div {
+    display: flex !important;
+    flex-direction: column !important;
+    height: 100% !important;
+    max-height: 90vh !important;
+  }
+  #mediaModal > div > div:first-child {
+    flex-shrink: 0 !important;
+    padding: 0.9vw 1.3vw !important;
+  }
+  #modalProductCategory {
+    font-size: 0.72vw !important;
+    padding: 0.15vw 0.5vw !important;
+    border-radius: 0.28vw !important;
+  }
+  #mediaModal > div > div:first-child span.text-xs {
+    font-size: 0.72vw !important;
+  }
+  #mediaModalTitle {
+    font-size: 1.2vw !important;
+    line-height: 1.5vw !important;
+  }
+  #mediaModalCloseBtn,
+  #mediaModal > div > div:first-child button[command="close"] {
+    width: 1.85vw !important;
+    height: 1.85vw !important;
+    border-radius: 0.42vw !important;
+    color: var(--accent-coral, #FF4343) !important;
+    background-color: rgba(255, 67, 67, 0.12) !important;
+    border: 0.08vw solid rgba(255, 67, 67, 0.28) !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    cursor: pointer !important;
+    transition: all 0.2s ease !important;
+  }
+  #mediaModalCloseBtn:hover,
+  #mediaModal > div > div:first-child button[command="close"]:hover {
+    color: #ffffff !important;
+    background-color: var(--accent-coral, #FF4343) !important;
+    border-color: var(--accent-coral, #FF4343) !important;
+  }
+  #mediaModalCloseBtn svg,
+  #mediaModal > div > div:first-child button[command="close"] svg {
+    width: 1.1vw !important;
+    height: 1.1vw !important;
+    color: inherit !important;
+    stroke: currentColor !important;
+    stroke-width: 2.2 !important;
+  }
+  #mediaModal .overflow-y-auto {
+    flex: 1 1 0% !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    padding: 1vw 1.3vw !important;
+    gap: 0.9vw !important;
+  }
+  #modalAlert {
+    padding: 0.5vw 0.8vw !important;
+    font-size: 0.75vw !important;
+    border-radius: 0.4vw !important;
+  }
+  #modalAlert svg {
+    width: 0.9vw !important;
+    height: 0.9vw !important;
+  }
+  /* 3-Column Slot Grid */
+  #mediaModal .grid-cols-1.lg\:grid-cols-3 {
+    gap: 0.9vw !important;
+  }
+  /* Slot Card */
+  #mediaModal .grid > div.bg-white {
+    padding: 0.9vw !important;
+    border-radius: 0.7vw !important;
+    border-width: 0.08vw !important;
+  }
+  /* Slot Header */
+  #mediaModal .slot-header,
+  #mediaModal .grid > div.bg-white > div > div.flex.items-center.justify-between.pb-3\.5 {
+    padding-bottom: 0.6vw !important;
+    margin-bottom: 0.7vw !important;
+  }
+  #mediaModal .w-8.h-8.rounded-xl {
+    width: 2.1vw !important;
+    height: 2.1vw !important;
+    border-radius: 0.45vw !important;
+  }
+  #mediaModal .w-8.h-8.rounded-xl svg {
+    width: 1.05vw !important;
+    height: 1.05vw !important;
+  }
+  #mediaModal h2.text-sm {
+    font-size: 0.95vw !important;
+    line-height: 1.25vw !important;
+  }
+  #mediaModal span.text-\[11px\] {
+    font-size: 0.72vw !important;
+    line-height: 0.95vw !important;
+  }
+  #videoStatusBadge,
+  #pdfStatusBadge,
+  #svgStatusBadge {
+    font-size: 0.72vw !important;
+    padding: 0.15vw 0.5vw !important;
+  }
+  /* Video Player Container */
+  #mediaModal .aspect-video {
+    border-radius: 0.45vw !important;
+  }
+  /* Slot Meta Box */
+  #mediaModal .p-3\.5.rounded-xl.bg-\[\#FAF7F2\],
+  #mediaModal .p-3\.5.rounded-xl.bg-\[\#FAF7EE\]\/60 {
+    padding: 0.65vw 0.85vw !important;
+    border-radius: 0.5vw !important;
+    font-size: 0.82vw !important;
+    line-height: 1.15vw !important;
+  }
+  #mediaModal .p-3\.5.rounded-xl.bg-\[\#FAF7F2\] .truncate,
+  #mediaModal .p-3\.5.rounded-xl.bg-\[\#FAF7EE\]\/60 .truncate {
+    max-width: 14vw !important;
+  }
+  /* Slot Action Buttons (Icons Only: Download, Edit, Replace, Delete, View) */
+  #mediaModal .flex.items-center.gap-1\.5.pt-2,
+  #mediaModal .flex.flex-wrap.gap-2.pt-2 {
+    gap: 0.4vw !important;
+    padding-top: 0.5vw !important;
+    display: flex !important;
+    align-items: center !important;
+  }
+  #mediaModal .flex.items-center.gap-1\.5.pt-2 a,
+  #mediaModal .flex.items-center.gap-1\.5.pt-2 button,
+  #mediaModal .flex.flex-wrap.gap-2.pt-2 a,
+  #mediaModal .flex.flex-wrap.gap-2.pt-2 button {
+    width: 2.1vw !important;
+    height: 2.1vw !important;
+    padding: 0 !important;
+    border-radius: 0.45vw !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    border-width: 0.08vw !important;
+    cursor: pointer !important;
+    transition: all 0.15s ease !important;
+  }
+  #mediaModal .flex.items-center.gap-1\.5.pt-2 svg,
+  #mediaModal .flex.flex-wrap.gap-2.pt-2 svg {
+    width: 1.05vw !important;
+    height: 1.05vw !important;
+    stroke-width: 2.2 !important;
+    flex-shrink: 0 !important;
+  }
+  /* Footer & Done Button */
+  #mediaModal > div > div:last-child {
+    flex-shrink: 0 !important;
+    padding: 0.7vw 1.3vw !important;
+    background-color: #ffffff !important;
+    border-top: 0.08vw solid #E2E8F0 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+  }
+  #mediaModalDoneBtn {
+    width: auto !important;
+    height: auto !important;
+    padding: 0.45vw 1.35vw !important;
+    font-size: 0.88vw !important;
+    line-height: 1.15vw !important;
+    font-weight: 600 !important;
+    border-radius: 0.45vw !important;
+    background-color: var(--brand-cyan, #00bcba) !important;
+    color: #ffffff !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 0.4vw !important;
+    box-shadow: 0 0.15vw 0.35vw rgba(0, 188, 186, 0.25) !important;
+    cursor: pointer !important;
+    border: none !important;
+    transition: all 0.15s ease !important;
+  }
+  #mediaModalDoneBtn:hover {
+    background-color: #00a3a1 !important;
+    box-shadow: 0 0.2vw 0.5vw rgba(0, 188, 186, 0.35) !important;
+  }
+  #mediaModalDoneBtn svg {
+    width: 0.95vw !important;
+    height: 0.95vw !important;
+    stroke-width: 2.4 !important;
+    color: #ffffff !important;
+    stroke: #ffffff !important;
+    flex-shrink: 0 !important;
+  }
+  /* Dropzones */
+  #videoDropzone,
+  #pdfDropzone,
+  #svgDropzone {
+    padding: 1.2vw 0.8vw !important;
+    border-radius: 0.55vw !important;
+    border-width: 0.12vw !important;
+    gap: 0.4vw !important;
+  }
+  #mediaModal .w-12.h-12.rounded-full {
+    width: 2.4vw !important;
+    height: 2.4vw !important;
+  }
+  #mediaModal .w-12.h-12.rounded-full svg {
+    width: 1.2vw !important;
+    height: 1.2vw !important;
+  }
+  #mediaModal .slot-dropzone p.font-semibold,
+  #videoDropzone p.font-semibold,
+  #pdfDropzone p.font-semibold,
+  #svgDropzone p.font-semibold {
+    font-size: 0.75vw !important;
+    line-height: 1vw !important;
+  }
+  #videoDropzone p.text-\[11px\],
+  #pdfDropzone p.text-\[11px\],
+  #svgDropzone p.text-\[11px\] {
+    font-size: 0.65vw !important;
+  }
+  /* Selected File Info Box & Inputs */
+  #selectedVideoInfo,
+  #selectedPdfInfo,
+  #selectedSvgInfo {
+    padding: 0.55vw 0.75vw !important;
+    border-radius: 0.45vw !important;
+    gap: 0.4vw !important;
+  }
+  #selectedVideoInfo input,
+  #selectedVideoInfo textarea,
+  #selectedPdfInfo input,
+  #selectedPdfInfo textarea,
+  #selectedSvgInfo input,
+  #selectedSvgInfo textarea {
+    padding: 0.38vw 0.65vw !important;
+    font-size: 0.72vw !important;
+    border-radius: 0.35vw !important;
+  }
+  #selectedVideoInfo .h-1\.5,
+  #selectedPdfInfo .h-1\.5,
+  #selectedSvgInfo .h-1\.5 {
+    height: 0.3vw !important;
+  }
+
+  /* 1. Header VW Styling */
+  #adminHeader {
+    height: 3.6vw !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+  #adminHeader > div {
+    height: 100% !important;
+    padding-left: 1.5vw !important;
+    padding-right: 0 !important;
+  }
+  .header-logo-img {
+    height: 2.1vw !important;
+    width: auto !important;
+    max-width: 7vw !important;
+  }
+  #adminHeader .header-title {
+    font-size: 1.15vw !important;
+    line-height: 1.35vw !important;
+  }
+  #adminHeader .header-badge {
+    font-size: 0.68vw !important;
+    padding: 0.12vw 0.45vw !important;
+    border-radius: 0.25vw !important;
+  }
+  #adminHeader .header-btn {
+    padding: 0 1.25vw !important;
+    height: 100% !important;
+    font-size: 0.8vw !important;
+    border-radius: 0 !important;
+    gap: 0.35vw !important;
+  }
+  #adminHeader .header-btn svg {
+    width: 0.9vw !important;
+    height: 0.9vw !important;
+  }
+
+  /* 2. Main Admin Container & Overview Bar */
+  #adminMain {
+    padding: 0.65vw 1.5vw !important;
+    max-width: 100vw !important;
+    width: 100% !important;
+  }
+  .overview-bar {
+    margin-bottom: 0.5vw !important;
+    gap: 0.6vw !important;
+  }
+  .overview-title {
+    font-size: 1.25vw !important;
+    line-height: 1.5vw !important;
+  }
+  .overview-desc {
+    font-size: 0.75vw !important;
+    line-height: 1vw !important;
+    margin-left: 0.5vw !important;
+  }
+  .overview-refresh-btn {
+    padding: 0.35vw 0.75vw !important;
+    font-size: 0.75vw !important;
+    border-radius: 0.4vw !important;
+    gap: 0.3vw !important;
+  }
+  .overview-refresh-btn svg {
+    width: 0.85vw !important;
+    height: 0.85vw !important;
+  }
+
+  /* 3. Summary Stats Cards */
+  .stats-grid {
+    gap: 0.6vw !important;
+    margin-bottom: 0.6vw !important;
+  }
+  .stat-card-item {
+    padding: 0.65vw 0.9vw !important;
+    border-radius: 0.55vw !important;
+    gap: 0.5vw !important;
+  }
+  .stat-card-content {
+    gap: 0.55vw !important;
+  }
+  .stat-card-label {
+    font-size: 0.95vw !important;
+    margin-bottom: 0 !important;
+    line-height: 1.15vw !important;
+  }
+  .stat-card-num {
+    font-size: 1.45vw !important;
+    line-height: 1.45vw !important;
+  }
+  .stat-card-icon-box {
+    width: 2vw !important;
+    height: 2vw !important;
+    border-radius: 0.45vw !important;
+  }
+  .stat-card-icon-box svg {
+    width: 1vw !important;
+    height: 1vw !important;
+  }
+
+  /* 4. Product Management Section & Toolbar */
+  .product-section-card {
+    border-radius: 0.65vw !important;
+  }
+  .toolbar-wrapper {
+    padding: 0.55vw 0.85vw !important;
+    gap: 0.5vw !important;
+  }
+  .toolbar-search-box {
+    max-width: 24vw !important;
+  }
+  .toolbar-search-input {
+    padding: 0.38vw 0.65vw 0.38vw 2.2vw !important;
+    font-size: 0.78vw !important;
+    border-radius: 0.4vw !important;
+  }
+  .toolbar-search-icon {
+    left: 0.65vw !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    width: 0.95vw !important;
+    height: 0.95vw !important;
+  }
+  .toolbar-search-icon svg {
+    width: 0.95vw !important;
+    height: 0.95vw !important;
+  }
+  .toolbar-clear-btn {
+    right: 0.5vw !important;
+  }
+  .toolbar-clear-btn svg {
+    width: 0.85vw !important;
+    height: 0.85vw !important;
+  }
+  .toolbar-select {
+    padding: 0.38vw 1.8vw 0.38vw 0.75vw !important;
+    font-size: 0.78vw !important;
+    border-radius: 0.4vw !important;
+  }
+  .toolbar-select-icon {
+    right: 0.5vw !important;
+  }
+  .toolbar-select-icon svg {
+    width: 0.85vw !important;
+    height: 0.85vw !important;
+  }
+
+  /* 5. Table Header, Rows, Badges, Actions */
+  .table-th {
+    padding: 0.55vw 0.85vw !important;
+    font-size: 0.72vw !important;
+    letter-spacing: 0.03vw !important;
+    background-color: #172554 !important;
+    color: #FFFFFF !important;
+  }
+  .table-col-action {
+    width: 9.5vw !important;
+  }
+  .category-sticky-cell {
+    padding: 0.45vw 0.85vw !important;
+    font-size: 0.82vw !important;
+    line-height: 1.15vw !important;
+    background-color: #e5e5e7 !important;
+    color: #172554 !important;
+  }
+  .table-td {
+    padding: 0.48vw 0.85vw !important;
+    font-size: 0.78vw !important;
+  }
+  .table-td-index {
+    font-size: 0.75vw !important;
+    width: 2.5vw !important;
+  }
+  .table-product-name {
+    font-size: 0.85vw !important;
+    line-height: 1.1vw !important;
+  }
+  .table-product-desc {
+    font-size: 0.7vw !important;
+    line-height: 0.9vw !important;
+    margin-top: 0.1vw !important;
+  }
+  .table-cat-badge {
+    padding: 0.18vw 0.5vw !important;
+    font-size: 0.7vw !important;
+    border-radius: 0.3vw !important;
+  }
+  .table-media-badge {
+    padding: 0.16vw 0.55vw !important;
+    font-size: 0.7vw !important;
+    border-radius: 1vw !important;
+    gap: 0.28vw !important;
+  }
+  .table-media-dot {
+    width: 0.35vw !important;
+    height: 0.35vw !important;
+  }
+  .table-action-btn {
+    padding: 0.24vw 0.6vw !important;
+    font-size: 0.72vw !important;
+    border-radius: 0.35vw !important;
+    gap: 0.25vw !important;
+  }
+  .table-action-btn svg {
+    width: 0.78vw !important;
+    height: 0.78vw !important;
+  }
+  .table-delete-btn {
+    padding: 0.24vw 0.6vw !important;
+    font-size: 0.72vw !important;
+    border-radius: 0.35vw !important;
+    gap: 0.25vw !important;
+    color: var(--accent-coral, #FF4343) !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+  }
+  .table-delete-btn svg {
+    width: 0.78vw !important;
+    height: 0.78vw !important;
+    color: currentColor !important;
+    stroke: currentColor !important;
+  }
+  .table-delete-btn:hover {
+    background-color: var(--accent-coral, #FF4343) !important;
+    border-color: var(--accent-coral, #FF4343) !important;
+    color: #ffffff !important;
+  }
+
+  /* 6. Table Footer Bar */
+  .table-footer {
+    padding: 0.35vw 0.85vw !important;
+    font-size: 0.72vw !important;
+  }
+  .table-footer-dot {
+    width: 0.35vw !important;
+    height: 0.35vw !important;
+  }
+}
+
+/* ========================================================= */
+/* Mobile & Tablet Responsive Rules for Modals & Layout */
+/* ========================================================= */
+@media (max-width: 1023px) {
+  .header-logo-img {
+    height: 1.85rem !important;
+    width: auto !important;
+  }
+
+  dialog:modal {
+    width: 95vw !important;
+    max-width: 95vw !important;
+    max-height: 92vh !important;
+    margin: auto !important;
+    border-radius: 1rem !important;
+  }
+
+  #confirmModal {
+    width: 90vw !important;
+    max-width: 380px !important;
+  }
+
+  #editMetaModal {
+    width: 92vw !important;
+    max-width: 480px !important;
+  }
+
+  #mediaModal,
+  #viewModal {
+    width: 96vw !important;
+    max-width: 96vw !important;
+  }
+
+  dialog .overflow-y-auto {
+    max-height: calc(90vh - 120px) !important;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  /* Slot grid stacking on tablet and mobile */
+  #mediaModal .grid-cols-1.lg\:grid-cols-3 {
+    display: grid !important;
+    grid-template-columns: 1fr !important;
+    gap: 1.25rem !important;
+  }
+
+  #viewModal .grid-cols-1.md\:grid-cols-3 {
+    display: grid !important;
+    grid-template-columns: 1fr !important;
+    gap: 1rem !important;
+  }
+
+  @media (min-width: 768px) and (max-width: 1023px) {
+    #viewModal .grid-cols-1.md\:grid-cols-3 {
+      grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+      gap: 1rem !important;
+    }
+  }
+
+  /* Touch-friendly buttons and inputs */
+  dialog button,
+  dialog a[role="button"] {
+    min-height: 38px;
+  }
+
+  dialog input,
+  dialog select,
+  dialog textarea {
+    font-size: 14px !important;
+  }
+}
+
+

@@ -20,7 +20,6 @@ export default function Flipbook({
   const [turningPage, setTurningPage] = useState(null);
   const [popupOpen, setPopupOpen] = useState(false);
   const dragRef = useRef(null);
-  const cornerClickRef = useRef(null);
   const isTurnInitRef = useRef(false);
 
   const {
@@ -77,34 +76,7 @@ export default function Flipbook({
     const ro = new ResizeObserver(measure);
     ro.observe(el);
     window.addEventListener('resize', measure);
-    const onBookPointerDown = (e) => {
-    cornerClickRef.current = { x: e.clientX, y: e.clientY };
-  };
-
-  const onBookPointerUp = (e) => {
-    const start = cornerClickRef.current;
-    cornerClickRef.current = null;
-    if (!start || !turnContainerRef.current) return;
-    if (Math.hypot(e.clientX - start.x, e.clientY - start.y) > 6) return;
-
-    const rect = turnContainerRef.current.getBoundingClientRect();
-    const cornerSize = 100 * zoom;
-    const inTopOrBottom =
-      e.clientY <= rect.top + cornerSize || e.clientY >= rect.bottom - cornerSize;
-    if (!inTopOrBottom) return;
-
-    if (e.clientX >= rect.right - cornerSize && canNext) {
-      handleNext();
-    } else if (e.clientX <= rect.left + cornerSize && canPrev) {
-      handlePrev();
-    }
-  };
-
-  const visibleHalfW =
-    (isWide && effectiveSpreadMode === 'spread' ? pageSize.w : pageSize.w / 2) * zoom;
-  const navOffset = visibleHalfW + 66;
-
-  return () => {
+    return () => {
       ro.disconnect();
       window.removeEventListener('resize', measure);
     };
@@ -144,34 +116,7 @@ export default function Flipbook({
       $el.turn('size', totalW, totalH);
     }
 
-    const onBookPointerDown = (e) => {
-    cornerClickRef.current = { x: e.clientX, y: e.clientY };
-  };
-
-  const onBookPointerUp = (e) => {
-    const start = cornerClickRef.current;
-    cornerClickRef.current = null;
-    if (!start || !turnContainerRef.current) return;
-    if (Math.hypot(e.clientX - start.x, e.clientY - start.y) > 6) return;
-
-    const rect = turnContainerRef.current.getBoundingClientRect();
-    const cornerSize = 100 * zoom;
-    const inTopOrBottom =
-      e.clientY <= rect.top + cornerSize || e.clientY >= rect.bottom - cornerSize;
-    if (!inTopOrBottom) return;
-
-    if (e.clientX >= rect.right - cornerSize && canNext) {
-      handleNext();
-    } else if (e.clientX <= rect.left + cornerSize && canPrev) {
-      handlePrev();
-    }
-  };
-
-  const visibleHalfW =
-    (isWide && effectiveSpreadMode === 'spread' ? pageSize.w : pageSize.w / 2) * zoom;
-  const navOffset = visibleHalfW + 66;
-
-  return () => {
+    return () => {
       // destroy on unmount
       if (isTurnInitRef.current && $el.length && $el.turn('is')) {
         try {
@@ -237,34 +182,7 @@ export default function Flipbook({
         setTimeout(() => node.classList.remove('hotspot--focus'), 1500);
       }
     }, 120);
-    const onBookPointerDown = (e) => {
-    cornerClickRef.current = { x: e.clientX, y: e.clientY };
-  };
-
-  const onBookPointerUp = (e) => {
-    const start = cornerClickRef.current;
-    cornerClickRef.current = null;
-    if (!start || !turnContainerRef.current) return;
-    if (Math.hypot(e.clientX - start.x, e.clientY - start.y) > 6) return;
-
-    const rect = turnContainerRef.current.getBoundingClientRect();
-    const cornerSize = 100 * zoom;
-    const inTopOrBottom =
-      e.clientY <= rect.top + cornerSize || e.clientY >= rect.bottom - cornerSize;
-    if (!inTopOrBottom) return;
-
-    if (e.clientX >= rect.right - cornerSize && canNext) {
-      handleNext();
-    } else if (e.clientX <= rect.left + cornerSize && canPrev) {
-      handlePrev();
-    }
-  };
-
-  const visibleHalfW =
-    (isWide && effectiveSpreadMode === 'spread' ? pageSize.w : pageSize.w / 2) * zoom;
-  const navOffset = visibleHalfW + 66;
-
-  return () => clearTimeout(t);
+    return () => clearTimeout(t);
   }, [focusGroup]);
 
   // Reset pan when zoom returns to 1
@@ -314,32 +232,10 @@ export default function Flipbook({
     dragRef.current = null;
   };
 
-  const onBookPointerDown = (e) => {
-    cornerClickRef.current = { x: e.clientX, y: e.clientY };
-  };
-
-  const onBookPointerUp = (e) => {
-    const start = cornerClickRef.current;
-    cornerClickRef.current = null;
-    if (!start || !turnContainerRef.current) return;
-    if (Math.hypot(e.clientX - start.x, e.clientY - start.y) > 6) return;
-
-    const rect = turnContainerRef.current.getBoundingClientRect();
-    const cornerSize = 100 * zoom;
-    const inTopOrBottom =
-      e.clientY <= rect.top + cornerSize || e.clientY >= rect.bottom - cornerSize;
-    if (!inTopOrBottom) return;
-
-    if (e.clientX >= rect.right - cornerSize && canNext) {
-      handleNext();
-    } else if (e.clientX <= rect.left + cornerSize && canPrev) {
-      handlePrev();
-    }
-  };
-
   const visibleHalfW =
     (isWide && effectiveSpreadMode === 'spread' ? pageSize.w : pageSize.w / 2) * zoom;
   const navOffset = visibleHalfW + 66;
+  const isZoomed = zoom > 1;
 
   return (
     <main
@@ -349,9 +245,25 @@ export default function Flipbook({
       onPointerMove={onPointerMove}
       onPointerUp={onPointerUp}
       onPointerCancel={onPointerUp}
-      style={{ cursor: zoom > 1 ? 'grab' : 'default' }}
+      style={{
+        cursor: isZoomed ? 'grab' : 'default',
+        overflow: isZoomed ? 'auto' : 'hidden',
+        alignItems: isZoomed ? 'flex-start' : undefined,
+        justifyContent: isZoomed ? 'flex-start' : undefined,
+      }}
     >
-      <div className="book-wrap">
+      <div
+        className="book-wrap"
+        style={
+          isZoomed
+            ? {
+                minWidth: `${(isWide ? pageSize.w * 2 : pageSize.w) * zoom + 120}px`,
+                minHeight: `${pageSize.h * zoom + 120}px`,
+                padding: '60px',
+              }
+            : undefined
+        }
+      >
         <button
           type="button"
           className="navbtn navbtn--prev"
@@ -370,7 +282,7 @@ export default function Flipbook({
             transform:
               pan.x === 0 && pan.y === 0 && centerOffset === 0 && zoom === 1
                 ? 'none'
-                : `translate3d(${pan.x + centerOffset}px, ${pan.y}px, 0) scale(${zoom})`,
+                : `translate3d(${pan.x + centerOffset * zoom}px, ${pan.y}px, 0) scale(${zoom})`,
           }}
         >
           {/* Turn.js Container */}
@@ -378,8 +290,6 @@ export default function Flipbook({
             key={`${isWide ? 'double' : 'single'}-${pages.length}`}
             id="turn-book"
             ref={turnContainerRef}
-            onPointerDown={onBookPointerDown}
-            onPointerUp={onBookPointerUp}
             className={`turn-book ${
               effectiveSpreadMode === 'cover'
                 ? 'turn-book--cover'

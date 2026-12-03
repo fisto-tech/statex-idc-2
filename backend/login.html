@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Login - Statex Media Management</title>
+  <link rel="icon" href="assets/statex-logo.png">
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              cyan: '#00bcba',
+              DEFAULT: '#00bcba',
+              hover: '#00a3a1',
+              light: '#E6F8F8',
+            },
+            ink: {
+              dark: '#172554',
+              slate: '#1E293B',
+              muted: '#64748B',
+            },
+            surface: {
+              light: '#FAF7F2',
+              DEFAULT: '#FAF7F2',
+              white: '#FFFFFF',
+            },
+            accent: {
+              orange: '#FF6B35',
+              coral: '#FF4343',
+              gold: '#FFB000',
+            },
+            gold: {
+              DEFAULT: '#00bcba',
+              dark: '#172554',
+              light: '#00bcba',
+              50: '#FAF7F2',
+              100: '#E6F8F8',
+              500: '#00bcba',
+              600: '#00a3a1',
+              700: '#172554',
+            },
+            theme: {
+              bg: '#FFFFFF',
+              secondary: '#FAF7F2',
+              text: '#172554',
+              body: '#1E293B',
+              muted: '#64748B',
+              border: '#E2E8F0'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- Custom Styling -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    :root {
+      color-scheme: light;
+      accent-color: #00bcba;
+    }
+    ::selection {
+      background-color: rgba(0, 188, 186, 0.2);
+      color: #172554;
+    }
+    .login-input[aria-invalid="true"] {
+      border-color: #FF4343;
+    }
+    @media (min-width: 1024px) {
+      .login-container {
+        width: 30vw !important;
+        padding: 2.5vw !important;
+        border-radius: 1vw !important;
+      }
+      .login-logo-img {
+        height: 3.2vw !important;
+        width: auto !important;
+      }
+      .login-desc {
+        font-size: 0.85vw !important;
+        line-height: 1.3vw !important;
+      }
+      .login-input {
+        font-size: 0.85vw !important;
+        padding-top: 0.75vw !important;
+        padding-bottom: 0.75vw !important;
+        padding-left: 2.85rem !important;
+        padding-right: 2.75rem !important;
+        border-radius: 0.5vw !important;
+      }
+      .login-label {
+        font-size: 0.8vw !important;
+        margin-bottom: 0.35vw !important;
+      }
+      .login-btn {
+        font-size: 0.9vw !important;
+        padding: 0.8vw !important;
+        border-radius: 0.5vw !important;
+      }
+      .demo-card {
+        padding: 0.75vw !important;
+        border-radius: 0.6vw !important;
+      }
+      .demo-text-title {
+        font-size: 0.8vw !important;
+      }
+      .demo-text-sub {
+        font-size: 0.72vw !important;
+      }
+      .use-btn {
+        font-size: 0.78vw !important;
+        padding: 0.45vw 0.85vw !important;
+        border-radius: 0.45vw !important;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-[100dvh] flex items-center justify-center p-4 md:p-8 bg-[#FAF7F2] text-[#1E293B] antialiased">
+
+  <!-- Background decorative aura (subtle, matching updated cyan & navy theme) -->
+  <div class="fixed inset-0 pointer-events-none overflow-hidden">
+    <div class="absolute -top-24 -left-24 w-96 h-96 bg-[#00bcba]/10 rounded-full blur-3xl"></div>
+    <div class="absolute -bottom-24 -right-24 w-96 h-96 bg-[#172554]/5 rounded-full blur-3xl"></div>
+  </div>
+
+  <main class="w-full max-w-md login-container bg-white border border-[#E2E8F0] rounded-2xl shadow-xl shadow-slate-200/60 p-6 md:p-8 relative z-10 transition-all">
+    
+    <!-- Header with Brand Logo -->
+    <div class="text-center mb-6 md:mb-8">
+      <h1 class="flex justify-center mb-3">
+        <img src="assets/statex-logo.png" alt="STATEX IDC" width="92" height="39" fetchpriority="high" class="login-logo-img h-11 md:h-12 w-auto object-contain">
+      </h1>
+      <p class="text-xs md:text-sm text-[#64748B] mt-1 font-medium login-desc">Product Media Management System</p>
+    </div>
+
+    <!-- Alert / Status Notifications -->
+    <div id="alertBox" class="hidden mb-5 p-3.5 rounded-xl text-xs md:text-sm flex items-start gap-2.5 transition-all" role="alert" aria-live="polite">
+      <i id="alertIcon" data-lucide="alert-circle" class="w-4 h-4 mt-0.5 shrink-0"></i>
+      <span id="alertMessage" class="flex-1 font-medium leading-relaxed"></span>
+    </div>
+
+    <!-- Login Form -->
+    <form id="loginForm" action="api/auth.php" method="POST" class="space-y-4 md:space-y-5" novalidate>
+      
+      <!-- Username Field -->
+      <div>
+        <label for="username" class="block text-xs md:text-sm font-semibold text-[#172554] mb-1.5 login-label flex items-center justify-between">
+          <span>Username</span>
+          <span class="text-[11px] text-[#64748B] font-normal">Required</span>
+        </label>
+        <div class="relative">
+          <div class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-[#64748B]">
+            <i data-lucide="user" class="w-4 h-4"></i>
+          </div>
+          <input 
+            type="text" 
+            id="username" 
+            name="username" 
+            required 
+            autocomplete="username"
+            autocorrect="off"
+            autocapitalize="none"
+            spellcheck="false"
+            enterkeyhint="next"
+            aria-describedby="usernameError"
+            placeholder="Enter your username"
+            class="w-full min-h-[48px] pl-11 pr-3.5 py-2.5 md:py-3 text-base sm:text-sm login-input bg-[#FAF7F2]/70 border border-[#E2E8F0] rounded-xl focus:bg-white focus:border-[#00bcba] focus:ring-2 focus:ring-[#00bcba]/20 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00bcba] transition-all text-[#1E293B] placeholder:text-[#64748B]/70 font-medium"
+          >
+        </div>
+        <p id="usernameError" class="text-xs text-[#FF4343] font-medium mt-1 hidden"></p>
+      </div>
+
+      <!-- Password Field -->
+      <div>
+        <label for="password" class="block text-xs md:text-sm font-semibold text-[#172554] mb-1.5 login-label flex items-center justify-between">
+          <span>Password</span>
+          <span class="text-[11px] text-[#64748B] font-normal">Required</span>
+        </label>
+        <div class="relative">
+          <div class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-[#64748B]">
+            <i data-lucide="lock" class="w-4 h-4"></i>
+          </div>
+          <input 
+            type="password" 
+            id="password" 
+            name="password" 
+            required 
+            autocomplete="current-password"
+            enterkeyhint="done"
+            aria-describedby="passwordError"
+            placeholder="••••••••"
+            class="w-full min-h-[48px] pl-11 pr-12 py-2.5 md:py-3 text-base sm:text-sm login-input bg-[#FAF7F2]/70 border border-[#E2E8F0] rounded-xl focus:bg-white focus:border-[#00bcba] focus:ring-2 focus:ring-[#00bcba]/20 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00bcba] transition-all text-[#1E293B] placeholder:text-[#64748B]/70 font-medium"
+          >
+          <button 
+            type="button" 
+            id="togglePassword" 
+            class="absolute inset-y-0 right-0 px-3.5 flex items-center text-[#64748B] hover:text-[#00bcba] rounded-r-xl transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00bcba] cursor-pointer"
+            aria-label="Show password"
+            aria-pressed="false"
+            title="Toggle password visibility"
+          >
+            <i id="togglePasswordIcon" data-lucide="eye" class="w-4 h-4"></i>
+          </button>
+        </div>
+        <p id="passwordError" class="text-xs text-[#FF4343] font-medium mt-1 hidden"></p>
+      </div>
+
+      <!-- Submit Button -->
+      <button 
+        type="submit" 
+        id="submitBtn"
+        class="w-full min-h-[48px] py-2.5 md:py-3 px-4 login-btn bg-[#00bcba] hover:bg-[#00a3a1] active:scale-[0.99] text-white font-semibold text-sm md:text-base rounded-xl transition-all duration-200 shadow-md shadow-[#00bcba]/25 flex items-center justify-center gap-2 disabled:opacity-70 disabled:cursor-not-allowed focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#172554] cursor-pointer"
+      >
+        <span id="btnText">Sign In to Dashboard</span>
+        <i id="btnIcon" data-lucide="arrow-right" class="w-4 h-4 transition-transform group-hover:translate-x-0.5"></i>
+        <div id="btnSpinner" class="hidden w-4 h-4 border-2 border-white/30 border-t-white rounded-full animate-spin"></div>
+      </button>
+
+    </form>
+
+    <!-- Quick Demo Option Card with "Use" Button -->
+    <div class="mt-6 pt-5 border-t border-[#E2E8F0]">
+      <div class="demo-card flex items-center justify-between p-3.5 rounded-xl bg-[#FAF7F2] border border-[#E2E8F0] hover:border-[#00bcba]/40 transition-colors shadow-xs">
+        <div class="flex items-center gap-2.5">
+          <div class="w-8 h-8 rounded-lg bg-[#E6F8F8] text-[#00bcba] flex items-center justify-center shrink-0">
+            <i data-lucide="key-round" class="w-4 h-4"></i>
+          </div>
+          <div class="text-left">
+            <p class="demo-text-title text-xs font-semibold text-[#172554]">Demo Admin Account</p>
+            <p class="demo-text-sub text-[11px] text-[#64748B] mt-0.5">
+              Username: <span class="font-medium text-[#172554]">admin</span> &bull; Password: <span class="font-medium text-[#172554]">1234</span>
+            </p>
+          </div>
+        </div>
+        <button 
+          type="button" 
+          id="useCredentialsBtn" 
+          class="use-btn min-h-[36px] px-3.5 py-1.5 bg-[#00bcba] hover:bg-[#00a3a1] active:scale-95 text-white text-xs font-semibold rounded-lg shadow-xs transition-all duration-150 cursor-pointer flex items-center gap-1.5 shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#172554]"
+          title="Click to automatically fill username and password"
+        >
+          <i data-lucide="zap" class="w-3.5 h-3.5"></i>
+          <span id="useBtnText">Use</span>
+        </button>
+      </div>
+    </div>
+
+  </main>
+
+  <script>
+    // Initialize Lucide Icons
+    lucide.createIcons();
+
+    // Check if user was redirected after logout
+    const urlParams = new URLSearchParams(window.location.search);
+    if (urlParams.get('logged_out') === '1') {
+      showAlert('You have been safely logged out.', 'info');
+    }
+
+    // Auto-check if admin already has an active session
+    fetch('api/auth.php', { method: 'GET', credentials: 'same-origin' })
+      .then(res => res.json())
+      .then(data => {
+        if (data.success && data.logged_in) {
+          window.location.href = 'admin.php';
+        }
+      })
+      .catch(() => {});
+
+    // Elements
+    const loginForm = document.getElementById('loginForm');
+    const usernameInput = document.getElementById('username');
+    const passwordInput = document.getElementById('password');
+    const togglePasswordBtn = document.getElementById('togglePassword');
+    const togglePasswordIcon = document.getElementById('togglePasswordIcon');
+    const submitBtn = document.getElementById('submitBtn');
+    const btnText = document.getElementById('btnText');
+    const btnIcon = document.getElementById('btnIcon');
+    const btnSpinner = document.getElementById('btnSpinner');
+    const alertBox = document.getElementById('alertBox');
+    const alertMessage = document.getElementById('alertMessage');
+    const alertIcon = document.getElementById('alertIcon');
+    const useCredentialsBtn = document.getElementById('useCredentialsBtn');
+    const usernameError = document.getElementById('usernameError');
+    const passwordError = document.getElementById('passwordError');
+
+    function clearFieldError(input, errorEl) {
+      input.removeAttribute('aria-invalid');
+      errorEl.classList.add('hidden');
+    }
+
+    usernameInput.addEventListener('input', () => clearFieldError(usernameInput, usernameError));
+    passwordInput.addEventListener('input', () => clearFieldError(passwordInput, passwordError));
+
+    // Toggle Password Visibility
+    togglePasswordBtn.addEventListener('click', () => {
+      const isPassword = passwordInput.getAttribute('type') === 'password';
+      passwordInput.setAttribute('type', isPassword ? 'text' : 'password');
+      togglePasswordBtn.setAttribute('aria-pressed', String(isPassword));
+      togglePasswordBtn.setAttribute('aria-label', isPassword ? 'Hide password' : 'Show password');
+      togglePasswordIcon.setAttribute('data-lucide', isPassword ? 'eye-off' : 'eye');
+      lucide.createIcons();
+    });
+
+    // Auto-fill Username & Password when "Use" button is clicked
+    function autoFillCredentials() {
+      usernameInput.value = 'admin';
+      passwordInput.value = '1234';
+      clearFieldError(usernameInput, usernameError);
+      clearFieldError(passwordInput, passwordError);
+
+      // Visual highlight effect on filled inputs
+      usernameInput.classList.add('ring-2', 'ring-[#00bcba]', 'border-[#00bcba]');
+      passwordInput.classList.add('ring-2', 'ring-[#00bcba]', 'border-[#00bcba]');
+      setTimeout(() => {
+        usernameInput.classList.remove('ring-2', 'ring-[#00bcba]', 'border-[#00bcba]');
+        passwordInput.classList.remove('ring-2', 'ring-[#00bcba]', 'border-[#00bcba]');
+      }, 700);
+
+      // Button feedback: show "Filled!" checkmark temporarily
+      if (useCredentialsBtn) {
+        const originalHtml = useCredentialsBtn.innerHTML;
+        useCredentialsBtn.innerHTML = '<i data-lucide="check" class="w-3.5 h-3.5"></i><span>Filled!</span>';
+        useCredentialsBtn.classList.remove('bg-[#00bcba]', 'hover:bg-[#00a3a1]');
+        useCredentialsBtn.classList.add('bg-emerald-600', 'hover:bg-emerald-700');
+        lucide.createIcons();
+
+        setTimeout(() => {
+          useCredentialsBtn.innerHTML = originalHtml;
+          useCredentialsBtn.classList.remove('bg-emerald-600', 'hover:bg-emerald-700');
+          useCredentialsBtn.classList.add('bg-[#00bcba]', 'hover:bg-[#00a3a1]');
+          lucide.createIcons();
+        }, 1200);
+      }
+
+      passwordInput.focus();
+    }
+
+    if (useCredentialsBtn) {
+      useCredentialsBtn.addEventListener('click', autoFillCredentials);
+    }
+
+    // Show Alert Box
+    function showAlert(message, type = 'error') {
+      alertBox.classList.remove(
+        'hidden',
+        'bg-[#FF4343]/10', 'text-[#b91c1c]', 'border-[#FF4343]/25',
+        'bg-[#E6F8F8]', 'text-[#0f766e]', 'border-[#00bcba]/30',
+        'bg-[#FAF7F2]', 'text-[#172554]', 'border-[#E2E8F0]'
+      );
+      
+      if (type === 'error') {
+        alertBox.classList.add('bg-[#FF4343]/10', 'text-[#b91c1c]', 'border', 'border-[#FF4343]/25');
+        alertIcon.setAttribute('data-lucide', 'alert-circle');
+      } else if (type === 'success') {
+        alertBox.classList.add('bg-[#E6F8F8]', 'text-[#0f766e]', 'border', 'border-[#00bcba]/30');
+        alertIcon.setAttribute('data-lucide', 'check-circle-2');
+      } else {
+        alertBox.classList.add('bg-[#FAF7F2]', 'text-[#172554]', 'border', 'border-[#E2E8F0]');
+        alertIcon.setAttribute('data-lucide', 'info');
+      }
+      
+      alertMessage.textContent = message;
+      lucide.createIcons();
+    }
+
+    function hideAlert() {
+      alertBox.classList.add('hidden');
+    }
+
+    // Set Loading State
+    function setLoading(isLoading) {
+      submitBtn.disabled = isLoading;
+      if (isLoading) {
+        btnText.textContent = 'Verifying Credentials...';
+        btnIcon.classList.add('hidden');
+        btnSpinner.classList.remove('hidden');
+      } else {
+        btnText.textContent = 'Sign In to Dashboard';
+        btnIcon.classList.remove('hidden');
+        btnSpinner.classList.add('hidden');
+      }
+    }
+
+    // Handle Form Submit
+    loginForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      hideAlert();
+
+      const username = usernameInput.value.trim();
+      const password = passwordInput.value.trim();
+
+      let firstInvalid = null;
+
+      if (!username) {
+        usernameError.textContent = 'Username is required.';
+        usernameError.classList.remove('hidden');
+        usernameInput.setAttribute('aria-invalid', 'true');
+        firstInvalid = usernameInput;
+      } else {
+        clearFieldError(usernameInput, usernameError);
+      }
+
+      if (!password) {
+        passwordError.textContent = 'Password is required.';
+        passwordError.classList.remove('hidden');
+        passwordInput.setAttribute('aria-invalid', 'true');
+        if (!firstInvalid) firstInvalid = passwordInput;
+      } else {
+        clearFieldError(passwordInput, passwordError);
+      }
+
+      if (firstInvalid) {
+        firstInvalid.focus();
+        return;
+      }
+
+      setLoading(true);
+
+      try {
+        const response = await fetch('api/auth.php', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+          },
+          body: JSON.stringify({ username, password })
+        });
+
+        const result = await response.json();
+
+        if (result.success) {
+          showAlert('Authentication successful. Redirecting...', 'success');
+          sessionStorage.setItem('csrf_token', result.csrf_token || '');
+          setTimeout(() => {
+            window.location.href = result.redirect || 'admin.php';
+          }, 600);
+        } else {
+          showAlert(result.message || 'Invalid credentials. Please try again.', 'error');
+          setLoading(false);
+        }
+      } catch (err) {
+        showAlert('Unable to reach server. Please ensure local server is running.', 'error');
+        setLoading(false);
+      }
+    });
+  </script>
+</body>
+</html>
