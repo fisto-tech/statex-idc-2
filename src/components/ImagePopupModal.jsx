@@ -69,7 +69,8 @@ export default function ImagePopupModal({
   };
 
   const handleWhatsApp = () => {
-    const shareText = `Check out ${title || 'this Statex instrument'}: ${getShareUrl()}`;
+    const productName = title || 'this Statex instrument';
+    const shareText = `Hello Statex Team,\n\nI would like to enquire about *${productName}*.\nPlease share the specifications, pricing, and availability.\n\nProduct Link: ${getShareUrl()}`;
     window.open(`https://wa.me/?text=${encodeURIComponent(shareText)}`, '_blank', 'noopener,noreferrer');
   };
 
