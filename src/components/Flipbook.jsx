@@ -140,23 +140,11 @@ export default function Flipbook({
   }, [turned, currentPages]);
 
   // 4. Navigation handlers
-  const flipSoundRef = useRef(null);
-  const playFlipSound = () => {
-    if (!flipSoundRef.current) {
-      const audio = new Audio('/pageflip.mp3');
-      audio.volume = 0.6;
-      flipSoundRef.current = audio;
-    }
-    flipSoundRef.current.currentTime = 0;
-    flipSoundRef.current.play().catch(() => {});
-  };
-
   const handlePrev = () => {
     if (zoom !== 1) {
       onToast?.('Please reset zoom to 100% to flip / turn pages');
       return;
     }
-    playFlipSound();
     const $el = $(turnContainerRef.current);
     if ($el.length && $el.turn('is')) {
       $el.turn('previous');
@@ -170,7 +158,6 @@ export default function Flipbook({
       onToast?.('Please reset zoom to 100% to flip / turn pages');
       return;
     }
-    playFlipSound();
     const $el = $(turnContainerRef.current);
     if ($el.length && $el.turn('is')) {
       $el.turn('next');
