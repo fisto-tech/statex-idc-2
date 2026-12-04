@@ -1,4 +1,4 @@
-<svg width="450" height="558" viewBox="0 0 450 558" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<svg width="449" height="558" viewBox="0 0 449 558" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
 <g id="cotton" clip-path="url(#clip0_747_2859)">
 <g id="image 477_cleanup 1">
 <rect width="450" height="558" fill="url(#pattern0_747_2859)"/>
@@ -198,14 +198,14 @@
 </g>
 </g>
 <g id="Group 49">
-<text id="STATEX" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.89933" letter-spacing="0.08em"><tspan x="374.604" y="554.645">STATEX</tspan></text>
+<text id="STATEX" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.89933" letter-spacing="0.08em"><tspan x="373.604" y="554.645">STATEX</tspan></text>
 <g id="Group 48">
-<path id="Rectangle 23" d="M417.213 547H450V558.799H410.5L417.213 547Z" fill="white"/>
-<text id="5" fill="#B40303" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.89933" font-weight="bold" letter-spacing="0.08em"><tspan x="423.763" y="554.612">5</tspan></text>
+<path id="Rectangle 23" d="M416.213 547H449V558.799H409.5L416.213 547Z" fill="white"/>
+<text id="5" fill="#B40303" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.89933" font-weight="bold" letter-spacing="0.08em"><tspan x="422.763" y="554.612">5</tspan></text>
 </g>
 <g id="Group 47">
-<path id="Vector 21" d="M86 554.5H308.5L314.5 549H364" stroke-width="0.6" stroke="white"/>
-<path id="Vector 22" d="M312.5 556.5L316.5 552.5L364 552" stroke-width="0.6" stroke="white"/>
+<path id="Vector 21" d="M85 554.5H307.5L313.5 549H363" stroke-width="0.6" stroke="white"/>
+<path id="Vector 22" d="M311.5 556.5L315.5 552.5L363 552" stroke-width="0.6" stroke="white"/>
 </g>
 </g>
 </g>
@@ -408,7 +408,7 @@
 <stop offset="1" stop-color="white"/>
 </linearGradient>
 <clipPath id="clip0_747_2859">
-<rect width="450" height="558" fill="white"/>
+<rect width="449" height="558" fill="white"/>
 </clipPath>
 <clipPath id="clip3_747_2859">
 <rect width="6.77854" height="6.77854" fill="white" transform="translate(284.141 437.543)"/>
