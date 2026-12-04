@@ -241,24 +241,24 @@ export default function App() {
     }
   }, [autoplayMs]);
 
+  const flipRef = useRef(flip);
+  flipRef.current = flip;
+
   // Autoplay interval
   useEffect(() => {
     if (!autoplay) return;
     const step = () => {
-      if (flip.isAnimating || zoom !== 1) return;
-      if (flip.canNext) {
-        flip.next('br');
+      const f = flipRef.current;
+      if (f.isAnimating || zoom !== 1) return;
+      if (f.canNext) {
+        f.next('br');
       } else {
-        flip.reset();
+        f.reset();
       }
     };
-    const firstId = setTimeout(step, 1000);
     const id = setInterval(step, autoplayMs);
-    return () => {
-      clearTimeout(firstId);
-      clearInterval(id);
-    };
-  }, [autoplay, autoplayMs, flip, zoom]);
+    return () => clearInterval(id);
+  }, [autoplay, autoplayMs, zoom]);
 
   // Keyboard shortcuts
   useEffect(() => {
@@ -765,38 +765,48 @@ export default function App() {
       </div>
 
       {/* Floating Zoom Controls (bottom-right) */}
-      <div className="zoom-dock">
-        <div className="zoom-pill">
-          <button
-            type="button"
-            className="tool tool--icon"
-            onClick={zoomOut}
-            disabled={zoom <= ZOOM_MIN}
-            aria-label="Zoom out"
-            title="Zoom out (-)"
-          >
-            <IconZoomOut />
-          </button>
-          <button
-            type="button"
-            className="zoom-label"
-            onClick={resetZoom}
-            title="Reset zoom to 100%"
-            style={{ background: 'transparent', border: 0, cursor: 'pointer', color: 'inherit' }}
-          >
-            {Math.round(zoom * 100)}%
-          </button>
-          <button
-            type="button"
-            className="tool tool--icon"
-            onClick={zoomIn}
-            disabled={zoom >= ZOOM_MAX}
-            aria-label="Zoom in"
-            title="Zoom in (+)"
-          >
-            <IconZoomIn />
-          </button>
+      <div className="zoom-dock-wrap">
+        <div className="zoom-dock">
+          <div className="zoom-pill">
+            <button
+              type="button"
+              className="tool tool--icon"
+              onClick={zoomOut}
+              disabled={zoom <= ZOOM_MIN}
+              aria-label="Zoom out"
+              title="Zoom out (-)"
+            >
+              <IconZoomOut />
+            </button>
+            <button
+              type="button"
+              className="zoom-label"
+              onClick={resetZoom}
+              title="Reset zoom to 100%"
+              style={{ background: 'transparent', border: 0, cursor: 'pointer', color: 'inherit' }}
+            >
+              {Math.round(zoom * 100)}%
+            </button>
+            <button
+              type="button"
+              className="tool tool--icon"
+              onClick={zoomIn}
+              disabled={zoom >= ZOOM_MAX}
+              aria-label="Zoom in"
+              title="Zoom in (+)"
+            >
+              <IconZoomIn />
+            </button>
+          </div>
         </div>
+        <a
+          className="powered-by"
+          href="https://www.fist-o.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Powered by Fisto
+        </a>
       </div>
 
       {/* Table of Contents Popup Modal */}
