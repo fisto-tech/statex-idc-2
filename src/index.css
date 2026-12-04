@@ -875,17 +875,25 @@ button { font-family: inherit; }
 .page-svg--pending .svg-page :is([data-group-id="cotton-icon"], [id="cotton-icon"]),
 .page-svg--pending .svg-page :is([data-group-id="yarn-icon"], [id="yarn-icon"]),
 .page-svg--pending .svg-page :is([data-group-id="biotech-icon"], [id="biotech-icon"]),
-.page-svg--pending .svg-page :is([data-group-id="automation-text"], [id="automation-text"]),
 .page-svg--pending .svg-page :is([data-group-id="cotton-text"], [id="cotton-text"]),
 .page-svg--pending .svg-page :is([data-group-id="yarn-text"], [id="yarn-text"]),
 .page-svg--pending .svg-page :is([data-group-id="biotech-text"], [id="biotech-text"]),
-.page-svg--pending .svg-page :is([data-group-id="product-group-name"], [id="product-group-name"]),
-.page-svg--pending .svg-page :is([data-group-id="product-highlights"], [id="product-highlights"]),
-.page-svg--pending .svg-page :is([data-group-id="product-image"], [id="product-image"]),
 .page-svg--pending .svg-page :is([data-group-id$="-product-image"], [id$="-product-image"]),
 .page-svg--pending .svg-page :is([data-group-id$="-product-text"], [id$="-product-text"]),
 .page-svg--pending .svg-page :is([data-group-id^="button-"], [id^="button-"]),
 .page-svg--pending .svg-page :is([data-group-id^="view-details-"], [id^="view-details-"]),
+.page-svg--pending .svg-page :is([data-group-id="cotton-title"], [id="cotton-title"]),
+.page-svg--pending .svg-page :is([data-group-id="cotton-page-sub-title"], [id="cotton-page-sub-title"]),
+.page-svg--pending .svg-page :is([data-group-id="cotton-sub-text"], [id="cotton-sub-text"]),
+.page-svg--pending .svg-page :is([data-group-id="cotton-solutions-text"], [id="cotton-solutions-text"]),
+.page-svg--pending .svg-page :is([data-group-id="yarn-title"], [id="yarn-title"]),
+.page-svg--pending .svg-page :is([data-group-id="yarn-page-sub-title"], [id="yarn-page-sub-title"]),
+.page-svg--pending .svg-page :is([data-group-id="yarn-sub-text"], [id="yarn-sub-text"]),
+.page-svg--pending .svg-page :is([data-group-id="yarn-solutions-text"], [id="yarn-solutions-text"]),
+.page-svg--pending .svg-page :is([data-group-id="biotech-title"], [id="biotech-title"]),
+.page-svg--pending .svg-page :is([data-group-id="biotech-page-sub-title"], [id="biotech-page-sub-title"]),
+.page-svg--pending .svg-page :is([data-group-id="biotech-sub-text"], [id="biotech-sub-text"]),
+.page-svg--pending .svg-page :is([data-group-id="biotech-solutions-text"], [id="biotech-solutions-text"]),
 .page-svg--pending .svg-page :is([data-group-id="contact-us-header"], [id="contact-us-header"]),
 .page-svg--pending .svg-page :is([data-group-id="contact-us-subtitle"], [id="contact-us-subtitle"]),
 .page-svg--pending .svg-page :is([data-group-id="address-group"], [id="address-group"]),
@@ -919,18 +927,12 @@ button { font-family: inherit; }
 
 /* TOC */
 .page-svg--reveal .svg-page :is([data-group-id="automation-icon"], [id="automation-icon"]) { transform-box: fill-box; transform-origin: center; animation: svgRevealButton 540ms cubic-bezier(0.34, 1.56, 0.64, 1) 100ms backwards; }
-.page-svg--reveal .svg-page :is([data-group-id="automation-text"], [id="automation-text"]) { animation: svgRevealText 520ms cubic-bezier(0.16, 1, 0.3, 1) 150ms backwards; }
 .page-svg--reveal .svg-page :is([data-group-id="cotton-icon"], [id="cotton-icon"]) { transform-box: fill-box; transform-origin: center; animation: svgRevealButton 540ms cubic-bezier(0.34, 1.56, 0.64, 1) 190ms backwards; }
 .page-svg--reveal .svg-page :is([data-group-id="cotton-text"], [id="cotton-text"]) { animation: svgRevealText 520ms cubic-bezier(0.16, 1, 0.3, 1) 240ms backwards; }
 .page-svg--reveal .svg-page :is([data-group-id="yarn-icon"], [id="yarn-icon"]) { transform-box: fill-box; transform-origin: center; animation: svgRevealButton 540ms cubic-bezier(0.34, 1.56, 0.64, 1) 280ms backwards; }
 .page-svg--reveal .svg-page :is([data-group-id="yarn-text"], [id="yarn-text"]) { animation: svgRevealText 520ms cubic-bezier(0.16, 1, 0.3, 1) 330ms backwards; }
 .page-svg--reveal .svg-page :is([data-group-id="biotech-icon"], [id="biotech-icon"]) { transform-box: fill-box; transform-origin: center; animation: svgRevealButton 540ms cubic-bezier(0.34, 1.56, 0.64, 1) 370ms backwards; }
 .page-svg--reveal .svg-page :is([data-group-id="biotech-text"], [id="biotech-text"]) { animation: svgRevealText 520ms cubic-bezier(0.16, 1, 0.3, 1) 420ms backwards; }
-
-/* Automation */
-.page-svg--reveal .svg-page :is([data-group-id="product-group-name"], [id="product-group-name"]) { animation: svgRevealText 520ms cubic-bezier(0.16, 1, 0.3, 1) 160ms backwards; }
-.page-svg--reveal .svg-page :is([data-group-id="product-highlights"], [id="product-highlights"]) { animation: svgRevealText 520ms cubic-bezier(0.16, 1, 0.3, 1) 250ms backwards; }
-.page-svg--reveal .svg-page :is([data-group-id="product-image"], [id="product-image"]) { animation: svgRevealGroup 600ms ease 280ms backwards; }
 
 @keyframes svgRevealImageBottomUp {
   0% {
@@ -950,6 +952,12 @@ button { font-family: inherit; }
 .page-svg--reveal .svg-page :is([data-group-id$="-product-text"], [id$="-product-text"]) { animation: svgRevealText 520ms cubic-bezier(0.16, 1, 0.3, 1) 240ms backwards; }
 .page-svg--reveal .svg-page :is([data-group-id^="button-"], [id^="button-"]) { transform-box: fill-box; transform-origin: center; animation: svgRevealButton 500ms cubic-bezier(0.34, 1.56, 0.64, 1) 360ms backwards; }
 .page-svg--reveal .svg-page :is([data-group-id^="view-details-"], [id^="view-details-"]) { transform-box: fill-box; transform-origin: center; animation: svgRevealButton 500ms cubic-bezier(0.34, 1.56, 0.64, 1) 410ms backwards; }
+
+/* Category Headers (Cotton, Yarn, Bio-Tech) */
+.page-svg--reveal .svg-page :is([data-group-id="cotton-title"], [id="cotton-title"], [data-group-id="yarn-title"], [id="yarn-title"], [data-group-id="biotech-title"], [id="biotech-title"]) { animation: svgRevealText 520ms cubic-bezier(0.16, 1, 0.3, 1) 80ms backwards; }
+.page-svg--reveal .svg-page :is([data-group-id="cotton-page-sub-title"], [id="cotton-page-sub-title"], [data-group-id="yarn-page-sub-title"], [id="yarn-page-sub-title"], [data-group-id="biotech-page-sub-title"], [id="biotech-page-sub-title"]) { animation: svgRevealText 520ms cubic-bezier(0.16, 1, 0.3, 1) 130ms backwards; }
+.page-svg--reveal .svg-page :is([data-group-id="cotton-sub-text"], [id="cotton-sub-text"], [data-group-id="yarn-sub-text"], [id="yarn-sub-text"], [data-group-id="biotech-sub-text"], [id="biotech-sub-text"]) { animation: svgRevealText 520ms cubic-bezier(0.16, 1, 0.3, 1) 180ms backwards; }
+.page-svg--reveal .svg-page :is([data-group-id="cotton-solutions-text"], [id="cotton-solutions-text"], [data-group-id="yarn-solutions-text"], [id="yarn-solutions-text"], [data-group-id="biotech-solutions-text"], [id="biotech-solutions-text"]) { animation: svgRevealText 520ms cubic-bezier(0.16, 1, 0.3, 1) 230ms backwards; }
 
 /* Contact */
 .page-svg--reveal .svg-page :is([data-group-id="contact-us-header"], [id="contact-us-header"]) { animation: svgRevealText 520ms cubic-bezier(0.16, 1, 0.3, 1) 80ms backwards; }
