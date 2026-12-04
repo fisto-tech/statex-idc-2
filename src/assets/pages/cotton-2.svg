@@ -10,43 +10,35 @@
 </g>
 </g>
 <g id="Mask group_2">
-<mask id="mask1_747_2966" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="67" y="244" width="190" height="59">
-<rect id="Rectangle 140_2" x="67" y="244.234" width="190" height="58.5354" fill="url(#paint1_linear_747_2966)"/>
+<mask id="mask1_747_2966" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="67" y="420" width="190" height="59">
+<rect id="Rectangle 140_2" x="67" y="420.234" width="190" height="58.5354" fill="url(#paint1_linear_747_2966)"/>
 </mask>
 <g mask="url(#mask1_747_2966)">
-<rect id="image 478_2" x="65.0807" y="251.91" width="169.848" height="56.6162" fill="url(#pattern2_747_2966)"/>
+<rect id="image 478_2" x="65.0807" y="427.91" width="169.848" height="56.6162" fill="url(#pattern2_747_2966)"/>
 </g>
 </g>
 <g id="Mask group_3">
-<mask id="mask2_747_2966" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="67" y="420" width="190" height="59">
-<rect id="Rectangle 140_3" x="67" y="420.234" width="190" height="58.5354" fill="url(#paint2_linear_747_2966)"/>
+<mask id="mask2_747_2966" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="282" y="79" width="180" height="57">
+<rect id="Rectangle 140_3" x="282" y="79.7734" width="180" height="55.4545" fill="url(#paint2_linear_747_2966)"/>
 </mask>
 <g mask="url(#mask2_747_2966)">
-<rect id="image 478_3" x="65.0807" y="427.91" width="169.848" height="56.6162" fill="url(#pattern3_747_2966)"/>
+<rect id="image 478_3" x="280.182" y="87.0449" width="160.909" height="53.6364" fill="url(#pattern3_747_2966)"/>
 </g>
 </g>
 <g id="Mask group_4">
-<mask id="mask3_747_2966" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="282" y="79" width="180" height="57">
-<rect id="Rectangle 140_4" x="282" y="79.7734" width="180" height="55.4545" fill="url(#paint3_linear_747_2966)"/>
+<mask id="mask3_747_2966" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="282" y="245" width="180" height="57">
+<rect id="Rectangle 140_4" x="282" y="245.773" width="180" height="55.4545" fill="url(#paint3_linear_747_2966)"/>
 </mask>
 <g mask="url(#mask3_747_2966)">
-<rect id="image 478_4" x="280.182" y="87.0449" width="160.909" height="53.6364" fill="url(#pattern4_747_2966)"/>
+<rect id="image 478_4" x="280.182" y="253.045" width="160.909" height="53.6364" fill="url(#pattern4_747_2966)"/>
 </g>
 </g>
 <g id="Mask group_5">
-<mask id="mask4_747_2966" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="282" y="245" width="180" height="57">
-<rect id="Rectangle 140_5" x="282" y="245.773" width="180" height="55.4545" fill="url(#paint4_linear_747_2966)"/>
+<mask id="mask4_747_2966" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="282" y="421" width="180" height="57">
+<rect id="Rectangle 140_5" x="282" y="421.773" width="180" height="55.4545" fill="url(#paint4_linear_747_2966)"/>
 </mask>
 <g mask="url(#mask4_747_2966)">
-<rect id="image 478_5" x="280.182" y="253.045" width="160.909" height="53.6364" fill="url(#pattern5_747_2966)"/>
-</g>
-</g>
-<g id="Mask group_6">
-<mask id="mask5_747_2966" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="282" y="421" width="180" height="57">
-<rect id="Rectangle 140_6" x="282" y="421.773" width="180" height="55.4545" fill="url(#paint5_linear_747_2966)"/>
-</mask>
-<g mask="url(#mask5_747_2966)">
-<rect id="image 478_6" x="280.182" y="429.045" width="160.909" height="53.6364" fill="url(#pattern6_747_2966)"/>
+<rect id="image 478_5" x="280.182" y="429.045" width="160.909" height="53.6364" fill="url(#pattern5_747_2966)"/>
 </g>
 </g>
 <g id="Group 334">
@@ -55,8 +47,8 @@
 <rect x="24.5" y="29.5" width="194" height="156" rx="13.5" fill="white" fill-opacity="0.01" stroke="#4ED1FF"/>
 </g>
 <g id="Frame 153">
-<g id="OK 2" filter="url(#filter1_d_747_2966)">
-<rect x="83" y="25" width="144" height="97" fill="url(#pattern7_747_2966)" shape-rendering="crispEdges"/>
+<g id="statex-auto-trash-separator-product-image" filter="url(#filter1_d_747_2966)">
+<rect x="83" y="25" width="144" height="97" fill="url(#pattern6_747_2966)" shape-rendering="crispEdges"/>
 </g>
 </g>
 <g id="Vector 86" filter="url(#filter2_f_747_2966)">
@@ -92,7 +84,7 @@
 </g>
 </g>
 </g>
-<g id="Frame 458">
+<g id="statex-auto-trash-separator-product-text">
 <g id="Auto Trash Separator Enhanced">
 <text fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="10" font-weight="800" letter-spacing="0em"><tspan x="43" y="146.101">Auto</tspan><tspan x="155.295" y="146.101"> Enhanced</tspan></text>
 <text fill="#75F7F9" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="10" font-weight="800" letter-spacing="0em"><tspan x="68.6641" y="146.101"> Trash Separator</tspan></text>
@@ -108,8 +100,8 @@
 <rect x="24.5" y="198" width="194" height="161" rx="13.5" fill="white" fill-opacity="0.01" stroke="#4ED1FF"/>
 </g>
 <g id="Frame 155">
-<g id="OK 3" filter="url(#filter8_d_747_2966)">
-<rect x="86.546" y="191.674" width="135.017" height="94.1564" fill="url(#pattern8_747_2966)" shape-rendering="crispEdges"/>
+<g id="statex-trash-separator-600-product-image" filter="url(#filter8_d_747_2966)">
+<rect x="86.546" y="191.674" width="135.017" height="94.1564" fill="url(#pattern7_747_2966)" shape-rendering="crispEdges"/>
 </g>
 </g>
 <g id="Vector 86_2" filter="url(#filter9_f_747_2966)">
@@ -145,7 +137,7 @@
 </g>
 </g>
 </g>
-<g id="Frame 458_2">
+<g id="statex-trash-separator-600-product-text">
 <g id="Trash Separator - 600">
 <text fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="10" font-weight="800" letter-spacing="0em"><tspan x="126.721" y="322.601"> - 600</tspan></text>
 <text fill="#75F7F9" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="10" font-weight="800" letter-spacing="0em"><tspan x="43" y="322.601">Trash Separator</tspan></text>
@@ -161,8 +153,8 @@
 <rect x="24.5" y="372.5" width="194" height="152" rx="13.5" fill="white" fill-opacity="0.01" stroke="#4ED1FF"/>
 </g>
 <g id="Frame 166">
-<g id="OK 4" filter="url(#filter15_d_747_2966)">
-<rect x="78.7764" y="377.031" width="143.13" height="90.7428" fill="url(#pattern9_747_2966)" shape-rendering="crispEdges"/>
+<g id="statex-carry-mic-model-400-product-image" filter="url(#filter15_d_747_2966)">
+<rect x="78.7764" y="377.031" width="143.13" height="90.7428" fill="url(#pattern8_747_2966)" shape-rendering="crispEdges"/>
 </g>
 </g>
 <g id="Vector 86_3" filter="url(#filter16_f_747_2966)">
@@ -198,7 +190,7 @@
 </g>
 </g>
 </g>
-<g id="Frame 458_3">
+<g id="statex-carry-mic-model-400-product-text">
 <g id="Carry Mic Model - 400">
 <text fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="10" font-weight="800" letter-spacing="0em"><tspan x="128.869" y="486.101"> - 400</tspan></text>
 <text fill="#75F7F9" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="10" font-weight="800" letter-spacing="0em"><tspan x="43" y="486.101">Carry Mic Model</tspan></text>
@@ -214,8 +206,8 @@
 <rect x="231.5" y="29.5" width="194" height="156" rx="13.5" fill="white" fill-opacity="0.01" stroke="#4ED1FF"/>
 </g>
 <g id="Frame 154">
-<g id="OK 5" filter="url(#filter22_d_747_2966)">
-<rect x="297" y="29" width="140" height="98" fill="url(#pattern10_747_2966)" shape-rendering="crispEdges"/>
+<g id="statex-supreme-trash-separator-product-image" filter="url(#filter22_d_747_2966)">
+<rect x="297" y="29" width="140" height="98" fill="url(#pattern9_747_2966)" shape-rendering="crispEdges"/>
 </g>
 </g>
 <g id="Vector 86_4" filter="url(#filter23_f_747_2966)">
@@ -251,7 +243,7 @@
 </g>
 </g>
 </g>
-<g id="Frame 458_4">
+<g id="statex-supreme-trash-separator-product-text">
 <g id="Supreme Trash Separator">
 <text fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="10" font-weight="800" letter-spacing="0em"><tspan x="250" y="146.101">Supreme </tspan></text>
 <text fill="#75F7F9" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="10" font-weight="800" letter-spacing="0em"><tspan x="300.977" y="146.101">Trash Separator</tspan></text>
@@ -267,8 +259,8 @@
 <rect x="231.5" y="198" width="194" height="161" rx="13.5" fill="white" fill-opacity="0.01" stroke="#4ED1FF"/>
 </g>
 <g id="Frame 165">
-<g id="OK 6" filter="url(#filter29_d_747_2966)">
-<rect x="295.114" y="193.402" width="145.74" height="96.5748" fill="url(#pattern11_747_2966)" shape-rendering="crispEdges"/>
+<g id="statex-trash-separator-400-product-image" filter="url(#filter29_d_747_2966)">
+<rect x="295.114" y="193.402" width="145.74" height="96.5748" fill="url(#pattern10_747_2966)" shape-rendering="crispEdges"/>
 </g>
 </g>
 <g id="Vector 86_5" filter="url(#filter30_f_747_2966)">
@@ -304,7 +296,7 @@
 </g>
 </g>
 </g>
-<g id="Frame 458_5">
+<g id="statex-trash-separator-400-product-text">
 <g id="Trash Separator - 400">
 <text fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="10" font-weight="800" letter-spacing="0em"><tspan x="333.721" y="330.601"> - 400</tspan></text>
 <text fill="#75F7F9" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="10" font-weight="800" letter-spacing="0em"><tspan x="250" y="330.601">Trash Separator</tspan></text>
@@ -329,8 +321,8 @@
 <path d="M310.529 522.5C287.082 523.406 271.161 523.692 247 524.214C272.208 524.534 286.563 524.295 310.529 526.5C332.191 525.06 344.775 524.861 367 524.214C341.073 523.77 327.232 523.484 310.529 522.5Z" fill="#4ED1FF"/>
 </g>
 <g id="Frame 167">
-<g id="OK 1" filter="url(#filter39_d_747_2966)">
-<rect x="295.386" y="365.789" width="132.098" height="98.6753" fill="url(#pattern12_747_2966)" shape-rendering="crispEdges"/>
+<g id="statex-digital-fiber-fineness-tester-500-model-product-image" filter="url(#filter39_d_747_2966)">
+<rect x="295.386" y="365.789" width="132.098" height="98.6753" fill="url(#pattern11_747_2966)" shape-rendering="crispEdges"/>
 </g>
 </g>
 </g>
@@ -357,7 +349,7 @@
 </g>
 </g>
 </g>
-<g id="Frame 458_6">
+<g id="statex-digital-fiber-fineness-tester-500-model-product-text">
 <g id="Digital Fiber Fineness Tester - 500 Model">
 <text fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="10" font-weight="800" letter-spacing="0em"><tspan x="282.852" y="494.101"> - 500 Model</tspan></text>
 <text fill="#75F7F9" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="10" font-weight="800" letter-spacing="0em"><tspan x="250" y="482.101">Digital Fiber Fineness </tspan><tspan x="250" y="494.101">Tester</tspan></text>
@@ -368,7 +360,7 @@
 </g>
 </g>
 <g id="Group 95">
-<line id="Line 3" x1="295.5" y1="20.5" x2="448.5" y2="20.5" stroke-linecap="round" stroke="url(#paint6_linear_747_2966)"/>
+<line id="Line 3" x1="295.5" y1="20.5" x2="448.5" y2="20.5" stroke-linecap="round" stroke="url(#paint5_linear_747_2966)"/>
 <g id="Our Cotton Solutions">
 <text fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="12" font-weight="600" letter-spacing="0em"><tspan x="295" y="16.802">Our </tspan><tspan x="364.938" y="16.802"> Solutions</tspan></text>
 <text fill="#75F7F9" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="12" font-weight="800" letter-spacing="0em"><tspan x="321.625" y="16.802">Cotton</tspan></text>
@@ -407,9 +399,6 @@
 <pattern id="pattern5_747_2966" patternContentUnits="objectBoundingBox" width="1" height="1">
 <use xlink:href="#image1_747_2966" transform="scale(0.000460405 0.00138122)"/>
 </pattern>
-<pattern id="pattern6_747_2966" patternContentUnits="objectBoundingBox" width="1" height="1">
-<use xlink:href="#image1_747_2966" transform="scale(0.000460405 0.00138122)"/>
-</pattern>
 <filter id="filter0_i_747_2966" x="22" y="27" width="199" height="161" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
 <feFlood flood-opacity="0" result="BackgroundImageFix"/>
 <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
@@ -431,7 +420,7 @@
 <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_747_2966"/>
 <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_747_2966" result="shape"/>
 </filter>
-<pattern id="pattern7_747_2966" patternContentUnits="objectBoundingBox" width="1" height="1">
+<pattern id="pattern6_747_2966" patternContentUnits="objectBoundingBox" width="1" height="1">
 <use xlink:href="#image2_747_2966" transform="matrix(0.000657823 0 0 0.000976562 -0.00520833 0)"/>
 </pattern>
 <filter id="filter2_f_747_2966" x="48" y="26.5" width="124" height="8" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
@@ -490,7 +479,7 @@
 <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_747_2966"/>
 <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_747_2966" result="shape"/>
 </filter>
-<pattern id="pattern8_747_2966" patternContentUnits="objectBoundingBox" width="1" height="1">
+<pattern id="pattern7_747_2966" patternContentUnits="objectBoundingBox" width="1" height="1">
 <use xlink:href="#image3_747_2966" transform="matrix(0.000681024 0 0 0.000976562 -0.0230263 0)"/>
 </pattern>
 <filter id="filter9_f_747_2966" x="48" y="194" width="124" height="8" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
@@ -549,7 +538,7 @@
 <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_747_2966"/>
 <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_747_2966" result="shape"/>
 </filter>
-<pattern id="pattern9_747_2966" patternContentUnits="objectBoundingBox" width="1" height="1">
+<pattern id="pattern8_747_2966" patternContentUnits="objectBoundingBox" width="1" height="1">
 <use xlink:href="#image4_747_2966" transform="matrix(0.000358845 0 0 0.000567198 -0.0392157 -0.723393)"/>
 </pattern>
 <filter id="filter16_f_747_2966" x="48" y="368.5" width="124" height="8" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
@@ -608,7 +597,7 @@
 <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_747_2966"/>
 <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_747_2966" result="shape"/>
 </filter>
-<pattern id="pattern10_747_2966" patternContentUnits="objectBoundingBox" width="1" height="1">
+<pattern id="pattern9_747_2966" patternContentUnits="objectBoundingBox" width="1" height="1">
 <use xlink:href="#image5_747_2966" transform="matrix(0.000589275 0 0 0.000843428 0 -0.617619)"/>
 </pattern>
 <filter id="filter23_f_747_2966" x="255" y="25.5" width="124" height="8" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
@@ -667,7 +656,7 @@
 <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_747_2966"/>
 <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_747_2966" result="shape"/>
 </filter>
-<pattern id="pattern11_747_2966" patternContentUnits="objectBoundingBox" width="1" height="1">
+<pattern id="pattern10_747_2966" patternContentUnits="objectBoundingBox" width="1" height="1">
 <use xlink:href="#image6_747_2966" transform="matrix(0.000651042 0 0 0.000982481 0 -0.00303029)"/>
 </pattern>
 <filter id="filter30_f_747_2966" x="255" y="194" width="124" height="8" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
@@ -741,7 +730,7 @@
 <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_747_2966"/>
 <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_747_2966" result="shape"/>
 </filter>
-<pattern id="pattern12_747_2966" patternContentUnits="objectBoundingBox" width="1" height="1">
+<pattern id="pattern11_747_2966" patternContentUnits="objectBoundingBox" width="1" height="1">
 <use xlink:href="#image7_747_2966" transform="matrix(0.000651042 0 0 0.000871556 0 0.0537634)"/>
 </pattern>
 <filter id="filter40_d_747_2966" x="250" y="439.5" width="40.9086" height="13.0492" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
@@ -768,27 +757,23 @@
 <stop offset="0.45" stop-color="#D9D9D9" stop-opacity="0"/>
 <stop offset="1" stop-color="#737373"/>
 </linearGradient>
-<linearGradient id="paint1_linear_747_2966" x1="162" y1="244.234" x2="162" y2="284.537" gradientUnits="userSpaceOnUse">
+<linearGradient id="paint1_linear_747_2966" x1="162" y1="420.234" x2="162" y2="460.537" gradientUnits="userSpaceOnUse">
 <stop offset="0.45" stop-color="#D9D9D9" stop-opacity="0"/>
 <stop offset="1" stop-color="#737373"/>
 </linearGradient>
-<linearGradient id="paint2_linear_747_2966" x1="162" y1="420.234" x2="162" y2="460.537" gradientUnits="userSpaceOnUse">
+<linearGradient id="paint2_linear_747_2966" x1="372" y1="79.7734" x2="372" y2="117.955" gradientUnits="userSpaceOnUse">
 <stop offset="0.45" stop-color="#D9D9D9" stop-opacity="0"/>
 <stop offset="1" stop-color="#737373"/>
 </linearGradient>
-<linearGradient id="paint3_linear_747_2966" x1="372" y1="79.7734" x2="372" y2="117.955" gradientUnits="userSpaceOnUse">
+<linearGradient id="paint3_linear_747_2966" x1="372" y1="245.773" x2="372" y2="283.955" gradientUnits="userSpaceOnUse">
 <stop offset="0.45" stop-color="#D9D9D9" stop-opacity="0"/>
 <stop offset="1" stop-color="#737373"/>
 </linearGradient>
-<linearGradient id="paint4_linear_747_2966" x1="372" y1="245.773" x2="372" y2="283.955" gradientUnits="userSpaceOnUse">
+<linearGradient id="paint4_linear_747_2966" x1="372" y1="421.773" x2="372" y2="459.955" gradientUnits="userSpaceOnUse">
 <stop offset="0.45" stop-color="#D9D9D9" stop-opacity="0"/>
 <stop offset="1" stop-color="#737373"/>
 </linearGradient>
-<linearGradient id="paint5_linear_747_2966" x1="372" y1="421.773" x2="372" y2="459.955" gradientUnits="userSpaceOnUse">
-<stop offset="0.45" stop-color="#D9D9D9" stop-opacity="0"/>
-<stop offset="1" stop-color="#737373"/>
-</linearGradient>
-<linearGradient id="paint6_linear_747_2966" x1="295" y1="21.5" x2="449" y2="21.5" gradientUnits="userSpaceOnUse">
+<linearGradient id="paint5_linear_747_2966" x1="295" y1="21.5" x2="449" y2="21.5" gradientUnits="userSpaceOnUse">
 <stop stop-color="white"/>
 <stop offset="1" stop-color="white" stop-opacity="0"/>
 </linearGradient>

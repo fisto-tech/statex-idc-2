@@ -12,12 +12,15 @@
 <text fill="#FFCC00" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="12" font-weight="600" letter-spacing="0em"><tspan x="343.625" y="24.802">Yarn</tspan></text>
 </g>
 </g>
+<g id="statex-synchronised-yarn-appearance-board-winder-product-text">
 <text id="Synchronised Yarn Appearance Board Winder" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="9" font-weight="bold" letter-spacing="0em"><tspan x="54.9062" y="88.7265">Synchronised Yarn Appearance </tspan><tspan x="135.994" y="99.7265">Board Winder</tspan></text>
 <text id="Dual-motor, touch-screen controlled instrument that precisely winds yarn onto inspection boards with synchronized accuracy, variable speed, and automatic length control." fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="7" letter-spacing="0em"><tspan x="44.2334" y="115.045">Dual-motor, touch-screen controlled instrument </tspan><tspan x="41.3281" y="124.045">that precisely winds yarn onto inspection boards </tspan><tspan x="41.1367" y="133.045">with synchronized accuracy, variable speed, and </tspan><tspan x="119.395" y="142.045">automatic length control.</tspan></text>
+</g>
 <line id="Line 10" x1="209.933" y1="76.9333" x2="209.933" y2="105.067" stroke-width="1.86667" stroke-linecap="square" stroke="#D0A63E"/>
-<g id="Group 352">
+<g id="statex-motorised-yarn-appearance-board-winder-product-text">
 <text id="Motorised yarn Appearance Board Winder" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="10" font-weight="bold" letter-spacing="0em"><tspan x="241" y="272.585">Motorised yarn Appearance </tspan><tspan x="241" y="284.585">Board Winder</tspan></text>
 <text id="Table-top instrument that smoothly and accurately winds yarn onto inspection boards with adjustable wraps per inch." fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="7" letter-spacing="0em"><tspan x="241" y="299.045">Table-top instrument that smoothly and </tspan><tspan x="241" y="308.045">accurately winds yarn onto inspection </tspan><tspan x="241" y="317.045">boards with adjustable wraps per inch.</tspan></text>
+</g>
 <line id="Line 10_2" x1="235.933" y1="259.933" x2="235.933" y2="288.067" stroke-width="1.86667" stroke-linecap="square" stroke="#D0A63E"/>
 <g id="Frame 204">
 <g id="button-motorised-yarn-appearance-board-winder" filter="url(#filter0_d_747_3582)">
@@ -39,15 +42,18 @@
 </g>
 </g>
 </g>
-</g>
+<g id="statex-fabric-strength-tester-product-text">
 <text id="Fabric Strength Tester" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="9.33333" font-weight="bold" letter-spacing="0em"><tspan x="241" y="456.846">Fabric Strength Tester</tspan></text>
 <text id="Rugged, microcontroller-based CRE instrument that accurately measures fabric strength up to 350 kg , optional upto 2000 kg." fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.6" letter-spacing="0em"><tspan x="241" y="474.036">Rugged, microcontroller-based CRE </tspan><tspan x="241" y="482.036">instrument that accurately measures fabric </tspan><tspan x="241" y="490.036">strength up to 350 kg , optional upto 2000 kg.</tspan></text>
+</g>
 <line id="Line 10_3" x1="235.933" y1="441.933" x2="235.933" y2="470.067" stroke-width="1.86667" stroke-linecap="square" stroke="#D0A63E"/>
 <g id="Group 151">
 <line id="Line 10_4" x1="210.067" y1="312.601" x2="210.067" y2="340.601" stroke-width="1.86667" stroke-linecap="square" stroke="#D0A63E"/>
-<text id="Yarn appearance board winder - ECNO" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="10" font-weight="bold" letter-spacing="0em"><tspan x="77.8398" y="325.585">Yarn appearance board &#10;</tspan><tspan x="125.154" y="337.585">winder - ECNO</tspan></text>
 </g>
+<g id="yarn-appearance-board-winder-ecno-product-text">
+<text id="Yarn appearance board winder - ECNO" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="10" font-weight="bold" letter-spacing="0em"><tspan x="77.8398" y="325.585">Yarn appearance board &#10;</tspan><tspan x="125.154" y="337.585">winder - ECNO</tspan></text>
 <text id="Yarn appearance board winder -ECNO is used to wind the yarn evenly on black board for visual inspection" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.6" letter-spacing="0em"><tspan x="80.3422" y="354.036">Yarn appearance board winder -ECNO is used </tspan><tspan x="90.5469" y="362.036">to wind the yarn evenly on black board for </tspan><tspan x="158.004" y="370.036">visual inspection</tspan></text>
+</g>
 <rect id="57c75da1-6be8-4cc9-be6f-dfb4fc8226cb-Photoroom 2" x="-37" y="469" width="91" height="60" fill="url(#pattern4_747_3582)" fill-opacity="0.42"/>
 <g id="Group 49">
 <text id="STATEX" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.89933" letter-spacing="0.08em"><tspan x="51.4227" y="553.645">STATEX</tspan></text>
@@ -61,7 +67,7 @@
 </g>
 </g>
 <g id="Frame 340" clip-path="url(#clip2_747_3582)">
-<g id="OK 11" filter="url(#filter2_d_747_3582)">
+<g id="statex-synchronised-yarn-appearance-board-winder-product-image" filter="url(#filter2_d_747_3582)">
 <rect x="13" y="154" width="158" height="97" fill="url(#pattern5_747_3582)" shape-rendering="crispEdges"/>
 </g>
 <g id="Frame 204_2">
@@ -86,15 +92,15 @@
 </g>
 </g>
 <g id="Frame 341" clip-path="url(#clip4_747_3582)">
-<g id="OK 3" filter="url(#filter5_d_747_3582)">
+<g id="statex-motorised-yarn-appearance-board-winder-product-image" filter="url(#filter5_d_747_3582)">
 <rect x="235" y="101" width="175" height="120" fill="url(#pattern6_747_3582)" shape-rendering="crispEdges"/>
 </g>
 </g>
 <g id="Frame 340_2">
-<rect id="OK 3_2" x="344" y="341" width="80" height="124" fill="url(#pattern7_747_3582)"/>
+<rect id="statex-fabric-strength-tester-product-image" x="344" y="341" width="80" height="124" fill="url(#pattern7_747_3582)"/>
 </g>
 <g id="Frame 342" clip-path="url(#clip5_747_3582)">
-<g id="OK 3_3" filter="url(#filter6_d_747_3582)">
+<g id="yarn-appearance-board-winder-ecno-product-image" filter="url(#filter6_d_747_3582)">
 <rect x="27" y="402" width="176" height="96" fill="url(#pattern8_747_3582)" shape-rendering="crispEdges"/>
 </g>
 </g>

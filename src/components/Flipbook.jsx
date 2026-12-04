@@ -18,6 +18,7 @@ export default function Flipbook({
   const [pageSize, setPageSize] = useState({ w: 420, h: 593 });
   const [pan, setPan] = useState({ x: 0, y: 0 });
   const [turningPage, setTurningPage] = useState(null);
+  const [preloaderDone, setPreloaderDone] = useState(false);
   const [popupOpen, setPopupOpen] = useState(false);
   const dragRef = useRef(null);
   const isTurnInitRef = useRef(false);
@@ -325,12 +326,19 @@ export default function Flipbook({
                 <SvgPage
                   src={p.src}
                   label={`Page ${idx + 1} — ${p.title}`}
-                  reveal={currentPages.includes(idx)}
-                  pendingReveal={!currentPages.includes(idx)}
+                  reveal={preloaderDone && turningPage === null && currentPages.includes(idx)}
+                  pendingReveal={!preloaderDone || turningPage !== null || !currentPages.includes(idx)}
                   revealTrigger={revealCount}
                   onNavigatePage={(pageIndex) => flip.goToPage(pageIndex)}
                   onOpenPopup={() => setPopupOpen(true)}
-                  onReady={idx === 0 ? () => window.__finishPreloader?.() : undefined}
+                  onReady={
+                    idx === 0
+                      ? () => {
+                          window.__finishPreloader?.();
+                          setTimeout(() => setPreloaderDone(true), 120);
+                        }
+                      : undefined
+                  }
                   style={{ width: '100%', height: '100%', position: 'absolute', inset: 0 }}
                 />
               </div>

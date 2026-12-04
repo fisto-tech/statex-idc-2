@@ -213,7 +213,7 @@ export default function SvgPage({
 
   return (
     <div
-      className={`page-svg ${className}`}
+      className={`page-svg ${reveal ? 'page-svg--reveal' : ''} ${pendingReveal ? 'page-svg--pending' : ''} ${className}`.trim()}
       style={style}
       onPointerDown={handlePointerDown}
       onClick={handleClick}

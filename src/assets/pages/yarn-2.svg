@@ -6,9 +6,10 @@
 <rect id="57c75da1-6be8-4cc9-be6f-dfb4fc8226cb-Photoroom 4" x="41.4629" y="172" width="81.4622" height="59.351" transform="rotate(75.5088 41.4629 172)" fill="url(#pattern2_747_4003)" fill-opacity="0.42"/>
 <rect id="57c75da1-6be8-4cc9-be6f-dfb4fc8226cb-Photoroom 2" x="-37" y="469" width="91" height="60" fill="url(#pattern3_747_4003)" fill-opacity="0.42"/>
 <rect id="digital catalogue  (29.7 x 21 cm)_20261123_103936_0000 1" x="19" y="12" width="74" height="38" fill="url(#pattern4_747_4003)"/>
-<g id="Group 347">
+<g id="statex-yarn-hairiness-tester-product-text">
 <text id="Yarn Hairiness Tester" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="10" font-weight="bold" letter-spacing="0em"><tspan x="238" y="145.585">Yarn Hairiness Tester</tspan></text>
 <text id="To measure the yarn hairiness in number, from 1 to 30 mm in steps of 1 mm" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="7" letter-spacing="0em"><tspan x="238" y="164.045">To measure the yarn hairiness in number, from 1 </tspan><tspan x="238" y="173.045">to 30 mm in steps of 1 mm</tspan></text>
+</g>
 <line id="Line 10" x1="232.933" y1="126.933" x2="232.933" y2="155.067" stroke-width="1.86667" stroke-linecap="square" stroke="#D0A63E"/>
 <g id="Frame 179">
 <g id="button-yarn-hairiness-tester" filter="url(#filter0_d_747_4003)">
@@ -30,11 +31,11 @@
 </g>
 </g>
 </g>
-</g>
-<g id="Group 346">
 <line id="Line 10_2" x1="215.933" y1="92.9333" x2="215.933" y2="120.933" stroke-width="1.86667" stroke-linecap="square" stroke="#D0A63E"/>
+<g id="statex-mechanical-wrap-block-product-text">
 <text id="Mechanical Wrap BlockWith Electronic counter" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="10" font-weight="bold" letter-spacing="0em"><tspan x="117.23" y="98.585">Mechanical Wrap &#10;</tspan><tspan x="155.57" y="110.585">BlockWith </tspan><tspan x="114.232" y="122.585">Electronic counter</tspan></text>
 <text id="Wrap block to measure sliver and roving for hank testing." fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="7" letter-spacing="0em"><tspan x="117.516" y="137.045">Wrap block to measure sliver </tspan><tspan x="122.438" y="146.045">and roving for hank testing.</tspan></text>
+</g>
 <g id="Frame 178">
 <g id="button-mechanical-wrap-block-with-electronic-counter" filter="url(#filter2_d_747_4003)">
 <rect x="115" y="155" width="38.8238" height="10.9719" rx="2.53199" fill="#085417" shape-rendering="crispEdges"/>
@@ -55,11 +56,11 @@
 </g>
 </g>
 </g>
-</g>
-<g id="Group 348">
 <line id="Line 10_3" x1="205.066" y1="232.601" x2="205.066" y2="260.601" stroke-width="1.86667" stroke-linecap="square" stroke="#D0A63E"/>
+<g id="statex-weetwo-evenness-tester-product-text">
 <text id="Weetwo Evenness Tester" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="10" font-weight="bold" letter-spacing="0em"><tspan x="103.848" y="245.585">Weetwo Evenness </tspan><tspan x="167.949" y="257.585">Tester</tspan></text>
 <text id="To measure the unevenness, imperfections, and hairiness in yarn, roving, and sliver with two measuring head" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="7" letter-spacing="0em"><tspan x="105.261" y="273.045">To measure the unevenness, </tspan><tspan x="106.812" y="282.045">imperfections, and hairiness </tspan><tspan x="117.771" y="291.045">in yarn, roving, and sliver </tspan><tspan x="116.752" y="300.045">with two measuring head</tspan></text>
+</g>
 <g id="Frame 178_2">
 <g id="button-weetwo-evenness-tester" filter="url(#filter4_d_747_4003)">
 <rect x="100.533" y="306.801" width="36.3781" height="10.2808" rx="2.37249" fill="#085417" shape-rendering="crispEdges"/>
@@ -80,14 +81,14 @@
 </g>
 </g>
 </g>
-</g>
 <g id="Frame 197">
-<rect id="OK 2" y="225" width="103" height="132" fill="url(#pattern5_747_4003)"/>
+<rect id="statex-weetwo-evenness-tester-product-image" y="225" width="103" height="132" fill="url(#pattern5_747_4003)"/>
 </g>
-<g id="Group 350">
 <line id="Line 10_4" x1="208.066" y1="388.601" x2="208.066" y2="416.601" stroke-width="1.86667" stroke-linecap="square" stroke="#D0A63E"/>
+<g id="statex-csp-table-top-product-text">
 <text id="CSP Table Top" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="10" font-weight="bold" letter-spacing="0em"><tspan x="127.045" y="408.052">CSP Table Top</tspan></text>
 <text id="Microprocessor-based to test lea strength and yarn count to calculate count strength product (CSP)" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="7" letter-spacing="0em"><tspan x="106.854" y="427.045">Microprocessor-based to test &#10;</tspan><tspan x="107.312" y="436.045">lea strength and yarn count to </tspan><tspan x="98.9443" y="445.045">calculate count strength product </tspan><tspan x="187.928" y="454.045">(CSP)</tspan></text>
+</g>
 <g id="Frame 178_3">
 <g id="button-csp-table-top" filter="url(#filter6_d_747_4003)">
 <rect x="110" y="460" width="38.8238" height="10.9719" rx="2.53199" fill="#085417" shape-rendering="crispEdges"/>
@@ -108,14 +109,14 @@
 </g>
 </g>
 </g>
-</g>
 <g id="Frame 197_2">
-<rect id="OK 2_2" x="6" y="386" width="111" height="143" fill="url(#pattern6_747_4003)"/>
+<rect id="statex-csp-table-top-product-image" x="6" y="386" width="111" height="143" fill="url(#pattern6_747_4003)"/>
 </g>
-<g id="Group 349">
 <line id="Line 10_5" x1="222.933" y1="267.334" x2="222.933" y2="295.467" stroke-width="1.86667" stroke-linecap="square" stroke="#D0A63E"/>
+<g id="statex-evenness-tester-600-product-text">
 <text id="Evenness Tester 600" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="10" font-weight="bold" letter-spacing="0em"><tspan x="228" y="286.985">Evenness Tester 600</tspan></text>
 <text id="To measure the unevenness, imperfections, and hairiness in yarn, roving, and sliver with single measuring head" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="7" letter-spacing="0em"><tspan x="228" y="301.045">To measure the unevenness, </tspan><tspan x="228" y="310.045">imperfections, and hairiness in </tspan><tspan x="228" y="319.045">yarn, roving, and sliver with single </tspan><tspan x="228" y="328.045">measuring head</tspan></text>
+</g>
 <g id="Frame 179_2">
 <g id="button-evenness-tester-600" filter="url(#filter8_d_747_4003)">
 <rect x="228" y="335" width="38.8238" height="10.9719" rx="2.53199" fill="#085417" shape-rendering="crispEdges"/>
@@ -136,16 +137,16 @@
 </g>
 </g>
 </g>
-</g>
 <g id="Frame 198" clip-path="url(#clip6_747_4003)">
-<g id="OK 2_3" filter="url(#filter10_d_747_4003)">
+<g id="statex-evenness-tester-600-product-image" filter="url(#filter10_d_747_4003)">
 <rect x="342" y="223" width="105" height="135" fill="url(#pattern7_747_4003)" shape-rendering="crispEdges"/>
 </g>
 </g>
-<g id="Group 351">
 <line id="Line 10_6" x1="228.933" y1="422.334" x2="228.933" y2="450.467" stroke-width="1.86667" stroke-linecap="square" stroke="#D0A63E"/>
+<g id="statex-precision-csp-777-product-text">
 <text id="Precision CSP 777" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="10" font-weight="bold" letter-spacing="0em"><tspan x="234" y="434.585">Precision CSP </tspan><tspan x="234" y="446.585">777</tspan></text>
 <text id="Computer controlled , high precision mechanical component to achieve lea strength and yarn count to calculate count strength product (CSP)" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="7" letter-spacing="0em"><tspan x="234" y="465.045">Computer controlled , high </tspan><tspan x="234" y="474.045">precision mechanical component </tspan><tspan x="234" y="483.045">to achieve lea strength and yarn </tspan><tspan x="234" y="492.045">count to calculate count </tspan><tspan x="234" y="501.045">strength product (CSP)</tspan></text>
+</g>
 <g id="Frame 178_4">
 <g id="button-precision-csp-777" filter="url(#filter11_d_747_4003)">
 <rect x="234" y="509" width="38.8238" height="10.9719" rx="2.53199" fill="#085417" shape-rendering="crispEdges"/>
@@ -166,12 +167,11 @@
 </g>
 </g>
 </g>
-</g>
 <g id="Frame 198_2">
-<rect id="OK 2_4" x="319" y="370" width="111" height="143" fill="url(#pattern8_747_4003)"/>
+<rect id="statex-precision-csp-777-product-image" x="319" y="370" width="111" height="143" fill="url(#pattern8_747_4003)"/>
 </g>
 <g id="Frame 200" clip-path="url(#clip8_747_4003)">
-<g id="OK 2_5" filter="url(#filter13_d_747_4003)">
+<g id="statex-yarn-hairiness-tester-product-image" filter="url(#filter13_d_747_4003)">
 <rect x="280" y="36" width="143" height="90" fill="url(#pattern9_747_4003)" shape-rendering="crispEdges"/>
 </g>
 </g>
@@ -186,7 +186,7 @@
 <g id="Vector 79" filter="url(#filter14_f_747_4003)">
 <path d="M10 185.5L32.5 173L66.5 179V182L63.5 189.5L61.5 196.5L64.5 199.5L87.5 184L105 186.5V180C105 179.6 98.6667 178.167 95.5 177.5L94 176.5L92.5 175C92.3333 174.5 91.8 173.3 91 172.5C90 171.5 90 162 91 157C91.8 153 90.6667 150.333 90 149.5L86 121H94.5V116.5L84.5 115.5V111H93.5V105.5H83.5V89H79C77.4 89 74.6667 90.3333 73.5 91V100.5L70 101L64 97H31L24 100.5V89L21 88H18L15 89V101L8 100.5L6.5 103.5L9 106L15.5 106.5V112H8V116.5H13.5L12.5 118V127C12.8333 127.833 13.5 130.2 13.5 133C8.7 143 9.83333 156.5 11 162L8.5 175L6.5 179.5L5 181.5V185L10 185.5Z" fill="black" fill-opacity="0.17"/>
 </g>
-<rect id="OK 2_6" x="2" y="72" width="106" height="137" fill="url(#pattern10_747_4003)"/>
+<rect id="statex-mechanical-wrap-block-product-image" x="2" y="72" width="106" height="137" fill="url(#pattern10_747_4003)"/>
 </g>
 <g id="Group 49">
 <text id="STATEX" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.89933" letter-spacing="0.08em"><tspan x="373.604" y="553.645">STATEX</tspan></text>

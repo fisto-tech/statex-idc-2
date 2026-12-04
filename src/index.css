@@ -816,30 +816,7 @@ button { font-family: inherit; }
    2. .reveal-text   — standalone <text> headings/labels (editorial slide-up)
    3. .reveal-button — buttons / badges / accents (elastic pop-in)
 */
-.svg-page .reveal-group,
-.svg-page .reveal-text,
-.svg-page .reveal-button {
-  transform-box: fill-box;
-  transform-origin: center;
-}
-
-.page-svg--pending .svg-page .reveal-group,
-.page-svg--pending .svg-page .reveal-text,
-.page-svg--pending .svg-page .reveal-button {
-  opacity: 0;
-}
-
-.page-svg--reveal .svg-page .reveal-group {
-  animation: svgRevealGroup 640ms cubic-bezier(0.22, 1, 0.36, 1) var(--rev-delay, 120ms) backwards;
-}
-
-.page-svg--reveal .svg-page .reveal-text {
-  animation: svgRevealText 540ms cubic-bezier(0.16, 1, 0.3, 1) var(--rev-delay, 60ms) backwards;
-}
-
-.page-svg--reveal .svg-page .reveal-button {
-  animation: svgRevealButton 620ms cubic-bezier(0.34, 1.56, 0.64, 1) var(--rev-delay, 220ms) backwards;
-}
+/* Generic .reveal-group / .reveal-text / .reveal-button disabled so only explicit data-group-id elements animate */
 
 @keyframes svgRevealGroup {
   0% {
@@ -875,6 +852,113 @@ button { font-family: inherit; }
     transform: scale(1) translateY(0);
   }
 }
+
+/* Explicit data-group-id / id reveal animations for Home, About, TOC & Automation */
+.page-svg--pending .svg-page :is([data-group-id="card-image-1"], [id="card-image-1"]),
+.page-svg--pending .svg-page :is([data-group-id^="card-image-2"], [id^="card-image-2"]),
+.page-svg--pending .svg-page :is([data-group-id^="card-image-3"], [id^="card-image-3"]),
+.page-svg--pending .svg-page :is([data-group-id="title-and-subtext"], [id="title-and-subtext"]),
+.page-svg--pending .svg-page :is([data-group-id="bottom-text-home"], [id="bottom-text-home"]),
+.page-svg--pending .svg-page :is([data-group-id="highlight-text"], [id="highlight-text"]),
+.page-svg--pending .svg-page :is([data-group-id="about-title"], [id="about-title"]),
+.page-svg--pending .svg-page :is([data-group-id="about-description"], [id="about-description"]),
+.page-svg--pending .svg-page :is([data-group-id="our-story"], [id="our-story"]),
+.page-svg--pending .svg-page :is([data-group-id="our-story-text"], [id="our-story-text"]),
+.page-svg--pending .svg-page :is([data-group-id="about-image"], [id="about-image"]),
+.page-svg--pending .svg-page :is([data-group-id="textiles"], [id="textiles"]),
+.page-svg--pending .svg-page :is([data-group-id="innovation"], [id="innovation"]),
+.page-svg--pending .svg-page :is([data-group-id="precision"], [id="precision"]),
+.page-svg--pending .svg-page :is([data-group-id="reliability"], [id="reliability"]),
+.page-svg--pending .svg-page :is([data-group-id="genomics"], [id="genomics"]),
+.page-svg--pending .svg-page :is([data-group-id="quality"], [id="quality"]),
+.page-svg--pending .svg-page :is([data-group-id="automation-icon"], [id="automation-icon"]),
+.page-svg--pending .svg-page :is([data-group-id="cotton-icon"], [id="cotton-icon"]),
+.page-svg--pending .svg-page :is([data-group-id="yarn-icon"], [id="yarn-icon"]),
+.page-svg--pending .svg-page :is([data-group-id="biotech-icon"], [id="biotech-icon"]),
+.page-svg--pending .svg-page :is([data-group-id="automation-text"], [id="automation-text"]),
+.page-svg--pending .svg-page :is([data-group-id="cotton-text"], [id="cotton-text"]),
+.page-svg--pending .svg-page :is([data-group-id="yarn-text"], [id="yarn-text"]),
+.page-svg--pending .svg-page :is([data-group-id="biotech-text"], [id="biotech-text"]),
+.page-svg--pending .svg-page :is([data-group-id="product-group-name"], [id="product-group-name"]),
+.page-svg--pending .svg-page :is([data-group-id="product-highlights"], [id="product-highlights"]),
+.page-svg--pending .svg-page :is([data-group-id="product-image"], [id="product-image"]),
+.page-svg--pending .svg-page :is([data-group-id$="-product-image"], [id$="-product-image"]),
+.page-svg--pending .svg-page :is([data-group-id$="-product-text"], [id$="-product-text"]),
+.page-svg--pending .svg-page :is([data-group-id^="button-"], [id^="button-"]),
+.page-svg--pending .svg-page :is([data-group-id^="view-details-"], [id^="view-details-"]),
+.page-svg--pending .svg-page :is([data-group-id="contact-us-header"], [id="contact-us-header"]),
+.page-svg--pending .svg-page :is([data-group-id="contact-us-subtitle"], [id="contact-us-subtitle"]),
+.page-svg--pending .svg-page :is([data-group-id="address-group"], [id="address-group"]),
+.page-svg--pending .svg-page :is([data-group-id="phone-group"], [id="phone-group"]),
+.page-svg--pending .svg-page :is([data-group-id="email-group"], [id="email-group"]),
+.page-svg--pending .svg-page :is([data-group-id="website-group"], [id="website-group"]),
+.page-svg--pending .svg-page :is([data-group-id="contact-end-text"], [id="contact-end-text"]) {
+  opacity: 0;
+}
+
+/* Home */
+.page-svg--reveal .svg-page :is([data-group-id="card-image-1"], [id="card-image-1"]) { animation: svgRevealGroup 560ms ease 80ms backwards; }
+.page-svg--reveal .svg-page :is([data-group-id^="card-image-2"], [id^="card-image-2"]) { animation: svgRevealGroup 560ms ease 180ms backwards; }
+.page-svg--reveal .svg-page :is([data-group-id^="card-image-3"], [id^="card-image-3"]) { animation: svgRevealGroup 560ms ease 280ms backwards; }
+.page-svg--reveal .svg-page :is([data-group-id="highlight-text"], [id="highlight-text"]) { animation: svgRevealText 540ms cubic-bezier(0.16, 1, 0.3, 1) 140ms backwards; }
+.page-svg--reveal .svg-page :is([data-group-id="title-and-subtext"], [id="title-and-subtext"]) { animation: svgRevealText 540ms cubic-bezier(0.16, 1, 0.3, 1) 240ms backwards; }
+.page-svg--reveal .svg-page :is([data-group-id="bottom-text-home"], [id="bottom-text-home"]) { animation: svgRevealText 540ms cubic-bezier(0.16, 1, 0.3, 1) 340ms backwards; }
+
+/* About */
+.page-svg--reveal .svg-page :is([data-group-id="about-title"], [id="about-title"]) { animation: svgRevealText 520ms cubic-bezier(0.16, 1, 0.3, 1) 80ms backwards; }
+.page-svg--reveal .svg-page :is([data-group-id="about-description"], [id="about-description"]) { animation: svgRevealText 520ms cubic-bezier(0.16, 1, 0.3, 1) 140ms backwards; }
+.page-svg--reveal .svg-page :is([data-group-id="about-image"], [id="about-image"]) { animation: svgRevealGroup 580ms ease 80ms backwards; }
+.page-svg--reveal .svg-page :is([data-group-id="our-story"], [id="our-story"]) { animation: svgRevealText 520ms cubic-bezier(0.16, 1, 0.3, 1) 160ms backwards; }
+.page-svg--reveal .svg-page :is([data-group-id="our-story-text"], [id="our-story-text"]) { animation: svgRevealText 540ms cubic-bezier(0.16, 1, 0.3, 1) 200ms backwards; }
+.page-svg--reveal .svg-page :is([data-group-id="textiles"], [id="textiles"]) { animation: svgRevealText 480ms cubic-bezier(0.16, 1, 0.3, 1) 220ms backwards; }
+.page-svg--reveal .svg-page :is([data-group-id="innovation"], [id="innovation"]) { animation: svgRevealText 480ms cubic-bezier(0.16, 1, 0.3, 1) 270ms backwards; }
+.page-svg--reveal .svg-page :is([data-group-id="precision"], [id="precision"]) { animation: svgRevealText 480ms cubic-bezier(0.16, 1, 0.3, 1) 320ms backwards; }
+.page-svg--reveal .svg-page :is([data-group-id="reliability"], [id="reliability"]) { animation: svgRevealText 480ms cubic-bezier(0.16, 1, 0.3, 1) 370ms backwards; }
+.page-svg--reveal .svg-page :is([data-group-id="genomics"], [id="genomics"]) { animation: svgRevealText 480ms cubic-bezier(0.16, 1, 0.3, 1) 420ms backwards; }
+.page-svg--reveal .svg-page :is([data-group-id="quality"], [id="quality"]) { animation: svgRevealText 480ms cubic-bezier(0.16, 1, 0.3, 1) 470ms backwards; }
+
+/* TOC */
+.page-svg--reveal .svg-page :is([data-group-id="automation-icon"], [id="automation-icon"]) { transform-box: fill-box; transform-origin: center; animation: svgRevealButton 540ms cubic-bezier(0.34, 1.56, 0.64, 1) 100ms backwards; }
+.page-svg--reveal .svg-page :is([data-group-id="automation-text"], [id="automation-text"]) { animation: svgRevealText 520ms cubic-bezier(0.16, 1, 0.3, 1) 150ms backwards; }
+.page-svg--reveal .svg-page :is([data-group-id="cotton-icon"], [id="cotton-icon"]) { transform-box: fill-box; transform-origin: center; animation: svgRevealButton 540ms cubic-bezier(0.34, 1.56, 0.64, 1) 190ms backwards; }
+.page-svg--reveal .svg-page :is([data-group-id="cotton-text"], [id="cotton-text"]) { animation: svgRevealText 520ms cubic-bezier(0.16, 1, 0.3, 1) 240ms backwards; }
+.page-svg--reveal .svg-page :is([data-group-id="yarn-icon"], [id="yarn-icon"]) { transform-box: fill-box; transform-origin: center; animation: svgRevealButton 540ms cubic-bezier(0.34, 1.56, 0.64, 1) 280ms backwards; }
+.page-svg--reveal .svg-page :is([data-group-id="yarn-text"], [id="yarn-text"]) { animation: svgRevealText 520ms cubic-bezier(0.16, 1, 0.3, 1) 330ms backwards; }
+.page-svg--reveal .svg-page :is([data-group-id="biotech-icon"], [id="biotech-icon"]) { transform-box: fill-box; transform-origin: center; animation: svgRevealButton 540ms cubic-bezier(0.34, 1.56, 0.64, 1) 370ms backwards; }
+.page-svg--reveal .svg-page :is([data-group-id="biotech-text"], [id="biotech-text"]) { animation: svgRevealText 520ms cubic-bezier(0.16, 1, 0.3, 1) 420ms backwards; }
+
+/* Automation */
+.page-svg--reveal .svg-page :is([data-group-id="product-group-name"], [id="product-group-name"]) { animation: svgRevealText 520ms cubic-bezier(0.16, 1, 0.3, 1) 160ms backwards; }
+.page-svg--reveal .svg-page :is([data-group-id="product-highlights"], [id="product-highlights"]) { animation: svgRevealText 520ms cubic-bezier(0.16, 1, 0.3, 1) 250ms backwards; }
+.page-svg--reveal .svg-page :is([data-group-id="product-image"], [id="product-image"]) { animation: svgRevealGroup 600ms ease 280ms backwards; }
+
+@keyframes svgRevealImageBottomUp {
+  0% {
+    opacity: 0;
+    clip-path: inset(100% 0 0 0);
+    transform: translateY(12px);
+  }
+  100% {
+    opacity: 1;
+    clip-path: inset(0 0 0 0);
+    transform: translateY(0);
+  }
+}
+
+/* Product Cards (Cotton, Yarn, Bio-Tech, Automation) */
+.page-svg--reveal .svg-page :is([data-group-id$="-product-image"], [id$="-product-image"]) { animation: svgRevealImageBottomUp 580ms cubic-bezier(0.16, 1, 0.3, 1) 100ms backwards; }
+.page-svg--reveal .svg-page :is([data-group-id$="-product-text"], [id$="-product-text"]) { animation: svgRevealText 520ms cubic-bezier(0.16, 1, 0.3, 1) 240ms backwards; }
+.page-svg--reveal .svg-page :is([data-group-id^="button-"], [id^="button-"]) { transform-box: fill-box; transform-origin: center; animation: svgRevealButton 500ms cubic-bezier(0.34, 1.56, 0.64, 1) 360ms backwards; }
+.page-svg--reveal .svg-page :is([data-group-id^="view-details-"], [id^="view-details-"]) { transform-box: fill-box; transform-origin: center; animation: svgRevealButton 500ms cubic-bezier(0.34, 1.56, 0.64, 1) 410ms backwards; }
+
+/* Contact */
+.page-svg--reveal .svg-page :is([data-group-id="contact-us-header"], [id="contact-us-header"]) { animation: svgRevealText 520ms cubic-bezier(0.16, 1, 0.3, 1) 80ms backwards; }
+.page-svg--reveal .svg-page :is([data-group-id="contact-us-subtitle"], [id="contact-us-subtitle"]) { animation: svgRevealText 520ms cubic-bezier(0.16, 1, 0.3, 1) 120ms backwards; }
+.page-svg--reveal .svg-page :is([data-group-id="address-group"], [id="address-group"]) { animation: svgRevealText 500ms cubic-bezier(0.16, 1, 0.3, 1) 160ms backwards; }
+.page-svg--reveal .svg-page :is([data-group-id="phone-group"], [id="phone-group"]) { animation: svgRevealText 500ms cubic-bezier(0.16, 1, 0.3, 1) 230ms backwards; }
+.page-svg--reveal .svg-page :is([data-group-id="email-group"], [id="email-group"]) { animation: svgRevealText 500ms cubic-bezier(0.16, 1, 0.3, 1) 300ms backwards; }
+.page-svg--reveal .svg-page :is([data-group-id="website-group"], [id="website-group"]) { animation: svgRevealText 500ms cubic-bezier(0.16, 1, 0.3, 1) 370ms backwards; }
+.page-svg--reveal .svg-page :is([data-group-id="contact-end-text"], [id="contact-end-text"]) { animation: svgRevealText 520ms cubic-bezier(0.16, 1, 0.3, 1) 440ms backwards; }
 
 .svg-error {
   position: absolute;

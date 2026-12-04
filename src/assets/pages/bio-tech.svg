@@ -3,7 +3,7 @@
 <rect width="449" height="558" fill="url(#paint0_linear_747_2750)"/>
 <rect id="image 462" x="-27" y="-12" width="503" height="712" fill="url(#pattern0_747_2750)"/>
 <rect id="digital catalogue  (29.7 x 21 cm)_20261123_103936_0000 1" x="19" y="12" width="74" height="38" fill="url(#pattern1_747_2750)"/>
-<g id="Our Biotech Solutions">
+<g id="biotech-solutions-text">
 <text fill="#DDDDDD" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="14" font-weight="600" letter-spacing="0em"><tspan x="119.032" y="187.377"> Solutions</tspan></text>
 <text fill="#D2ADFC" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="15" font-weight="600" letter-spacing="0em"><tspan x="59.2812" y="187.377">Biotech</tspan></text>
 <text fill="#DDDDDD" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="15" font-weight="600" letter-spacing="0em"><tspan x="26" y="187.377">Our </tspan></text>
@@ -14,12 +14,8 @@
 <g id="Rectangle 71" filter="url(#filter0_d_747_2750)">
 <rect x="19" y="213" width="180.952" height="121.905" rx="5.71429" fill="#9E64C8"/>
 </g>
-<g id="DNA/RNA Extractor HT-900" filter="url(#filter1_d_747_2750)">
-<text fill="#E4E4E4" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="9.52381" font-weight="bold" letter-spacing="0em"><tspan x="27.5713" y="238.414">DNA/RNA &#10;</tspan><tspan x="27.5713" y="250.414">Extractor HT-900</tspan></text>
-</g>
-<text id="The Statex DNA RNA EXTRACTOR HT 900 is an advanced, fully automatic, magnetic bead-based system featuring a six-stage purification and extraction process." fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.71429" letter-spacing="0em"><tspan x="27.5713" y="272.078">The </tspan><tspan x="41.6325" y="272.078">Statex </tspan><tspan x="62.6356" y="272.078">DNA </tspan><tspan x="78.5996" y="272.078">RNA </tspan><tspan x="94.1117" y="272.078">EXTRACTOR </tspan><tspan x="131.532" y="272.078">HT </tspan><tspan x="27.5713" y="280.078">900 </tspan><tspan x="42.7764" y="280.078">is </tspan><tspan x="51.6144" y="280.078">an </tspan><tspan x="62.6733" y="280.078">advanced, </tspan><tspan x="95.2557" y="280.078">fully </tspan><tspan x="111.024" y="280.078">automatic, </tspan><tspan x="27.5713" y="288.078">magnetic </tspan><tspan x="54.3093" y="288.078">bead-based </tspan><tspan x="88.9882" y="288.078">system </tspan><tspan x="110.252" y="288.078">featuring </tspan><tspan x="136.209" y="288.078">a </tspan><tspan x="27.5713" y="296.078">six-stage </tspan><tspan x="59.0237" y="296.078">purification </tspan><tspan x="95.7551" y="296.078">and </tspan><tspan x="112.302" y="296.078">extraction </tspan><tspan x="27.5713" y="304.078">process. </tspan></text>
 <g id="Frame 111">
-<g id="button-dna-rna-extractor-ht-900" filter="url(#filter2_d_747_2750)">
+<g id="button-dna-rna-extractor-ht-900" filter="url(#filter1_d_747_2750)">
 <rect x="27.5713" y="311" width="37.1206" height="10.4906" rx="2.42091" fill="#461171" shape-rendering="crispEdges"/>
 <g id="Frame 8">
 <g id="boxicons:play-filled">
@@ -28,7 +24,7 @@
 <text id="VIDEO" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="4.84181" font-weight="600" letter-spacing="0em"><tspan x="42.6506" y="318.411">VIDEO</tspan></text>
 </g>
 </g>
-<g id="view-details-dna-rna-extractor-ht-900" filter="url(#filter3_d_747_2750)">
+<g id="view-details-dna-rna-extractor-ht-900" filter="url(#filter2_d_747_2750)">
 <rect x="69.4536" y="311.008" width="50.4762" height="10.4762" rx="2.42091" fill="#E4E4E4" shape-rendering="crispEdges"/>
 <g id="Frame 9">
 <g id="carbon:folder-details-reference" clip-path="url(#clip1_747_2750)">
@@ -39,7 +35,7 @@
 </g>
 </g>
 <g id="Frame 147">
-<g id="OK 1" filter="url(#filter4_d_747_2750)">
+<g id="dna-rna-extractor-ht-900-fully-automatic-compact-product-image" filter="url(#filter3_d_747_2750)">
 <rect x="134" y="217" width="97" height="127" fill="url(#pattern2_747_2750)" shape-rendering="crispEdges"/>
 </g>
 </g>
@@ -55,9 +51,8 @@
 <path id="Vector 22" d="M311.5 555.5L315.5 551.5L363 551" stroke-width="0.6" stroke="white"/>
 </g>
 </g>
-<g id="Group 92">
-<text id="Advanced Solutions for" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="14.5737" font-weight="500" letter-spacing="0em"><tspan x="29" y="69.6856">Advanced Solutions for</tspan></text>
-<g id="Frame 37">
+<text id="biotech-page-sub-title" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="14.5737" font-weight="500" letter-spacing="0em"><tspan x="29" y="69.6856">Advanced Solutions for</tspan></text>
+<g id="biotech-sub-text">
 <text id="Precise" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="9.40303" font-weight="600" letter-spacing="0em"><tspan x="26" y="157.871">Precise</tspan></text>
 <path id="Vector 17" d="M64.1931 149.49L64.1931 159.51" stroke-width="0.73101" stroke="white"/>
 <text id="Consistent" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="9.40303" font-weight="600" letter-spacing="0em"><tspan x="66.386" y="157.871">Consistent</tspan></text>
@@ -65,8 +60,7 @@
 <text id="Industry Ready" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="9.40303" font-weight="600" letter-spacing="0em"><tspan x="122.772" y="157.871">Industry Ready</tspan></text>
 </g>
 <path id="Vector 19" d="M26 138.5H98.5" stroke-width="1.5" stroke="white"/>
-<text id="Bio-tech&#226;&#128;&#168;instruments" fill="#D2ADFC" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="26.6864" font-weight="bold" letter-spacing="0em"><tspan x="29" y="99.7516">Bio-Tech&#x2028;</tspan><tspan x="29" y="130.752">Instruments</tspan></text>
-</g>
+<text id="biotech-title" fill="#D2ADFC" style="white-space: pre" xml:space="preserve" font-family="Arial" font-size="26.6864" font-weight="bold" letter-spacing="0em"><tspan x="29" y="99.7516">Bio-Tech&#x2028;</tspan><tspan x="29" y="130.752">Instruments</tspan></text>
 <g id="Group 83">
 <g id="Polygon 2">
 <mask id="stroke0_747_2750" fill="white">
@@ -95,16 +89,18 @@
 <g id="Group 89">
 <rect id="Rectangle 74" x="329.5" y="227.5" width="75" height="38" rx="5.21429" stroke="#592DB4"/>
 <rect id="Rectangle 75" x="335" y="326" width="85" height="37" rx="5.71429" fill="#9892E9"/>
-<g id="Rectangle 71_2" filter="url(#filter5_d_747_2750)">
+<g id="Rectangle 71_2" filter="url(#filter4_d_747_2750)">
 <rect x="234.714" y="235" width="180.952" height="121.905" rx="5.71429" fill="#9E64C8"/>
 </g>
-<g id="DNA / RNA Extractor HT - 400" filter="url(#filter6_d_747_2750)">
+<g id="dna-rna-extractor-ht-400-semi-automatic-compact-product-text">
+<g id="DNA / RNA Extractor HT - 400" filter="url(#filter5_d_747_2750)">
 <text fill="#E4E4E4" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="9.52381" font-weight="bold" letter-spacing="0em"><tspan x="243" y="261.414">DNA / RNA Extractor HT - 400</tspan></text>
 </g>
 <text id="(Semi automatic compact)" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.71429" letter-spacing="0em"><tspan x="243" y="272.078">(Semi </tspan><tspan x="259.97" y="272.078">automatic </tspan><tspan x="288.379" y="272.078">compact)</tspan></text>
 <text id="The Statex Extractor HT-400 is an advanced, automatic, magnetic bead-based system featuring a four - stage purification and extraction process." fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.71429" letter-spacing="0em"><tspan x="243" y="285.078">The </tspan><tspan x="255.331" y="285.078">Statex </tspan><tspan x="274.604" y="285.078">Extractor </tspan><tspan x="301.26" y="285.078">HT-400 </tspan><tspan x="324.133" y="285.078">is </tspan><tspan x="330.438" y="285.078">an </tspan><tspan x="243" y="293.078">advanced, </tspan><tspan x="277.36" y="293.078">automatic, </tspan><tspan x="312.039" y="293.078">magnetic </tspan><tspan x="243" y="301.078">bead-based </tspan><tspan x="280.639" y="301.078">system </tspan><tspan x="304.863" y="301.078">featuring </tspan><tspan x="333.78" y="301.078">a </tspan><tspan x="243" y="309.078">four </tspan><tspan x="260.059" y="309.078">- </tspan><tspan x="268.959" y="309.078">stage </tspan><tspan x="290.321" y="309.078">purification </tspan><tspan x="326.888" y="309.078">and </tspan><tspan x="243" y="317.078">extraction </tspan><tspan x="271.733" y="317.078">process. </tspan></text>
+</g>
 <g id="Frame 112">
-<g id="button-dna-rna-extractor-ht-400" filter="url(#filter7_d_747_2750)">
+<g id="button-dna-rna-extractor-ht-400" filter="url(#filter6_d_747_2750)">
 <rect x="243" y="326" width="37.1206" height="10.4906" rx="2.42091" fill="#461171" shape-rendering="crispEdges"/>
 <g id="Frame 8_2">
 <g id="boxicons:play-filled_2">
@@ -113,7 +109,7 @@
 <text id="VIDEO_2" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="4.84181" font-weight="600" letter-spacing="0em"><tspan x="258.079" y="333.411">VIDEO</tspan></text>
 </g>
 </g>
-<g id="view-details-dna-rna-extractor-ht-400" filter="url(#filter8_d_747_2750)">
+<g id="view-details-dna-rna-extractor-ht-400" filter="url(#filter7_d_747_2750)">
 <rect x="284.882" y="326.008" width="50.4762" height="10.4762" rx="2.42091" fill="#E4E4E4" shape-rendering="crispEdges"/>
 <g id="Frame 9_2">
 <g id="carbon:folder-details-reference_2" clip-path="url(#clip2_747_2750)">
@@ -124,7 +120,7 @@
 </g>
 </g>
 <g id="Frame 148">
-<g id="OK 1_2" filter="url(#filter9_d_747_2750)">
+<g id="dna-rna-extractor-ht-400-semi-automatic-compact-product-image" filter="url(#filter8_d_747_2750)">
 <rect x="330" y="264" width="118" height="99" fill="url(#pattern4_747_2750)" shape-rendering="crispEdges"/>
 </g>
 </g>
@@ -132,16 +128,18 @@
 <g id="Group 90">
 <rect id="Rectangle 76" x="329.5" y="380.5" width="75" height="38" rx="5.21429" stroke="#592DB4"/>
 <rect id="Rectangle 77" x="335" y="479" width="85" height="37" rx="5.71429" fill="#9791E8"/>
-<g id="Rectangle 71_3" filter="url(#filter10_d_747_2750)">
+<g id="Rectangle 71_3" filter="url(#filter9_d_747_2750)">
 <rect x="234.714" y="389" width="180.952" height="121.905" rx="5.71429" fill="#9E64C8"/>
 </g>
 <g id="Frame 145">
-<g id="Fully Automatic Pipetting - 96" filter="url(#filter11_d_747_2750)">
+<g id="fully-automatic-pipetting-96-product-text">
+<g id="Fully Automatic Pipetting - 96" filter="url(#filter10_d_747_2750)">
 <text fill="#E4E4E4" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="9.52381" font-weight="bold" letter-spacing="0em"><tspan x="243" y="414.414">Fully Automatic </tspan><tspan x="243" y="426.414">Pipetting - 96</tspan></text>
 </g>
 <text id="The Fully Automatic Pipetting-96 is an advanced, high-throughput liquid-handling workstation engineered to bring efficiency and accuracy to every pipetting task." fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.71429" letter-spacing="0em"><tspan x="243" y="442.078">The </tspan><tspan x="256.766" y="442.078">Fully </tspan><tspan x="272.535" y="442.078">Automatic </tspan><tspan x="303.377" y="442.078">Pipetting-96 </tspan><tspan x="340.658" y="442.078">is </tspan><tspan x="243" y="450.078">an </tspan><tspan x="251.585" y="450.078">advanced, </tspan><tspan x="281.694" y="450.078">high-throughput </tspan><tspan x="327.952" y="450.078">liquid-</tspan><tspan x="243" y="458.078">handling </tspan><tspan x="269.848" y="458.078">workstation </tspan><tspan x="305.317" y="458.078">engineered </tspan><tspan x="339.548" y="458.078">to </tspan><tspan x="243" y="466.078">bring </tspan><tspan x="262.243" y="466.078">efficiency </tspan><tspan x="294.02" y="466.078">and </tspan><tspan x="309.518" y="466.078">accuracy </tspan><tspan x="339.548" y="466.078">to </tspan><tspan x="243" y="474.078">every </tspan><tspan x="259.635" y="474.078">pipetting </tspan><tspan x="285.221" y="474.078">task.</tspan></text>
+</g>
 <g id="Frame 142">
-<g id="button-fully-automatic-pipetting-96" filter="url(#filter12_d_747_2750)">
+<g id="button-fully-automatic-pipetting-96" filter="url(#filter11_d_747_2750)">
 <rect x="243" y="483" width="37.1206" height="10.4906" rx="2.42091" fill="#461171" shape-rendering="crispEdges"/>
 <g id="Frame 8_3">
 <g id="boxicons:play-filled_3">
@@ -150,7 +148,7 @@
 <text id="VIDEO_3" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="4.84181" font-weight="600" letter-spacing="0em"><tspan x="258.079" y="490.411">VIDEO</tspan></text>
 </g>
 </g>
-<g id="view-details-fully-automatic-pipetting-96" filter="url(#filter13_d_747_2750)">
+<g id="view-details-fully-automatic-pipetting-96" filter="url(#filter12_d_747_2750)">
 <rect x="284.882" y="483.008" width="50.4762" height="10.4762" rx="2.42091" fill="#E4E4E4" shape-rendering="crispEdges"/>
 <g id="Frame 9_3">
 <g id="carbon:folder-details-reference_3" clip-path="url(#clip3_747_2750)">
@@ -162,21 +160,17 @@
 </g>
 </g>
 <g id="Frame 150">
-<rect id="OK 1_3" x="330" y="402" width="112" height="113" fill="url(#pattern5_747_2750)"/>
+<rect id="fully-automatic-pipetting-96-product-image" x="330" y="402" width="112" height="113" fill="url(#pattern5_747_2750)"/>
 </g>
 </g>
 <g id="Group 91">
 <rect id="Rectangle 78" x="114.5" y="356.5" width="75" height="38" rx="5.21429" stroke="#592DB4"/>
 <rect id="Rectangle 79" x="120" y="455" width="85" height="37" rx="5.71429" fill="#9690E7"/>
-<g id="Rectangle 71_4" filter="url(#filter14_d_747_2750)">
+<g id="Rectangle 71_4" filter="url(#filter13_d_747_2750)">
 <rect x="19" y="365" width="180.952" height="121.905" rx="5.71429" fill="#9E64C8"/>
 </g>
-<g id="TissueLyser - Model 600" filter="url(#filter15_d_747_2750)">
-<text fill="#E4E4E4" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="9.52381" font-weight="bold" letter-spacing="0em"><tspan x="26" y="395.414">TissueLyser - Model 600</tspan></text>
-</g>
-<text id="This high-throughput bead-beating homogenizer is designed for rapid sample grinding, combining speed, precision, and robust construction." fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.71429" letter-spacing="0em"><tspan x="26" y="418.078">This </tspan><tspan x="40.7623" y="418.078">high-throughput </tspan><tspan x="88.3761" y="418.078">bead-beating </tspan><tspan x="26" y="426.078">homogenizer </tspan><tspan x="64.4777" y="426.078">is </tspan><tspan x="72.1741" y="426.078">designed </tspan><tspan x="100.445" y="426.078">for </tspan><tspan x="111.267" y="426.078">rapid </tspan><tspan x="26" y="434.078">sample </tspan><tspan x="48.5889" y="434.078">grinding, </tspan><tspan x="75.4803" y="434.078">combining </tspan><tspan x="106.73" y="434.078">speed, </tspan><tspan x="26" y="442.078">precision, </tspan><tspan x="53.6897" y="442.078">and </tspan><tspan x="65.4085" y="442.078">robust </tspan><tspan x="84.3873" y="442.078">construction.</tspan></text>
 <g id="Frame 143">
-<g id="button-tissuelyser-model-600" filter="url(#filter16_d_747_2750)">
+<g id="button-tissuelyser-model-600" filter="url(#filter14_d_747_2750)">
 <rect x="26" y="451" width="37.1206" height="10.4906" rx="2.42091" fill="#461171" shape-rendering="crispEdges"/>
 <g id="Frame 8_4">
 <g id="boxicons:play-filled_4">
@@ -185,7 +179,7 @@
 <text id="VIDEO_4" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="4.84181" font-weight="600" letter-spacing="0em"><tspan x="41.0793" y="458.411">VIDEO</tspan></text>
 </g>
 </g>
-<g id="view-details-tissuelyser-model-600" filter="url(#filter17_d_747_2750)">
+<g id="view-details-tissuelyser-model-600" filter="url(#filter15_d_747_2750)">
 <rect x="67.8823" y="451.008" width="50.4762" height="10.4762" rx="2.42091" fill="#E4E4E4" shape-rendering="crispEdges"/>
 <g id="Frame 9_4">
 <g id="carbon:folder-details-reference_4" clip-path="url(#clip4_747_2750)">
@@ -196,11 +190,23 @@
 </g>
 </g>
 <g id="Frame 149">
-<rect id="OK 1_4" x="126" y="366" width="106" height="149" fill="url(#pattern6_747_2750)"/>
+<rect id="statex-tissuelyser-model-600-bead-beater-instrument-product-image" x="126" y="366" width="106" height="149" fill="url(#pattern6_747_2750)"/>
 </g>
+<g id="statex-tissuelyser-model-600-bead-beater-instrument-product-text">
+<g id="TissueLyser - Model 600" filter="url(#filter16_d_747_2750)">
+<text fill="#E4E4E4" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="9.52381" font-weight="bold" letter-spacing="0em"><tspan x="26" y="395.414">TissueLyser - Model 600</tspan></text>
+</g>
+<text id="This high-throughput bead-beating homogenizer is designed for rapid sample grinding, combining speed, precision, and robust construction." fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.71429" letter-spacing="0em"><tspan x="26" y="418.078">This </tspan><tspan x="40.7623" y="418.078">high-throughput </tspan><tspan x="88.3761" y="418.078">bead-beating </tspan><tspan x="26" y="426.078">homogenizer </tspan><tspan x="64.4777" y="426.078">is </tspan><tspan x="72.1741" y="426.078">designed </tspan><tspan x="100.445" y="426.078">for </tspan><tspan x="111.267" y="426.078">rapid </tspan><tspan x="26" y="434.078">sample </tspan><tspan x="48.5889" y="434.078">grinding, </tspan><tspan x="75.4803" y="434.078">combining </tspan><tspan x="106.73" y="434.078">speed, </tspan><tspan x="26" y="442.078">precision, </tspan><tspan x="53.6897" y="442.078">and </tspan><tspan x="65.4085" y="442.078">robust </tspan><tspan x="84.3873" y="442.078">construction.</tspan></text>
 <text id="(Bead Beater Instrument)" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.71429" letter-spacing="0em"><tspan x="26" y="407.078">(Bead </tspan><tspan x="43.4888" y="407.078">Beater </tspan><tspan x="62.8527" y="407.078">Instrument)</tspan></text>
 </g>
+</g>
+<g id="dna-rna-extractor-ht-900-fully-automatic-compact-product-text">
+<g id="DNA/RNA Extractor HT-900" filter="url(#filter17_d_747_2750)">
+<text fill="#E4E4E4" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="9.52381" font-weight="bold" letter-spacing="0em"><tspan x="27.5713" y="238.414">DNA/RNA &#10;</tspan><tspan x="27.5713" y="250.414">Extractor HT-900</tspan></text>
+</g>
+<text id="The Statex DNA RNA EXTRACTOR HT 900 is an advanced, fully automatic, magnetic bead-based system featuring a six-stage purification and extraction process." fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.71429" letter-spacing="0em"><tspan x="27.5713" y="272.078">The </tspan><tspan x="41.6325" y="272.078">Statex </tspan><tspan x="62.6356" y="272.078">DNA </tspan><tspan x="78.5996" y="272.078">RNA </tspan><tspan x="94.1117" y="272.078">EXTRACTOR </tspan><tspan x="131.532" y="272.078">HT </tspan><tspan x="27.5713" y="280.078">900 </tspan><tspan x="42.7764" y="280.078">is </tspan><tspan x="51.6144" y="280.078">an </tspan><tspan x="62.6733" y="280.078">advanced, </tspan><tspan x="95.2557" y="280.078">fully </tspan><tspan x="111.024" y="280.078">automatic, </tspan><tspan x="27.5713" y="288.078">magnetic </tspan><tspan x="54.3093" y="288.078">bead-based </tspan><tspan x="88.9882" y="288.078">system </tspan><tspan x="110.252" y="288.078">featuring </tspan><tspan x="136.209" y="288.078">a </tspan><tspan x="27.5713" y="296.078">six-stage </tspan><tspan x="59.0237" y="296.078">purification </tspan><tspan x="95.7551" y="296.078">and </tspan><tspan x="112.302" y="296.078">extraction </tspan><tspan x="27.5713" y="304.078">process. </tspan></text>
 <text id="(Fully automatic compact )" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.71429" letter-spacing="0em"><tspan x="28" y="259.078">(Fully </tspan><tspan x="44.0491" y="259.078">automatic </tspan><tspan x="72.4587" y="259.078">compact </tspan><tspan x="97.6038" y="259.078">)</tspan></text>
+</g>
 </g>
 <defs>
 <pattern id="pattern0_747_2750" patternContentUnits="objectBoundingBox" width="1" height="1">
@@ -219,17 +225,7 @@
 <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_747_2750"/>
 <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_747_2750" result="shape"/>
 </filter>
-<filter id="filter1_d_747_2750" x="23.5618" y="228.18" width="92.8249" height="29.7348" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
-<feFlood flood-opacity="0" result="BackgroundImageFix"/>
-<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
-<feOffset dy="3"/>
-<feGaussianBlur stdDeviation="2.4"/>
-<feComposite in2="hardAlpha" operator="out"/>
-<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.27 0"/>
-<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_747_2750"/>
-<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_747_2750" result="shape"/>
-</filter>
-<filter id="filter2_d_747_2750" x="27.5713" y="311" width="39.0083" height="12.3779" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<filter id="filter1_d_747_2750" x="27.5713" y="311" width="39.0083" height="12.3779" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
 <feFlood flood-opacity="0" result="BackgroundImageFix"/>
 <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
 <feOffset dx="1" dy="1"/>
@@ -239,7 +235,7 @@
 <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_747_2750"/>
 <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_747_2750" result="shape"/>
 </filter>
-<filter id="filter3_d_747_2750" x="68.5659" y="311.008" width="52.2514" height="12.4133" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<filter id="filter2_d_747_2750" x="68.5659" y="311.008" width="52.2514" height="12.4133" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
 <feFlood flood-opacity="0" result="BackgroundImageFix"/>
 <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
 <feOffset dy="1.04906"/>
@@ -249,7 +245,7 @@
 <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_747_2750"/>
 <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_747_2750" result="shape"/>
 </filter>
-<filter id="filter4_d_747_2750" x="130.091" y="215.346" width="104.818" height="134.818" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<filter id="filter3_d_747_2750" x="130.091" y="215.346" width="104.818" height="134.818" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
 <feFlood flood-opacity="0" result="BackgroundImageFix"/>
 <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
 <feOffset dy="2.25516"/>
@@ -265,7 +261,7 @@
 <pattern id="pattern3_747_2750" patternContentUnits="objectBoundingBox" width="1" height="1">
 <use xlink:href="#image3_747_2750" transform="scale(0.000688231 0.000923361)"/>
 </pattern>
-<filter id="filter5_d_747_2750" x="229.286" y="231.476" width="191.81" height="132.761" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<filter id="filter4_d_747_2750" x="229.286" y="231.476" width="191.81" height="132.761" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
 <feFlood flood-opacity="0" result="BackgroundImageFix"/>
 <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
 <feOffset dy="1.90476"/>
@@ -275,7 +271,7 @@
 <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_747_2750"/>
 <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_747_2750" result="shape"/>
 </filter>
-<filter id="filter6_d_747_2750" x="238.991" y="251.18" width="155.734" height="18.5727" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<filter id="filter5_d_747_2750" x="238.991" y="251.18" width="155.734" height="18.5727" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
 <feFlood flood-opacity="0" result="BackgroundImageFix"/>
 <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
 <feOffset dy="3"/>
@@ -285,7 +281,7 @@
 <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_747_2750"/>
 <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_747_2750" result="shape"/>
 </filter>
-<filter id="filter7_d_747_2750" x="243" y="326" width="39.0083" height="12.3779" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<filter id="filter6_d_747_2750" x="243" y="326" width="39.0083" height="12.3779" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
 <feFlood flood-opacity="0" result="BackgroundImageFix"/>
 <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
 <feOffset dx="1" dy="1"/>
@@ -295,7 +291,7 @@
 <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_747_2750"/>
 <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_747_2750" result="shape"/>
 </filter>
-<filter id="filter8_d_747_2750" x="283.995" y="326.008" width="52.2514" height="12.4133" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<filter id="filter7_d_747_2750" x="283.995" y="326.008" width="52.2514" height="12.4133" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
 <feFlood flood-opacity="0" result="BackgroundImageFix"/>
 <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
 <feOffset dy="1.04906"/>
@@ -305,7 +301,7 @@
 <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_747_2750"/>
 <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_747_2750" result="shape"/>
 </filter>
-<filter id="filter9_d_747_2750" x="326.091" y="262.346" width="125.818" height="106.818" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<filter id="filter8_d_747_2750" x="326.091" y="262.346" width="125.818" height="106.818" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
 <feFlood flood-opacity="0" result="BackgroundImageFix"/>
 <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
 <feOffset dy="2.25516"/>
@@ -318,7 +314,7 @@
 <pattern id="pattern4_747_2750" patternContentUnits="objectBoundingBox" width="1" height="1">
 <use xlink:href="#image4_747_2750" transform="matrix(0.000720157 0 0 0.000858369 0.0138939 0)"/>
 </pattern>
-<filter id="filter10_d_747_2750" x="229.286" y="385.476" width="191.81" height="132.761" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<filter id="filter9_d_747_2750" x="229.286" y="385.476" width="191.81" height="132.761" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
 <feFlood flood-opacity="0" result="BackgroundImageFix"/>
 <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
 <feOffset dy="1.90476"/>
@@ -328,7 +324,7 @@
 <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_747_2750"/>
 <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_747_2750" result="shape"/>
 </filter>
-<filter id="filter11_d_747_2750" x="238.991" y="404.704" width="87.7135" height="31.0199" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<filter id="filter10_d_747_2750" x="238.991" y="404.704" width="87.7135" height="31.0199" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
 <feFlood flood-opacity="0" result="BackgroundImageFix"/>
 <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
 <feOffset dy="3"/>
@@ -338,7 +334,7 @@
 <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_747_2750"/>
 <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_747_2750" result="shape"/>
 </filter>
-<filter id="filter12_d_747_2750" x="243" y="483" width="39.0083" height="12.3779" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<filter id="filter11_d_747_2750" x="243" y="483" width="39.0083" height="12.3779" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
 <feFlood flood-opacity="0" result="BackgroundImageFix"/>
 <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
 <feOffset dx="1" dy="1"/>
@@ -348,7 +344,7 @@
 <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_747_2750"/>
 <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_747_2750" result="shape"/>
 </filter>
-<filter id="filter13_d_747_2750" x="283.995" y="483.008" width="52.2514" height="12.4133" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<filter id="filter12_d_747_2750" x="283.995" y="483.008" width="52.2514" height="12.4133" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
 <feFlood flood-opacity="0" result="BackgroundImageFix"/>
 <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
 <feOffset dy="1.04906"/>
@@ -361,7 +357,7 @@
 <pattern id="pattern5_747_2750" patternContentUnits="objectBoundingBox" width="1" height="1">
 <use xlink:href="#image5_747_2750" transform="matrix(0.000744048 0 0 0.000737463 0 0.0685841)"/>
 </pattern>
-<filter id="filter14_d_747_2750" x="13.5714" y="361.476" width="191.81" height="132.761" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<filter id="filter13_d_747_2750" x="13.5714" y="361.476" width="191.81" height="132.761" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
 <feFlood flood-opacity="0" result="BackgroundImageFix"/>
 <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
 <feOffset dy="1.90476"/>
@@ -371,17 +367,7 @@
 <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_747_2750"/>
 <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_747_2750" result="shape"/>
 </filter>
-<filter id="filter15_d_747_2750" x="21.2381" y="385.704" width="128.696" height="19.0199" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
-<feFlood flood-opacity="0" result="BackgroundImageFix"/>
-<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
-<feOffset dy="3"/>
-<feGaussianBlur stdDeviation="2.4"/>
-<feComposite in2="hardAlpha" operator="out"/>
-<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.27 0"/>
-<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_747_2750"/>
-<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_747_2750" result="shape"/>
-</filter>
-<filter id="filter16_d_747_2750" x="26" y="451" width="39.0083" height="12.3779" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<filter id="filter14_d_747_2750" x="26" y="451" width="39.0083" height="12.3779" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
 <feFlood flood-opacity="0" result="BackgroundImageFix"/>
 <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
 <feOffset dx="1" dy="1"/>
@@ -391,7 +377,7 @@
 <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_747_2750"/>
 <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_747_2750" result="shape"/>
 </filter>
-<filter id="filter17_d_747_2750" x="66.9947" y="451.008" width="52.2514" height="12.4133" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<filter id="filter15_d_747_2750" x="66.9947" y="451.008" width="52.2514" height="12.4133" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
 <feFlood flood-opacity="0" result="BackgroundImageFix"/>
 <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
 <feOffset dy="1.04906"/>
@@ -404,6 +390,26 @@
 <pattern id="pattern6_747_2750" patternContentUnits="objectBoundingBox" width="1" height="1">
 <use xlink:href="#image6_747_2750" transform="matrix(0.000910747 0 0 0.000647914 0 0.0357697)"/>
 </pattern>
+<filter id="filter16_d_747_2750" x="21.2381" y="385.704" width="128.696" height="19.0199" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="3"/>
+<feGaussianBlur stdDeviation="2.4"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.27 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_747_2750"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_747_2750" result="shape"/>
+</filter>
+<filter id="filter17_d_747_2750" x="23.5618" y="228.18" width="92.8249" height="29.7348" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="3"/>
+<feGaussianBlur stdDeviation="2.4"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.27 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_747_2750"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_747_2750" result="shape"/>
+</filter>
 <linearGradient id="paint0_linear_747_2750" x1="224.5" y1="558" x2="224.5" y2="0" gradientUnits="userSpaceOnUse">
 <stop stop-color="#B2AEEB"/>
 <stop offset="1" stop-color="#E9E8FE"/>
