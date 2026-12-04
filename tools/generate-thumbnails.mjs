@@ -48,7 +48,8 @@ async function main() {
     }
   }
   if (!browser) {
-    throw new Error('No Chromium/Edge/Chrome browser available for thumbnail generation.');
+    console.warn('[thumbnails] No Chromium/Edge/Chrome browser available; skipping thumbnail generation.');
+    return;
   }
   let generated = 0;
 
