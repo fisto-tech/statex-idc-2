@@ -871,7 +871,9 @@ button { font-family: inherit; }
 .page-svg--pending .svg-page :is([data-group-id="reliability"], [id="reliability"]),
 .page-svg--pending .svg-page :is([data-group-id="genomics"], [id="genomics"]),
 .page-svg--pending .svg-page :is([data-group-id="quality"], [id="quality"]),
+.page-svg--pending .svg-page :is([data-group-id="toc-header-text"], [id="toc-header-text"]),
 .page-svg--pending .svg-page :is([data-group-id="automation-icon"], [id="automation-icon"]),
+.page-svg--pending .svg-page :is([data-group-id="automation-text"], [id="automation-text"]):not([id$="-product-text"] *),
 .page-svg--pending .svg-page :is([data-group-id="cotton-icon"], [id="cotton-icon"]),
 .page-svg--pending .svg-page :is([data-group-id="yarn-icon"], [id="yarn-icon"]),
 .page-svg--pending .svg-page :is([data-group-id="biotech-icon"], [id="biotech-icon"]),
@@ -926,7 +928,9 @@ button { font-family: inherit; }
 .page-svg--reveal .svg-page :is([data-group-id="quality"], [id="quality"]) { animation: svgRevealText 480ms cubic-bezier(0.16, 1, 0.3, 1) 470ms backwards; }
 
 /* TOC */
+.page-svg--reveal .svg-page :is([data-group-id="toc-header-text"], [id="toc-header-text"]) { animation: svgRevealText 520ms cubic-bezier(0.16, 1, 0.3, 1) 60ms backwards; }
 .page-svg--reveal .svg-page :is([data-group-id="automation-icon"], [id="automation-icon"]) { transform-box: fill-box; transform-origin: center; animation: svgRevealButton 540ms cubic-bezier(0.34, 1.56, 0.64, 1) 100ms backwards; }
+.page-svg--reveal .svg-page :is([data-group-id="automation-text"], [id="automation-text"]):not([id$="-product-text"] *) { animation: svgRevealText 520ms cubic-bezier(0.16, 1, 0.3, 1) 150ms backwards; }
 .page-svg--reveal .svg-page :is([data-group-id="cotton-icon"], [id="cotton-icon"]) { transform-box: fill-box; transform-origin: center; animation: svgRevealButton 540ms cubic-bezier(0.34, 1.56, 0.64, 1) 190ms backwards; }
 .page-svg--reveal .svg-page :is([data-group-id="cotton-text"], [id="cotton-text"]) { animation: svgRevealText 520ms cubic-bezier(0.16, 1, 0.3, 1) 240ms backwards; }
 .page-svg--reveal .svg-page :is([data-group-id="yarn-icon"], [id="yarn-icon"]) { transform-box: fill-box; transform-origin: center; animation: svgRevealButton 540ms cubic-bezier(0.34, 1.56, 0.64, 1) 280ms backwards; }

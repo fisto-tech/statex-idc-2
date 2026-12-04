@@ -60,12 +60,14 @@
 <line id="Line 9" x1="138" y1="266" x2="98" y2="266" stroke-width="2" stroke-linecap="round" stroke="#026D72"/>
 <text id="Precision Cotton Testing Instruments" fill="#3E3E3E" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="8" letter-spacing="0em"><tspan x="97" y="279.909">Precision Cotton Testing </tspan><tspan x="97" y="289.909">Instruments</tspan></text>
 </g>
+<g id="toc-header-text">
 <g id="Group 162">
 <text id="TABLE OF" fill="#024953" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="23.5504" font-weight="600" letter-spacing="0em"><tspan x="20" y="79.9428">TABLE OF </tspan></text>
 <text id="CONTENTS" fill="#026D72" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="24.172" font-weight="bold" letter-spacing="0em"><tspan x="150" y="80.1657">CONTENTS</tspan></text>
 </g>
 <line id="Line 3" x1="22" y1="110.706" x2="130.471" y2="110.706" stroke-width="1.64977" stroke="url(#paint5_linear_747_3476)"/>
 <text id="PRODUCT CATALOGUE" fill="black" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="9.00499" font-weight="600" letter-spacing="0.31em"><tspan x="22.0058" y="99.7745">PRODUCT CATALOGUE</tspan></text>
+</g>
 <g id="Group 74">
 <g id="Polygon 2" filter="url(#filter0_d_747_3476)">
 <mask id="stroke0_747_3476" fill="white">
