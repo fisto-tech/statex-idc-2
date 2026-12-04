@@ -927,7 +927,10 @@ button { font-family: inherit; }
     display: flex !important;
   }
   .pager-dock { display: none; }
-  .stage { padding-bottom: 64px; }
+  .stage {
+    justify-content: center;
+    padding-bottom: 54px;
+  }
   .navbtn {
     top: auto;
     bottom: -54px;
