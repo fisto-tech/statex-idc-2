@@ -35,7 +35,7 @@ export default function VideoPopupModal({ open, onClose, videoUrl, title, produc
       ? `product_id=${encodeURIComponent(productId)}`
       : `name=${encodeURIComponent(title)}`;
 
-    fetch(`http://statexengg.com/DigitalCatalogue/backend/api/public-product-media.php?${query}`)
+    fetch(`${API_BASE}/api/public-product-media.php?${query}`)
       .then((res) => res.json())
       .then((data) => {
         if (cancelled) return;
@@ -43,7 +43,7 @@ export default function VideoPopupModal({ open, onClose, videoUrl, title, produc
         if (filePath) {
           const resolved = /^https?:\/\//i.test(filePath)
             ? filePath
-            : `http://statexengg.com/DigitalCatalogue/backend/${filePath.replace(/^\/+/, '')}`;
+            : `${API_BASE}/${filePath.replace(/^\/+/, '')}`;
           setFetchedUrl(resolved);
         } else {
           setFetchedUrl(null);
