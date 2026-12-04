@@ -214,7 +214,7 @@ export default function App() {
   useEffect(() => {
     if (!autoplay) return;
     const id = setInterval(() => {
-      if (flip.isAnimating) return;
+      if (flip.isAnimating || zoom !== 1) return;
       if (flip.canNext) {
         flip.next('br');
       } else {
@@ -222,7 +222,7 @@ export default function App() {
       }
     }, AUTOPLAY_MS);
     return () => clearInterval(id);
-  }, [autoplay, flip]);
+  }, [autoplay, flip, zoom]);
 
   // Keyboard shortcuts
   useEffect(() => {
@@ -232,15 +232,31 @@ export default function App() {
 
       if (e.key === 'ArrowRight' || e.key === 'PageDown') {
         e.preventDefault();
+        if (zoom !== 1) {
+          showToast('Please reset zoom to 100% to flip / turn pages');
+          return;
+        }
         if (flip.canNext) flip.next('br');
       } else if (e.key === 'ArrowLeft' || e.key === 'PageUp') {
         e.preventDefault();
+        if (zoom !== 1) {
+          showToast('Please reset zoom to 100% to flip / turn pages');
+          return;
+        }
         if (flip.canPrev) flip.prev('bl');
       } else if (e.key === 'Home') {
         e.preventDefault();
+        if (zoom !== 1) {
+          showToast('Please reset zoom to 100% to flip / turn pages');
+          return;
+        }
         flip.reset();
       } else if (e.key === 'End') {
         e.preventDefault();
+        if (zoom !== 1) {
+          showToast('Please reset zoom to 100% to flip / turn pages');
+          return;
+        }
         flip.goTo(flip.maxTurn);
       } else if (e.key === '+' || e.key === '=') {
         e.preventDefault();
@@ -255,7 +271,7 @@ export default function App() {
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [tocOpen, shareOpen, flip]);
+  }, [tocOpen, shareOpen, flip, zoom, showToast]);
 
   const zoomIn = () =>
     setZoom((z) => Math.min(ZOOM_MAX, +(z + ZOOM_STEP).toFixed(2)));

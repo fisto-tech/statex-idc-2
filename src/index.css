@@ -2177,6 +2177,7 @@ button { font-family: inherit; }
 .thumbs-dock__pages img {
   height: 100%;
   width: auto;
+  object-fit: contain;
   display: block;
   border-radius: 2px;
   background: #ffffff;

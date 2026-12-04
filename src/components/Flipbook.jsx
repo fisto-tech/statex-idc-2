@@ -152,6 +152,10 @@ export default function Flipbook({
   };
 
   const handlePrev = () => {
+    if (zoom !== 1) {
+      onToast?.('Please reset zoom to 100% to flip / turn pages');
+      return;
+    }
     playFlipSound();
     const $el = $(turnContainerRef.current);
     if ($el.length && $el.turn('is')) {
@@ -162,6 +166,10 @@ export default function Flipbook({
   };
 
   const handleNext = () => {
+    if (zoom !== 1) {
+      onToast?.('Please reset zoom to 100% to flip / turn pages');
+      return;
+    }
     playFlipSound();
     const $el = $(turnContainerRef.current);
     if ($el.length && $el.turn('is')) {

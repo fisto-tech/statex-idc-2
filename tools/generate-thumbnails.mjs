@@ -26,7 +26,7 @@ async function main() {
       fs.stat(srcPath),
       fs.stat(outPath).catch(() => null),
     ]);
-    if (outStat && outStat.mtimeMs >= srcStat.mtimeMs) {
+    if (outStat && outStat.size > 1000 && outStat.mtimeMs >= srcStat.mtimeMs) {
       skipped++;
     } else {
       toProcess.push({ name: entry.name, srcPath, outPath });
@@ -57,13 +57,13 @@ async function main() {
 
     for (const item of toProcess) {
       try {
-        const fileUrl = pathToFileURL(item.srcPath).href;
+        const svgContent = await fs.readFile(item.srcPath, 'utf8');
         await page.setContent(
-          `<!doctype html><html><body style="margin:0;padding:0;background:transparent;"><img id="p" src="${fileUrl}" style="display:block;width:${THUMB_WIDTH}px;height:auto;" /></body></html>`,
-          { waitUntil: 'networkidle' }
+          `<!doctype html><html><head><style>html,body{margin:0;padding:0;background:transparent;}#p{width:${THUMB_WIDTH}px;}#p svg{width:100%;height:auto;display:block;}</style></head><body><div id="p">${svgContent}</div></body></html>`,
+          { waitUntil: 'load' }
         );
-        const img = page.locator('#p');
-        const pngBuffer = await img.screenshot({ type: 'png', omitBackground: true });
+        const container = page.locator('#p');
+        const pngBuffer = await container.screenshot({ type: 'png', omitBackground: true });
         await sharp(pngBuffer)
           .resize({ width: THUMB_WIDTH })
           .webp({ quality: 80 })
