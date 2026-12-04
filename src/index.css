@@ -880,7 +880,6 @@ button { font-family: inherit; }
 .page-svg--pending .svg-page :is([data-group-id="cotton-text"], [id="cotton-text"]),
 .page-svg--pending .svg-page :is([data-group-id="yarn-text"], [id="yarn-text"]),
 .page-svg--pending .svg-page :is([data-group-id="biotech-text"], [id="biotech-text"]),
-.page-svg--pending .svg-page :is([data-group-id$="-product-image"], [id$="-product-image"]),
 .page-svg--pending .svg-page :is([data-group-id$="-product-text"], [id$="-product-text"]),
 .page-svg--pending .svg-page :is([data-group-id^="button-"], [id^="button-"]),
 .page-svg--pending .svg-page :is([data-group-id^="view-details-"], [id^="view-details-"]),
@@ -952,7 +951,6 @@ button { font-family: inherit; }
 }
 
 /* Product Cards (Cotton, Yarn, Bio-Tech, Automation) */
-.page-svg--reveal .svg-page :is([data-group-id$="-product-image"], [id$="-product-image"]) { animation: svgRevealImageBottomUp 580ms cubic-bezier(0.16, 1, 0.3, 1) 100ms backwards; }
 .page-svg--reveal .svg-page :is([data-group-id$="-product-text"], [id$="-product-text"]) { animation: svgRevealText 520ms cubic-bezier(0.16, 1, 0.3, 1) 240ms backwards; }
 .page-svg--reveal .svg-page :is([data-group-id^="button-"], [id^="button-"]) { transform-box: fill-box; transform-origin: center; animation: svgRevealButton 500ms cubic-bezier(0.34, 1.56, 0.64, 1) 360ms backwards; }
 .page-svg--reveal .svg-page :is([data-group-id^="view-details-"], [id^="view-details-"]) { transform-box: fill-box; transform-origin: center; animation: svgRevealButton 500ms cubic-bezier(0.34, 1.56, 0.64, 1) 410ms backwards; }
@@ -2190,6 +2188,14 @@ button { font-family: inherit; }
 }
 
 @media (max-width: 640px) {
+  .image-modal__stage {
+    padding: 56px 12px 68px;
+    box-sizing: border-box;
+  }
+  .image-modal__img {
+    max-height: calc(100vh - 132px);
+    max-width: 92vw;
+  }
   .image-modal__dock {
     bottom: 14px;
     gap: 6px;
