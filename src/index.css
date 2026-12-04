@@ -70,7 +70,7 @@ button { font-family: inherit; }
   align-items: center;
   justify-content: space-between;
   gap: 14px;
-  padding: 4px clamp(16px, 3vw, 34px) 2px;
+  padding: 0 clamp(16px, 3vw, 34px) 0;
 }
 
 .brand {
@@ -81,7 +81,7 @@ button { font-family: inherit; }
 }
 
 .brand__logo {
-  height: 64px;
+  height: 54px;
   width: auto;
   display: block;
   object-fit: contain;
@@ -2000,8 +2000,9 @@ button { font-family: inherit; }
 }
 
 .image-modal__img {
-  max-height: 94vh;
-  max-width: 95vw;
+  max-height: 92vh;
+  max-width: 94vw;
+  object-fit: contain;
   width: auto;
   height: auto;
   display: block;

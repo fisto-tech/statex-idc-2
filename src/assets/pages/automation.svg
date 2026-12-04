@@ -3,7 +3,7 @@
 <rect width="449" height="558" fill="#FFF7D9"/>
 <rect id="image 485" width="449" height="558" fill="url(#pattern0_747_3335)"/>
 <rect id="01 1" x="1" y="243" width="438" height="258" fill="url(#pattern1_747_3335)"/>
-<rect id="Rectangle 92" x="364.903" y="-37.62" width="155.835" height="156.44" rx="18" transform="rotate(23.0401 364.903 -37.62)" fill="url(#pattern2_747_3335)" stroke="white" stroke-width="2"/>
+<rect id="Rectangle 92" x="364.538" y="-36.6884" width="155.835" height="156.44" rx="18" transform="rotate(23.0401 364.538 -36.6884)" fill="url(#pattern2_747_3335)" stroke="white" stroke-width="2"/>
 <rect id="digital catalogue  (29.7 x 21 cm)_20261123_103936_0000 1" x="19" y="12" width="74" height="38" fill="url(#pattern3_747_3335)"/>
 <g id="Group 324">
 <g id="Mask group">
@@ -31,7 +31,7 @@
 </g>
 <g id="Group 233">
 <g id="Frame 103">
-<g id="Frame 10" filter="url(#filter1_d_747_3335)">
+<g id="button-statex-ultra-unipack-234" filter="url(#filter1_d_747_3335)">
 <rect x="20" y="227.469" width="47.4263" height="13.4031" rx="3.09302" fill="url(#paint3_linear_747_3335)" shape-rendering="crispEdges"/>
 <g id="Frame 8">
 <g id="boxicons:play-filled">
@@ -40,7 +40,7 @@
 <text id="VIDEO" fill="black" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="6.18603" font-weight="600" letter-spacing="0em"><tspan x="39.2659" y="236.937">VIDEO</tspan></text>
 </g>
 </g>
-<g id="Frame 12" filter="url(#filter2_d_747_3335)">
+<g id="view-details-statex-ultra-unipack-234" filter="url(#filter2_d_747_3335)">
 <rect x="73.5103" y="227" width="72.248" height="14.3411" rx="3.09302" fill="white" shape-rendering="crispEdges"/>
 <g id="Frame 9">
 <g id="carbon:folder-details-reference" clip-path="url(#clip1_747_3335)">

@@ -68,31 +68,31 @@
 </g>
 <g id="Group 94">
 <g id="Frame 460">
-<line id="Line 5" x1="230.02" y1="434.008" x2="230.02" y2="491.008" stroke-width="2" stroke-linecap="round" stroke="#4ED1FF"/>
+<line id="Line 5" x1="230.02" y1="434" x2="230.02" y2="491" stroke-width="2" stroke-linecap="round" stroke="#4ED1FF"/>
 <g id="Frame 459">
 <g id="Frame 152">
-<g id="Frame 10" filter="url(#filter7_d_747_2859)">
-<rect x="238.02" y="433" width="38.9766" height="11.0151" rx="2.54195" fill="#75F7F9" shape-rendering="crispEdges"/>
+<g id="button-electrospan" filter="url(#filter7_d_747_2859)">
+<rect x="238.02" y="434.992" width="38.9766" height="11.0151" rx="2.54195" fill="#75F7F9" shape-rendering="crispEdges"/>
 <g id="Frame 8">
 <g id="boxicons:play-filled">
-<path id="Vector" d="M247.11 440.87C247.152 440.895 247.2 440.906 247.248 440.906C247.296 440.906 247.35 440.892 247.392 440.867L250.217 439.172C250.301 439.121 250.355 439.028 250.355 438.929C250.355 438.83 250.304 438.737 250.217 438.686L247.392 436.992C247.349 436.966 247.3 436.952 247.25 436.951C247.2 436.951 247.15 436.964 247.107 436.989C247.02 437.04 246.963 437.133 246.963 437.235V440.624C246.963 440.726 247.017 440.819 247.107 440.87H247.11Z" fill="#020C0D"/>
+<path id="Vector" d="M247.11 442.862C247.152 442.887 247.2 442.899 247.248 442.899C247.296 442.899 247.35 442.884 247.392 442.859L250.217 441.164C250.301 441.113 250.355 441.02 250.355 440.921C250.355 440.823 250.304 440.729 250.217 440.679L247.392 438.984C247.349 438.958 247.3 438.944 247.25 438.943C247.2 438.943 247.15 438.956 247.107 438.981C247.02 439.032 246.963 439.125 246.963 439.227V442.616C246.963 442.718 247.017 442.811 247.107 442.862H247.11Z" fill="#020C0D"/>
 </g>
-<text id="VIDEO" fill="#020C0D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.0839" font-weight="600" letter-spacing="0em"><tspan x="253.853" y="440.778">VIDEO</tspan></text>
+<text id="VIDEO" fill="#020C0D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.0839" font-weight="600" letter-spacing="0em"><tspan x="253.853" y="442.771">VIDEO</tspan></text>
 </g>
 </g>
-<g id="Frame 12" filter="url(#filter8_d_747_2859)">
-<rect x="281.996" y="433.008" width="53" height="11" rx="2.54195" fill="white" shape-rendering="crispEdges"/>
+<g id="view-details-electrospan" filter="url(#filter8_d_747_2859)">
+<rect x="281.996" y="435" width="53" height="11" rx="2.54195" fill="white" shape-rendering="crispEdges"/>
 <g id="Frame 9">
 <g id="carbon:folder-details-reference" clip-path="url(#clip3_747_2859)">
-<path id="Vector_2" d="M287.531 441.482H289.013V441.906H287.531V441.482ZM287.531 440.635H290.496V441.059H287.531V440.635ZM287.531 439.788H290.496V440.211H287.531V439.788ZM284.989 439.788V440.211H285.96L284.565 441.606L284.864 441.906L286.26 440.511V441.482H286.683V439.788H284.989ZM290.073 437.246H287.531L286.807 436.523C286.728 436.443 286.62 436.398 286.508 436.398H284.989C284.876 436.398 284.768 436.443 284.689 436.523C284.61 436.602 284.565 436.71 284.565 436.822V439.364H284.989V436.822H286.508L287.231 437.545L287.355 437.669H290.073V439.364H290.496V437.669C290.496 437.557 290.452 437.449 290.372 437.37C290.293 437.29 290.185 437.246 290.073 437.246Z" fill="#B40303"/>
+<path id="Vector_2" d="M287.531 443.475H289.013V443.898H287.531V443.475ZM287.531 442.627H290.496V443.051H287.531V442.627ZM287.531 441.78H290.496V442.204H287.531V441.78ZM284.989 441.78V442.204H285.96L284.565 443.599L284.864 443.898L286.26 442.503V443.475H286.683V441.78H284.989ZM290.073 439.238H287.531L286.807 438.515C286.728 438.435 286.62 438.391 286.508 438.391H284.989C284.876 438.391 284.768 438.435 284.689 438.515C284.61 438.594 284.565 438.702 284.565 438.814V441.356H284.989V438.814H286.508L287.231 439.537L287.355 439.662H290.073V441.356H290.496V439.662C290.496 439.549 290.452 439.441 290.372 439.362C290.293 439.283 290.185 439.238 290.073 439.238Z" fill="#B40303"/>
 </g>
-<text id="VIEW DETAILS" fill="black" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.0839" font-weight="600" letter-spacing="0em"><tspan x="292.875" y="440.788">VIEW DETAILS</tspan></text>
+<text id="VIEW DETAILS" fill="black" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.0839" font-weight="600" letter-spacing="0em"><tspan x="292.875" y="442.78">VIEW DETAILS</tspan></text>
 </g>
 </g>
 </g>
 <g id="Frame 458">
-<text id="Electrospan" fill="#75F7F9" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" font-weight="800" letter-spacing="0em"><tspan x="238.02" y="465.334">Electrospan</tspan></text>
-<text id="Electronic length and strength testing instrument for cotton fibre." fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="8" letter-spacing="0em"><tspan x="238.02" y="478.425">Electronic length and strength testing </tspan><tspan x="238.02" y="489.425">instrument for cotton fibre.</tspan></text>
+<text id="Electrospan" fill="#75F7F9" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="16" font-weight="800" letter-spacing="0em"><tspan x="238.02" y="467.326">Electrospan</tspan></text>
+<text id="Electronic length and strength testing instrument for cotton fibre." fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="7" letter-spacing="0em"><tspan x="238.02" y="479.053">Electronic length and strength testing </tspan><tspan x="238.02" y="488.053">instrument for cotton fibre.</tspan></text>
 </g>
 </g>
 </g>
@@ -117,8 +117,8 @@
 <g id="Frame 460_2">
 <line id="Line 5_2" x1="46" y1="322.008" x2="46" y2="379.008" stroke-width="2" stroke-linecap="round" stroke="#4ED1FF"/>
 <g id="Frame 459_2">
-<g id="Frame 152_2">
-<g id="Frame 10_2" filter="url(#filter13_d_747_2859)">
+<g id="Group1111122">
+<g id="button-vegum-fully-automatic-high-volume-instrument" filter="url(#filter13_d_747_2859)">
 <rect x="54" y="316" width="38.9766" height="11.0151" rx="2.54195" fill="#75F7F9" shape-rendering="crispEdges"/>
 <g id="Frame 8_2">
 <g id="boxicons:play-filled_2">
@@ -127,7 +127,7 @@
 <text id="VIDEO_2" fill="#020C0D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.0839" font-weight="600" letter-spacing="0em"><tspan x="69.8334" y="323.778">VIDEO</tspan></text>
 </g>
 </g>
-<g id="Frame 12_2" filter="url(#filter14_d_747_2859)">
+<g id="view-details-vegum-fully-automatic-high-volume-instrument" filter="url(#filter14_d_747_2859)">
 <rect x="97.9766" y="316.008" width="53" height="11" rx="2.54195" fill="white" shape-rendering="crispEdges"/>
 <g id="Frame 9_2">
 <g id="carbon:folder-details-reference_2" clip-path="url(#clip5_747_2859)">
@@ -137,7 +137,7 @@
 </g>
 </g>
 </g>
-<g id="Frame 458_2">
+<g id="Group11111">
 <g id="Vegum, Fully Automatic High Volume Instrument">
 <text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="10" font-weight="800" letter-spacing="0em"><tspan x="89.1172" y="342.652">, Fully Automatic High </tspan><tspan x="54" y="354.652">Volume Instrument</tspan></text>
 <text fill="#75F7F9" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="10" font-weight="800" letter-spacing="0em"><tspan x="54" y="342.652">Vegum</tspan></text>
@@ -167,8 +167,8 @@
 <g id="Frame 460_3">
 <line id="Line 5_3" x1="256" y1="326.516" x2="256" y2="383.516" stroke-width="2" stroke-linecap="round" stroke="#4ED1FF"/>
 <g id="Frame 459_3">
-<g id="Frame 152_3">
-<g id="Frame 10_3" filter="url(#filter19_d_747_2859)">
+<g id="Frame 152_2">
+<g id="button-compact-high-volume-instrument" filter="url(#filter19_d_747_2859)">
 <rect x="264" y="315.5" width="38.9766" height="11.0151" rx="2.54195" fill="#75F7F9" shape-rendering="crispEdges"/>
 <g id="Frame 8_3">
 <g id="boxicons:play-filled_3">
@@ -177,7 +177,7 @@
 <text id="VIDEO_3" fill="#020C0D" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.0839" font-weight="600" letter-spacing="0em"><tspan x="279.833" y="323.278">VIDEO</tspan></text>
 </g>
 </g>
-<g id="Frame 12_3" filter="url(#filter20_d_747_2859)">
+<g id="view-details-compact-high-volume-instrument" filter="url(#filter20_d_747_2859)">
 <rect x="307.977" y="315.508" width="53" height="11" rx="2.54195" fill="white" shape-rendering="crispEdges"/>
 <g id="Frame 9_3">
 <g id="carbon:folder-details-reference_3" clip-path="url(#clip7_747_2859)">
@@ -187,7 +187,7 @@
 </g>
 </g>
 </g>
-<g id="Frame 458_3">
+<g id="Frame 458_2">
 <g id="Compact High-Volume Instrument">
 <text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="10" font-weight="800" letter-spacing="0em"><tspan x="264" y="354.152">High-Volume Instrument</tspan></text>
 <text fill="#75F7F9" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="10" font-weight="800" letter-spacing="0em"><tspan x="264" y="342.152">Compact &#10;</tspan></text>
@@ -270,7 +270,7 @@
 <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
 <feGaussianBlur stdDeviation="1" result="effect1_foregroundBlur_747_2859"/>
 </filter>
-<filter id="filter7_d_747_2859" x="238.02" y="433" width="40.9086" height="13.0492" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<filter id="filter7_d_747_2859" x="238.02" y="434.992" width="40.9086" height="13.0492" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
 <feFlood flood-opacity="0" result="BackgroundImageFix"/>
 <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
 <feOffset dx="1" dy="1.10151"/>
@@ -280,7 +280,7 @@
 <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_747_2859"/>
 <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_747_2859" result="shape"/>
 </filter>
-<filter id="filter8_d_747_2859" x="281.064" y="433.008" width="54.8641" height="13.0336" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<filter id="filter8_d_747_2859" x="281.064" y="435" width="54.8641" height="13.0336" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
 <feFlood flood-opacity="0" result="BackgroundImageFix"/>
 <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
 <feOffset dy="1.10151"/>
@@ -411,7 +411,7 @@
 <rect width="450" height="558" fill="white"/>
 </clipPath>
 <clipPath id="clip3_747_2859">
-<rect width="6.77854" height="6.77854" fill="white" transform="translate(284.141 435.551)"/>
+<rect width="6.77854" height="6.77854" fill="white" transform="translate(284.141 437.543)"/>
 </clipPath>
 <clipPath id="clip5_747_2859">
 <rect width="6.77854" height="6.77854" fill="white" transform="translate(100.122 318.551)"/>

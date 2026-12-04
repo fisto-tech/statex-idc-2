@@ -132,9 +132,13 @@ export default function SvgPage({
       const rawSlug = rawId.replace(/^view-details-/, '');
       const slug = resolveAssetSlug(rawSlug);
       const category = getCategoryFromSrc(src);
+      const svgSrc =
+        category === 'automation' && slug === 'statex-robatic-unipack-909'
+          ? [`/popup-images/${category}/${slug}.svg`, `/popup-images/${category}/${slug}-2.svg`]
+          : `/popup-images/${category}/${slug}.svg`;
       window.openImagePopup?.({
         title: slugToTitle(rawSlug),
-        svgSrc: `/popup-images/${category}/${slug}.svg`,
+        svgSrc,
         pdfSrc: `/pdfs/${category}/${slug}.pdf`,
       });
       return;
