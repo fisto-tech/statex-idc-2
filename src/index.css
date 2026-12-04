@@ -66,6 +66,8 @@ button { font-family: inherit; }
 .topbar {
   position: relative;
   z-index: 40;
+  height: 54px;
+  flex-shrink: 0;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -81,7 +83,7 @@ button { font-family: inherit; }
 }
 
 .brand__logo {
-  height: 54px;
+  height: 72px;
   width: auto;
   display: block;
   object-fit: contain;
