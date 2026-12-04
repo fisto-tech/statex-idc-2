@@ -480,6 +480,20 @@ export default function App() {
             {isFullscreen ? <IconExitFullscreen /> : <IconFullscreen />}
           </button>
 
+          <a
+            className="tool tool--icon"
+            href="/statex-catalogue.pdf"
+            download="Statex-Digital-Catalogue.pdf"
+            title="Download catalogue PDF"
+            aria-label="Download catalogue PDF"
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="7 10 12 15 17 10" />
+              <line x1="12" y1="15" x2="12" y2="3" />
+            </svg>
+          </a>
+
           <button
             type="button"
             className="tool tool--icon"
@@ -570,6 +584,42 @@ export default function App() {
                   {bgmOn ? 'ON' : 'OFF'}
                 </span>
               </button>
+
+              <button
+                type="button"
+                className="mobile-menu__item"
+                role="menuitem"
+                onClick={() => {
+                  setMobileMenuOpen(false);
+                  toggleFullscreen();
+                }}
+              >
+                <span className="mobile-menu__icon">
+                  {isFullscreen ? <IconFullscreenExit /> : <IconFullscreen />}
+                </span>
+                <span className="mobile-menu__label">Fullscreen</span>
+                <span className={`mobile-menu__pill ${isFullscreen ? 'is-on' : ''}`}>
+                  {isFullscreen ? 'ON' : 'OFF'}
+                </span>
+              </button>
+
+              <a
+                className="mobile-menu__item"
+                role="menuitem"
+                href="/statex-catalogue.pdf"
+                download="Statex-Digital-Catalogue.pdf"
+                onClick={() => setMobileMenuOpen(false)}
+              >
+                <span className="mobile-menu__icon">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                    <polyline points="7 10 12 15 17 10" />
+                    <line x1="12" y1="15" x2="12" y2="3" />
+                  </svg>
+                </span>
+                <span className="mobile-menu__label">Download PDF</span>
+                <span className="mobile-menu__arrow">›</span>
+              </a>
 
               <button
                 type="button"
