@@ -476,9 +476,9 @@ export default function App() {
             title="Autoplay timer"
             aria-label="Autoplay timer"
             style={{
-              width: 'auto',
-              padding: '0 6px',
-              fontSize: '11px',
+              width: '52px',
+              padding: '0 4px',
+              fontSize: '13px',
               fontWeight: 600,
               cursor: 'pointer',
             }}
@@ -765,48 +765,38 @@ export default function App() {
       </div>
 
       {/* Floating Zoom Controls (bottom-right) */}
-      <div className="zoom-dock-wrap">
-        <div className="zoom-dock">
-          <div className="zoom-pill">
-            <button
-              type="button"
-              className="tool tool--icon"
-              onClick={zoomOut}
-              disabled={zoom <= ZOOM_MIN}
-              aria-label="Zoom out"
-              title="Zoom out (-)"
-            >
-              <IconZoomOut />
-            </button>
-            <button
-              type="button"
-              className="zoom-label"
-              onClick={resetZoom}
-              title="Reset zoom to 100%"
-              style={{ background: 'transparent', border: 0, cursor: 'pointer', color: 'inherit' }}
-            >
-              {Math.round(zoom * 100)}%
-            </button>
-            <button
-              type="button"
-              className="tool tool--icon"
-              onClick={zoomIn}
-              disabled={zoom >= ZOOM_MAX}
-              aria-label="Zoom in"
-              title="Zoom in (+)"
-            >
-              <IconZoomIn />
-            </button>
-          </div>
+      <div className="zoom-dock">
+        <div className="zoom-pill">
+          <button
+            type="button"
+            className="tool tool--icon"
+            onClick={zoomOut}
+            disabled={zoom <= ZOOM_MIN}
+            aria-label="Zoom out"
+            title="Zoom out (-)"
+          >
+            <IconZoomOut />
+          </button>
+          <button
+            type="button"
+            className="zoom-label"
+            onClick={resetZoom}
+            title="Reset zoom to 100%"
+            style={{ background: 'transparent', border: 0, cursor: 'pointer', color: 'inherit' }}
+          >
+            {Math.round(zoom * 100)}%
+          </button>
+          <button
+            type="button"
+            className="tool tool--icon"
+            onClick={zoomIn}
+            disabled={zoom >= ZOOM_MAX}
+            aria-label="Zoom in"
+            title="Zoom in (+)"
+          >
+            <IconZoomIn />
+          </button>
         </div>
-        <a
-          className="powered-by"
-          href="https://www.fist-o.com/"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Powered by Fisto
-        </a>
       </div>
 
       {/* Table of Contents Popup Modal */}
