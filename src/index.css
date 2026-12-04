@@ -74,6 +74,7 @@ button { font-family: inherit; }
   align-items: center;
   gap: 10px;
   min-width: 0;
+  padding-top: 14px;
 }
 
 .brand__logo {
