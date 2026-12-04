@@ -2082,6 +2082,28 @@ button { font-family: inherit; }
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
 }
 
+@media (max-width: 640px) {
+  .image-modal__dock {
+    bottom: 14px;
+    gap: 6px;
+  }
+  .image-modal__dock--left {
+    left: 12px;
+  }
+  .image-modal__dock--right {
+    right: 12px;
+  }
+  .image-modal__btn {
+    width: 36px;
+    height: 36px;
+  }
+  .image-modal__zoom-readout {
+    height: 36px;
+    padding: 0 10px;
+    font-size: 12px;
+  }
+}
+
 .page-svg [data-group-id^="button-"],
 .page-svg [data-group-id^="view-details-"],
 .page-svg g[id^="button-"],
