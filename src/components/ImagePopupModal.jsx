@@ -42,9 +42,13 @@ export default function ImagePopupModal({
 
   const getShareUrl = () => {
     if (pdfSrc) {
+      const catMatch = pdfSrc.match(/\/pdfs\/([^/]+)\/([^/]+)\.pdf$/i);
+      if (catMatch) {
+        return `https://www.statexengg.com/DigitalCatalogue/?category=${encodeURIComponent(catMatch[1])}&product=${encodeURIComponent(catMatch[2])}`;
+      }
       const match = pdfSrc.match(/\/([^/]+)\.pdf$/i);
       if (match) {
-        return `https://www.statexengg.com/DigitalCatalogue/backend/media/${match[1]}`;
+        return `https://www.statexengg.com/DigitalCatalogue/?product=${encodeURIComponent(match[1])}`;
       }
     }
     return window.location.href;

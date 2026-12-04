@@ -30,6 +30,6 @@ header("Pragma: no-cache");
 header("Expires: 0");
 
 // Redirect to login page
-header("Location: login.html?logged_out=1");
+header("Location: login.html");
 exit;
 

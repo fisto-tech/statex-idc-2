@@ -83,9 +83,10 @@ export default function ThumbnailsModal({
                 <div className="thumbs-dock__pages">
                   {pair.map((idx) => {
                     const page = pages[idx];
-                    const fileName = page?.src ? page.src.split('/').pop()?.split('?')[0] : '';
+                    const isDataUri = page?.src?.startsWith('data:');
+                    const fileName = !isDataUri && page?.src ? page.src.split('/').pop()?.split('?')[0] : '';
                     const baseName = fileName ? fileName.replace(/-[A-Za-z0-9_-]{8}\.svg$/i, '').replace(/\.svg$/i, '') : '';
-                    const thumbSrc = page?.thumbSrc || (baseName ? `/thumbnails/${baseName}.webp` : page?.src);
+                    const thumbSrc = page?.thumbSrc || (baseName ? `${import.meta.env.BASE_URL}thumbnails/${baseName}.webp` : page?.src);
                     return (
                       <img
                         key={idx}
@@ -93,6 +94,7 @@ export default function ThumbnailsModal({
                         alt={`Page ${idx + 1}`}
                         loading="lazy"
                         onError={(e) => {
+                          e.currentTarget.onerror = null;
                           if (page?.src && e.currentTarget.src !== page.src) {
                             e.currentTarget.src = page.src;
                           }
