@@ -185,6 +185,13 @@ export default function App() {
     }
   }, [bgmOn, showToast]);
 
+  // Mute BGM while video popup is open, restore when closed
+  useEffect(() => {
+    const audio = bgmRef.current;
+    if (!audio) return;
+    audio.muted = Boolean(videoPopup);
+  }, [videoPopup]);
+
   const toggleFullscreen = useCallback(() => {
     if (!document.fullscreenElement) {
       document.documentElement.requestFullscreen?.().catch(() => {});

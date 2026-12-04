@@ -7,76 +7,76 @@
 <rect id="57c75da1-6be8-4cc9-be6f-dfb4fc8226cb-Photoroom 2" x="-37" y="469" width="91" height="60" fill="url(#pattern3_747_4003)" fill-opacity="0.42"/>
 <rect id="digital catalogue  (29.7 x 21 cm)_20261123_103936_0000 1" x="19" y="12" width="74" height="38" fill="url(#pattern4_747_4003)"/>
 <g id="Group 347">
-<text id="Yarn Hairiness Tester" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="9.33333" font-weight="bold" letter-spacing="0em"><tspan x="238" y="144.846">Yarn Hairiness Tester</tspan></text>
-<text id="To measure the yarn hairiness in number, from 1 to 30 mm in steps of 1 mm" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.6" letter-spacing="0em"><tspan x="238" y="170.036">To measure the yarn hairiness in number, from 1 to 30 mm in </tspan><tspan x="238" y="178.036">steps of 1 mm</tspan></text>
+<text id="Yarn Hairiness Tester" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="10" font-weight="bold" letter-spacing="0em"><tspan x="238" y="145.585">Yarn Hairiness Tester</tspan></text>
+<text id="To measure the yarn hairiness in number, from 1 to 30 mm in steps of 1 mm" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="7" letter-spacing="0em"><tspan x="238" y="164.045">To measure the yarn hairiness in number, from 1 </tspan><tspan x="238" y="173.045">to 30 mm in steps of 1 mm</tspan></text>
 <g id="Frame 178">
 <g id="button-yarn-hairiness-tester" filter="url(#filter0_d_747_4003)">
-<rect x="238" y="187" width="36.3781" height="10.2808" rx="2.37249" fill="#085417" shape-rendering="crispEdges"/>
+<rect x="238" y="185" width="36.3781" height="10.2808" rx="2.37249" fill="#085417" shape-rendering="crispEdges"/>
 <g id="Frame 8">
 <g id="boxicons:play-filled">
-<path id="Vector" d="M246.451 194.347C246.491 194.37 246.535 194.381 246.58 194.381C246.625 194.381 246.675 194.368 246.715 194.344L249.351 192.762C249.43 192.715 249.48 192.628 249.48 192.536C249.48 192.443 249.432 192.356 249.351 192.309L246.715 190.727C246.675 190.703 246.629 190.69 246.582 190.689C246.535 190.689 246.489 190.701 246.448 190.725C246.367 190.772 246.314 190.859 246.314 190.954V194.117C246.314 194.212 246.364 194.299 246.448 194.347H246.451Z" fill="white"/>
+<path id="Vector" d="M246.451 192.347C246.491 192.37 246.535 192.381 246.58 192.381C246.625 192.381 246.675 192.368 246.715 192.344L249.351 190.762C249.43 190.715 249.48 190.628 249.48 190.536C249.48 190.443 249.432 190.356 249.351 190.309L246.715 188.727C246.675 188.703 246.629 188.69 246.582 188.689C246.535 188.689 246.489 188.701 246.448 188.725C246.367 188.772 246.314 188.859 246.314 188.954V192.117C246.314 192.212 246.364 192.299 246.448 192.347H246.451Z" fill="white"/>
 </g>
-<text id="VIDEO" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="4.74498" font-weight="600" letter-spacing="0em"><tspan x="252.778" y="194.263">VIDEO</tspan></text>
+<text id="VIDEO" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="4.74498" font-weight="600" letter-spacing="0em"><tspan x="252.778" y="192.263">VIDEO</tspan></text>
 </g>
 </g>
 <g id="view-details-yarn-hairiness-tester" filter="url(#filter1_d_747_4003)">
-<rect x="279.045" y="187.008" width="49.4667" height="10.2667" rx="2.37249" fill="#E4E4E4" shape-rendering="crispEdges"/>
+<rect x="279.045" y="185.008" width="49.4667" height="10.2667" rx="2.37249" fill="#E4E4E4" shape-rendering="crispEdges"/>
 <g id="Frame 9">
 <g id="carbon:folder-details-reference" clip-path="url(#clip1_747_4003)">
-<path id="Vector_2" d="M284.01 194.917H285.394V195.312H284.01V194.917ZM284.01 194.126H286.778V194.521H284.01V194.126ZM284.01 193.335H286.778V193.731H284.01V193.335ZM281.638 193.335V193.731H282.544L281.242 195.033L281.522 195.312L282.824 194.01V194.917H283.219V193.335H281.638ZM286.383 190.963H284.01L283.335 190.288C283.261 190.214 283.161 190.172 283.056 190.172H281.638C281.533 190.172 281.432 190.214 281.358 190.288C281.284 190.362 281.242 190.462 281.242 190.567V192.94H281.638V190.567H283.056L283.731 191.242L283.847 191.358H286.383V192.94H286.778V191.358C286.778 191.253 286.736 191.153 286.662 191.079C286.588 191.004 286.488 190.963 286.383 190.963Z" fill="#B40303"/>
+<path id="Vector_2" d="M284.01 192.917H285.394V193.312H284.01V192.917ZM284.01 192.126H286.778V192.521H284.01V192.126ZM284.01 191.335H286.778V191.731H284.01V191.335ZM281.638 191.335V191.731H282.544L281.242 193.033L281.522 193.312L282.824 192.01V192.917H283.219V191.335H281.638ZM286.383 188.963H284.01L283.335 188.288C283.261 188.214 283.161 188.172 283.056 188.172H281.638C281.533 188.172 281.432 188.214 281.358 188.288C281.284 188.362 281.242 188.462 281.242 188.567V190.94H281.638V188.567H283.056L283.731 189.242L283.847 189.358H286.383V190.94H286.778V189.358C286.778 189.253 286.736 189.153 286.662 189.079C286.588 189.004 286.488 188.963 286.383 188.963Z" fill="#B40303"/>
 </g>
-<text id="VIEW DETAILS" fill="#565656" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="4.74498" font-weight="600" letter-spacing="0em"><tspan x="289.199" y="194.27">VIEW DETAILS</tspan></text>
+<text id="VIEW DETAILS" fill="#565656" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="4.74498" font-weight="600" letter-spacing="0em"><tspan x="289.199" y="192.27">VIEW DETAILS</tspan></text>
 </g>
 </g>
 </g>
 <line id="Line 10" x1="232.933" y1="126.933" x2="232.933" y2="155.067" stroke-width="1.86667" stroke-linecap="square" stroke="#D0A63E"/>
 </g>
 <g id="Group 346">
-<line id="Line 10_2" x1="216.066" y1="89.6013" x2="216.066" y2="117.601" stroke-width="1.86667" stroke-linecap="square" stroke="#D0A63E"/>
-<text id="Mechanical Wrap Block With Electronic counter" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="9.33333" font-weight="bold" letter-spacing="0em"><tspan x="95" y="101.846">Mechanical Wrap Block&#10;</tspan><tspan x="95" y="112.846">With Electronic counter</tspan></text>
-<text id="Wrap block to measure sliver and roving for hank testing." fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.6" letter-spacing="0em"><tspan x="124.795" y="132.036">Wrap block to measure sliver and </tspan><tspan x="151.701" y="140.036">roving for hank testing.</tspan></text>
+<line id="Line 10_2" x1="215.933" y1="92.9333" x2="215.933" y2="120.933" stroke-width="1.86667" stroke-linecap="square" stroke="#D0A63E"/>
+<text id="Mechanical Wrap BlockWith Electronic counter" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="10" font-weight="bold" letter-spacing="0em"><tspan x="117.23" y="98.585">Mechanical Wrap &#10;</tspan><tspan x="155.57" y="110.585">BlockWith </tspan><tspan x="114.232" y="122.585">Electronic counter</tspan></text>
+<text id="Wrap block to measure sliver and roving for hank testing." fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="7" letter-spacing="0em"><tspan x="117.516" y="137.045">Wrap block to measure sliver </tspan><tspan x="122.438" y="146.045">and roving for hank testing.</tspan></text>
 <g id="Frame 178_2">
-<g id="button-mechanical-wrap-block-with-electronic-counter" filter="url(#filter2_d_747_4003)">
-<rect x="111.533" y="156.801" width="36.3781" height="10.2808" rx="2.37249" fill="#085417" shape-rendering="crispEdges"/>
+<g id="button-transit-hank-analyzer" filter="url(#filter2_d_747_4003)">
+<rect x="115" y="155" width="38.8238" height="10.9719" rx="2.53199" fill="#085417" shape-rendering="crispEdges"/>
 <g id="Frame 8_2">
 <g id="boxicons:play-filled_2">
-<path id="Vector_3" d="M119.984 164.147C120.024 164.171 120.069 164.182 120.113 164.182C120.158 164.182 120.208 164.169 120.248 164.145L122.884 162.563C122.963 162.516 123.013 162.429 123.013 162.336C123.013 162.244 122.966 162.157 122.884 162.11L120.248 160.528C120.208 160.504 120.162 160.491 120.115 160.49C120.068 160.49 120.022 160.502 119.982 160.525C119.9 160.573 119.847 160.66 119.847 160.755V163.918C119.847 164.013 119.897 164.1 119.982 164.147H119.984Z" fill="white"/>
+<path id="Vector_3" d="M124.023 162.839C124.066 162.864 124.113 162.875 124.161 162.875C124.209 162.875 124.262 162.861 124.305 162.836L127.118 161.148C127.202 161.097 127.256 161.004 127.256 160.906C127.256 160.807 127.205 160.715 127.118 160.664L124.305 158.976C124.262 158.95 124.213 158.936 124.163 158.936C124.113 158.935 124.064 158.948 124.021 158.973C123.933 159.024 123.877 159.117 123.877 159.218V162.594C123.877 162.695 123.931 162.788 124.021 162.839H124.023Z" fill="white"/>
 </g>
-<text id="VIDEO_2" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="4.74498" font-weight="600" letter-spacing="0em"><tspan x="126.311" y="164.063">VIDEO</tspan></text>
+<text id="VIDEO_2" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.06397" font-weight="600" letter-spacing="0em"><tspan x="130.771" y="162.75">VIDEO</tspan></text>
 </g>
 </g>
-<g id="view-details-mechanical-wrap-block-with-electronic-counter" filter="url(#filter3_d_747_4003)">
-<rect x="152.578" y="156.809" width="49.4667" height="10.2667" rx="2.37249" fill="#E4E4E4" shape-rendering="crispEdges"/>
+<g id="view-details-transit-hank-analyzer" filter="url(#filter3_d_747_4003)">
+<rect x="158.804" y="155.008" width="52.7922" height="10.9569" rx="2.53199" fill="#E4E4E4" shape-rendering="crispEdges"/>
 <g id="Frame 9_2">
 <g id="carbon:folder-details-reference_2" clip-path="url(#clip2_747_4003)">
-<path id="Vector_4" d="M157.543 164.718H158.927V165.113H157.543V164.718ZM157.543 163.927H160.311V164.322H157.543V163.927ZM157.543 163.136H160.311V163.531H157.543V163.136ZM155.171 163.136V163.531H156.078L154.776 164.833L155.055 165.113L156.357 163.811V164.718H156.753V163.136H155.171ZM159.916 160.763H157.543L156.868 160.089C156.794 160.014 156.694 159.973 156.589 159.973H155.171C155.066 159.973 154.965 160.014 154.891 160.088C154.817 160.163 154.776 160.263 154.776 160.368V162.741H155.171V160.368H156.589L157.264 161.043L157.38 161.159H159.916V162.741H160.311V161.159C160.311 161.054 160.27 160.953 160.196 160.879C160.121 160.805 160.021 160.763 159.916 160.763Z" fill="#B40303"/>
+<path id="Vector_4" d="M164.246 163.447H165.723V163.869H164.246V163.447ZM164.246 162.603H167.2V163.025H164.246V162.603ZM164.246 161.759H167.2V162.181H164.246V161.759ZM161.714 161.759V162.181H162.682L161.292 163.57L161.591 163.869L162.98 162.479V163.447H163.402V161.759H161.714ZM166.778 159.227H164.246L163.526 158.506C163.447 158.427 163.34 158.383 163.228 158.383H161.714C161.602 158.383 161.495 158.427 161.416 158.506C161.337 158.586 161.292 158.693 161.292 158.805V161.337H161.714V158.805H163.228L163.948 159.525L164.072 159.649H166.778V161.337H167.2V159.649C167.2 159.537 167.156 159.43 167.077 159.35C166.998 159.271 166.89 159.227 166.778 159.227Z" fill="#B40303"/>
 </g>
-<text id="VIEW DETAILS_2" fill="#565656" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="4.74498" font-weight="600" letter-spacing="0em"><tspan x="162.732" y="164.071">VIEW DETAILS</tspan></text>
+<text id="VIEW DETAILS_2" fill="#565656" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.06397" font-weight="600" letter-spacing="0em"><tspan x="169.641" y="162.757">VIEW DETAILS</tspan></text>
 </g>
 </g>
 </g>
 </g>
 <g id="Group 348">
 <line id="Line 10_3" x1="205.066" y1="232.601" x2="205.066" y2="260.601" stroke-width="1.86667" stroke-linecap="square" stroke="#D0A63E"/>
-<text id="Weetwo Evenness Tester" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="9.33333" font-weight="bold" letter-spacing="0em"><tspan x="110.258" y="244.846">Weetwo Evenness </tspan><tspan x="170.086" y="255.846">Tester</tspan></text>
-<text id="To measure the unevenness, imperfections, and hairiness in yarn, roving, and sliver with two measuring head" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.6" letter-spacing="0em"><tspan x="124.209" y="272.036">To measure the unevenness, </tspan><tspan x="104.587" y="280.036">imperfections, and hairiness in yarn, </tspan><tspan x="130.82" y="288.036">roving, and sliver with two </tspan><tspan x="157.661" y="296.036">measuring head</tspan></text>
+<text id="Weetwo Evenness Tester" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="10" font-weight="bold" letter-spacing="0em"><tspan x="103.848" y="245.585">Weetwo Evenness </tspan><tspan x="167.949" y="257.585">Tester</tspan></text>
+<text id="To measure the unevenness, imperfections, and hairiness in yarn, roving, and sliver with two measuring head" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="7" letter-spacing="0em"><tspan x="105.261" y="273.045">To measure the unevenness, </tspan><tspan x="106.812" y="282.045">imperfections, and hairiness </tspan><tspan x="117.771" y="291.045">in yarn, roving, and sliver </tspan><tspan x="116.752" y="300.045">with two measuring head</tspan></text>
 <g id="Frame 178_3">
 <g id="button-weetwo-evenness-tester" filter="url(#filter4_d_747_4003)">
-<rect x="100.533" y="299.801" width="36.3781" height="10.2808" rx="2.37249" fill="#085417" shape-rendering="crispEdges"/>
+<rect x="100.533" y="306.801" width="36.3781" height="10.2808" rx="2.37249" fill="#085417" shape-rendering="crispEdges"/>
 <g id="Frame 8_3">
 <g id="boxicons:play-filled_3">
-<path id="Vector_5" d="M108.984 307.147C109.024 307.171 109.069 307.182 109.113 307.182C109.158 307.182 109.208 307.169 109.248 307.145L111.884 305.563C111.963 305.516 112.013 305.429 112.013 305.336C112.013 305.244 111.966 305.157 111.884 305.11L109.248 303.528C109.208 303.504 109.162 303.491 109.115 303.49C109.068 303.49 109.022 303.502 108.982 303.525C108.9 303.573 108.847 303.66 108.847 303.755V306.918C108.847 307.013 108.897 307.1 108.982 307.147H108.984Z" fill="white"/>
+<path id="Vector_5" d="M108.984 314.147C109.024 314.171 109.069 314.182 109.113 314.182C109.158 314.182 109.208 314.169 109.248 314.145L111.884 312.563C111.963 312.516 112.013 312.429 112.013 312.336C112.013 312.244 111.966 312.157 111.884 312.11L109.248 310.528C109.208 310.504 109.162 310.491 109.115 310.49C109.068 310.49 109.022 310.502 108.982 310.525C108.9 310.573 108.847 310.66 108.847 310.755V313.918C108.847 314.013 108.897 314.1 108.982 314.147H108.984Z" fill="white"/>
 </g>
-<text id="VIDEO_3" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="4.74498" font-weight="600" letter-spacing="0em"><tspan x="115.311" y="307.063">VIDEO</tspan></text>
+<text id="VIDEO_3" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="4.74498" font-weight="600" letter-spacing="0em"><tspan x="115.311" y="314.063">VIDEO</tspan></text>
 </g>
 </g>
 <g id="view-details-weetwo-evenness-tester" filter="url(#filter5_d_747_4003)">
-<rect x="141.578" y="299.809" width="49.4667" height="10.2667" rx="2.37249" fill="#E4E4E4" shape-rendering="crispEdges"/>
+<rect x="141.578" y="306.809" width="49.4667" height="10.2667" rx="2.37249" fill="#E4E4E4" shape-rendering="crispEdges"/>
 <g id="Frame 9_3">
 <g id="carbon:folder-details-reference_3" clip-path="url(#clip3_747_4003)">
-<path id="Vector_6" d="M146.543 307.718H147.927V308.113H146.543V307.718ZM146.543 306.927H149.311V307.322H146.543V306.927ZM146.543 306.136H149.311V306.531H146.543V306.136ZM144.171 306.136V306.531H145.078L143.776 307.833L144.055 308.113L145.357 306.811V307.718H145.753V306.136H144.171ZM148.916 303.763H146.543L145.868 303.089C145.794 303.014 145.694 302.973 145.589 302.973H144.171C144.066 302.973 143.965 303.014 143.891 303.088C143.817 303.163 143.776 303.263 143.776 303.368V305.741H144.171V303.368H145.589L146.264 304.043L146.38 304.159H148.916V305.741H149.311V304.159C149.311 304.054 149.27 303.953 149.196 303.879C149.121 303.805 149.021 303.763 148.916 303.763Z" fill="#B40303"/>
+<path id="Vector_6" d="M146.543 314.718H147.927V315.113H146.543V314.718ZM146.543 313.927H149.311V314.322H146.543V313.927ZM146.543 313.136H149.311V313.531H146.543V313.136ZM144.171 313.136V313.531H145.078L143.776 314.833L144.055 315.113L145.357 313.811V314.718H145.753V313.136H144.171ZM148.916 310.763H146.543L145.868 310.089C145.794 310.014 145.694 309.973 145.589 309.973H144.171C144.066 309.973 143.965 310.014 143.891 310.088C143.817 310.163 143.776 310.263 143.776 310.368V312.741H144.171V310.368H145.589L146.264 311.043L146.38 311.159H148.916V312.741H149.311V311.159C149.311 311.054 149.27 310.953 149.196 310.879C149.121 310.805 149.021 310.763 148.916 310.763Z" fill="#B40303"/>
 </g>
-<text id="VIEW DETAILS_3" fill="#565656" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="4.74498" font-weight="600" letter-spacing="0em"><tspan x="151.732" y="307.071">VIEW DETAILS</tspan></text>
+<text id="VIEW DETAILS_3" fill="#565656" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="4.74498" font-weight="600" letter-spacing="0em"><tspan x="151.732" y="314.071">VIEW DETAILS</tspan></text>
 </g>
 </g>
 </g>
@@ -86,25 +86,25 @@
 </g>
 <g id="Group 350">
 <line id="Line 10_4" x1="208.066" y1="388.601" x2="208.066" y2="416.601" stroke-width="1.86667" stroke-linecap="square" stroke="#D0A63E"/>
-<text id="CSP Table Top" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="9.33333" font-weight="bold" letter-spacing="0em"><tspan x="131.975" y="407.313">CSP Table Top</tspan></text>
-<text id="Microprocessor-based to test lea strength and yarn count to calculate count strength product (CSP)" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.6" letter-spacing="0em"><tspan x="113.139" y="431.036">Microprocessor-based to test lea&#10;</tspan><tspan x="105.253" y="439.036">strength and yarn count to calculate&#10;</tspan><tspan x="123.037" y="447.036">count strength product (CSP)</tspan></text>
+<text id="CSP Table Top" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="10" font-weight="bold" letter-spacing="0em"><tspan x="127.045" y="408.052">CSP Table Top</tspan></text>
+<text id="Microprocessor-based to test lea strength and yarn count to calculate count strength product (CSP)" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="7" letter-spacing="0em"><tspan x="106.854" y="427.045">Microprocessor-based to test &#10;</tspan><tspan x="107.312" y="436.045">lea strength and yarn count to </tspan><tspan x="98.9443" y="445.045">calculate count strength product </tspan><tspan x="187.928" y="454.045">(CSP)</tspan></text>
 <g id="Frame 178_4">
 <g id="button-csp-table-top" filter="url(#filter6_d_747_4003)">
-<rect x="103.533" y="455.801" width="36.3781" height="10.2808" rx="2.37249" fill="#085417" shape-rendering="crispEdges"/>
+<rect x="103.533" y="459.801" width="36.3781" height="10.2808" rx="2.37249" fill="#085417" shape-rendering="crispEdges"/>
 <g id="Frame 8_4">
 <g id="boxicons:play-filled_4">
-<path id="Vector_7" d="M111.984 463.147C112.024 463.171 112.069 463.182 112.113 463.182C112.158 463.182 112.208 463.169 112.248 463.145L114.884 461.563C114.963 461.516 115.013 461.429 115.013 461.336C115.013 461.244 114.966 461.157 114.884 461.11L112.248 459.528C112.208 459.504 112.162 459.491 112.115 459.49C112.068 459.49 112.022 459.502 111.982 459.525C111.9 459.573 111.847 459.66 111.847 459.755V462.918C111.847 463.013 111.897 463.1 111.982 463.147H111.984Z" fill="white"/>
+<path id="Vector_7" d="M111.984 467.147C112.024 467.171 112.069 467.182 112.113 467.182C112.158 467.182 112.208 467.169 112.248 467.145L114.884 465.563C114.963 465.516 115.013 465.429 115.013 465.336C115.013 465.244 114.966 465.157 114.884 465.11L112.248 463.528C112.208 463.504 112.162 463.491 112.115 463.49C112.068 463.49 112.022 463.502 111.982 463.525C111.9 463.573 111.847 463.66 111.847 463.755V466.918C111.847 467.013 111.897 467.1 111.982 467.147H111.984Z" fill="white"/>
 </g>
-<text id="VIDEO_4" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="4.74498" font-weight="600" letter-spacing="0em"><tspan x="118.311" y="463.063">VIDEO</tspan></text>
+<text id="VIDEO_4" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="4.74498" font-weight="600" letter-spacing="0em"><tspan x="118.311" y="467.063">VIDEO</tspan></text>
 </g>
 </g>
 <g id="view-details-csp-table-top" filter="url(#filter7_d_747_4003)">
-<rect x="144.578" y="455.809" width="49.4667" height="10.2667" rx="2.37249" fill="#E4E4E4" shape-rendering="crispEdges"/>
+<rect x="144.578" y="459.809" width="49.4667" height="10.2667" rx="2.37249" fill="#E4E4E4" shape-rendering="crispEdges"/>
 <g id="Frame 9_4">
 <g id="carbon:folder-details-reference_4" clip-path="url(#clip4_747_4003)">
-<path id="Vector_8" d="M149.543 463.718H150.927V464.113H149.543V463.718ZM149.543 462.927H152.311V463.322H149.543V462.927ZM149.543 462.136H152.311V462.531H149.543V462.136ZM147.171 462.136V462.531H148.078L146.776 463.833L147.055 464.113L148.357 462.811V463.718H148.753V462.136H147.171ZM151.916 459.763H149.543L148.868 459.089C148.794 459.014 148.694 458.973 148.589 458.973H147.171C147.066 458.973 146.965 459.014 146.891 459.088C146.817 459.163 146.776 459.263 146.776 459.368V461.741H147.171V459.368H148.589L149.264 460.043L149.38 460.159H151.916V461.741H152.311V460.159C152.311 460.054 152.27 459.953 152.196 459.879C152.121 459.805 152.021 459.763 151.916 459.763Z" fill="#B40303"/>
+<path id="Vector_8" d="M149.543 467.718H150.927V468.113H149.543V467.718ZM149.543 466.927H152.311V467.322H149.543V466.927ZM149.543 466.136H152.311V466.531H149.543V466.136ZM147.171 466.136V466.531H148.078L146.776 467.833L147.055 468.113L148.357 466.811V467.718H148.753V466.136H147.171ZM151.916 463.763H149.543L148.868 463.089C148.794 463.014 148.694 462.973 148.589 462.973H147.171C147.066 462.973 146.965 463.014 146.891 463.088C146.817 463.163 146.776 463.263 146.776 463.368V465.741H147.171V463.368H148.589L149.264 464.043L149.38 464.159H151.916V465.741H152.311V464.159C152.311 464.054 152.27 463.953 152.196 463.879C152.121 463.805 152.021 463.763 151.916 463.763Z" fill="#B40303"/>
 </g>
-<text id="VIEW DETAILS_4" fill="#565656" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="4.74498" font-weight="600" letter-spacing="0em"><tspan x="154.732" y="463.071">VIEW DETAILS</tspan></text>
+<text id="VIEW DETAILS_4" fill="#565656" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="4.74498" font-weight="600" letter-spacing="0em"><tspan x="154.732" y="467.071">VIEW DETAILS</tspan></text>
 </g>
 </g>
 </g>
@@ -114,8 +114,8 @@
 </g>
 <g id="Group 349">
 <line id="Line 10_5" x1="222.933" y1="267.334" x2="222.933" y2="295.467" stroke-width="1.86667" stroke-linecap="square" stroke="#D0A63E"/>
-<text id="Evenness Tester 600" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="9.33333" font-weight="bold" letter-spacing="0em"><tspan x="228" y="286.246">Evenness Tester 600</tspan></text>
-<text id="To measure the unevenness, imperfections, and hairiness in yarn, roving, and sliver with single measuring head" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.6" letter-spacing="0em"><tspan x="228" y="309.036">To measure the unevenness, imperfections, </tspan><tspan x="228" y="317.036">and hairiness in yarn, roving, and sliver with </tspan><tspan x="228" y="325.036">single measuring head</tspan></text>
+<text id="Evenness Tester 600" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="10" font-weight="bold" letter-spacing="0em"><tspan x="228" y="286.985">Evenness Tester 600</tspan></text>
+<text id="To measure the unevenness, imperfections, and hairiness in yarn, roving, and sliver with single measuring head" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="7" letter-spacing="0em"><tspan x="228" y="301.045">To measure the unevenness, </tspan><tspan x="228" y="310.045">imperfections, and hairiness in </tspan><tspan x="228" y="319.045">yarn, roving, and sliver with single </tspan><tspan x="228" y="328.045">measuring head</tspan></text>
 <g id="Frame 178_5">
 <g id="button-evenness-tester-600" filter="url(#filter8_d_747_4003)">
 <rect x="228" y="334.4" width="36.3781" height="10.2808" rx="2.37249" fill="#085417" shape-rendering="crispEdges"/>
@@ -144,25 +144,25 @@
 </g>
 <g id="Group 351">
 <line id="Line 10_6" x1="228.933" y1="422.334" x2="228.933" y2="450.467" stroke-width="1.86667" stroke-linecap="square" stroke="#D0A63E"/>
-<text id="Precision CSP 777" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="9.33333" font-weight="bold" letter-spacing="0em"><tspan x="234" y="433.846">Precision CSP </tspan><tspan x="234" y="444.846">777</tspan></text>
-<text id="Computer controlled , high precision mechanical component to achieve lea strength and yarn count to calculate count strength product (CSP)" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.6" letter-spacing="0em"><tspan x="234" y="464.036">Computer controlled , high precision </tspan><tspan x="234" y="472.036">mechanical component to achieve lea </tspan><tspan x="234" y="480.036">strength and yarn count to calculate </tspan><tspan x="234" y="488.036">count strength product (CSP)</tspan></text>
+<text id="Precision CSP 777" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="10" font-weight="bold" letter-spacing="0em"><tspan x="234" y="434.585">Precision CSP </tspan><tspan x="234" y="446.585">777</tspan></text>
+<text id="Computer controlled , high precision mechanical component to achieve lea strength and yarn count to calculate count strength product (CSP)" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="7" letter-spacing="0em"><tspan x="234" y="465.045">Computer controlled , high </tspan><tspan x="234" y="474.045">precision mechanical component </tspan><tspan x="234" y="483.045">to achieve lea strength and yarn </tspan><tspan x="234" y="492.045">count to calculate count </tspan><tspan x="234" y="501.045">strength product (CSP)</tspan></text>
 <g id="Frame 178_6">
 <g id="button-precision-csp-777" filter="url(#filter11_d_747_4003)">
-<rect x="231" y="495.4" width="36.3781" height="10.2808" rx="2.37249" fill="#085417" shape-rendering="crispEdges"/>
+<rect x="231" y="506.4" width="36.3781" height="10.2808" rx="2.37249" fill="#085417" shape-rendering="crispEdges"/>
 <g id="Frame 8_6">
 <g id="boxicons:play-filled_6">
-<path id="Vector_11" d="M239.451 502.747C239.491 502.771 239.535 502.781 239.58 502.781C239.625 502.781 239.675 502.768 239.715 502.744L242.351 501.163C242.43 501.115 242.48 501.028 242.48 500.936C242.48 500.844 242.432 500.757 242.351 500.709L239.715 499.128C239.675 499.103 239.629 499.09 239.582 499.09C239.535 499.089 239.489 499.102 239.448 499.125C239.367 499.172 239.314 499.259 239.314 499.354V502.518C239.314 502.613 239.364 502.7 239.448 502.747H239.451Z" fill="white"/>
+<path id="Vector_11" d="M239.451 513.747C239.491 513.771 239.535 513.781 239.58 513.781C239.625 513.781 239.675 513.768 239.715 513.744L242.351 512.163C242.43 512.115 242.48 512.028 242.48 511.936C242.48 511.844 242.432 511.757 242.351 511.709L239.715 510.128C239.675 510.103 239.629 510.09 239.582 510.09C239.535 510.089 239.489 510.102 239.448 510.125C239.367 510.172 239.314 510.259 239.314 510.354V513.518C239.314 513.613 239.364 513.7 239.448 513.747H239.451Z" fill="white"/>
 </g>
-<text id="VIDEO_6" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="4.74498" font-weight="600" letter-spacing="0em"><tspan x="245.778" y="502.663">VIDEO</tspan></text>
+<text id="VIDEO_6" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="4.74498" font-weight="600" letter-spacing="0em"><tspan x="245.778" y="513.663">VIDEO</tspan></text>
 </g>
 </g>
 <g id="view-details-precision-csp-777" filter="url(#filter12_d_747_4003)">
-<rect x="272.045" y="495.408" width="49.4667" height="10.2667" rx="2.37249" fill="#E4E4E4" shape-rendering="crispEdges"/>
+<rect x="272.045" y="506.408" width="49.4667" height="10.2667" rx="2.37249" fill="#E4E4E4" shape-rendering="crispEdges"/>
 <g id="Frame 9_6">
 <g id="carbon:folder-details-reference_6">
-<path id="Vector_12" d="M277.01 503.317H278.394V503.713H277.01V503.317ZM277.01 502.526H279.778V502.922H277.01V502.526ZM277.01 501.736H279.778V502.131H277.01V501.736ZM274.638 501.736V502.131H275.544L274.242 503.433L274.522 503.713L275.824 502.411V503.317H276.219V501.736H274.638ZM279.383 499.363H277.01L276.335 498.688C276.261 498.614 276.161 498.572 276.056 498.572H274.638C274.533 498.572 274.432 498.614 274.358 498.688C274.284 498.762 274.242 498.863 274.242 498.968V501.34H274.638V498.968H276.056L276.731 499.643L276.847 499.759H279.383V501.34H279.778V499.759C279.778 499.654 279.736 499.553 279.662 499.479C279.588 499.405 279.488 499.363 279.383 499.363Z" fill="#B40303"/>
+<path id="Vector_12" d="M277.01 514.317H278.394V514.713H277.01V514.317ZM277.01 513.526H279.778V513.922H277.01V513.526ZM277.01 512.736H279.778V513.131H277.01V512.736ZM274.638 512.736V513.131H275.544L274.242 514.433L274.522 514.713L275.824 513.411V514.317H276.219V512.736H274.638ZM279.383 510.363H277.01L276.335 509.688C276.261 509.614 276.161 509.572 276.056 509.572H274.638C274.533 509.572 274.432 509.614 274.358 509.688C274.284 509.762 274.242 509.863 274.242 509.968V512.34H274.638V509.968H276.056L276.731 510.643L276.847 510.759H279.383V512.34H279.778V510.759C279.778 510.654 279.736 510.553 279.662 510.479C279.588 510.405 279.488 510.363 279.383 510.363Z" fill="#B40303"/>
 </g>
-<text id="VIEW DETAILS_6" fill="#565656" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="4.74498" font-weight="600" letter-spacing="0em"><tspan x="282.199" y="502.671">VIEW DETAILS</tspan></text>
+<text id="VIEW DETAILS_6" fill="#565656" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="4.74498" font-weight="600" letter-spacing="0em"><tspan x="282.199" y="513.671">VIEW DETAILS</tspan></text>
 </g>
 </g>
 </g>
@@ -216,7 +216,7 @@
 <pattern id="pattern4_747_4003" patternContentUnits="objectBoundingBox" width="1" height="1">
 <use xlink:href="#image2_747_4003" transform="matrix(0.000299424 0 0 0.000582553 -0.113221 -0.387755)"/>
 </pattern>
-<filter id="filter0_d_747_4003" x="237.13" y="187" width="38.118" height="12.1792" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<filter id="filter0_d_747_4003" x="237.13" y="185" width="38.118" height="12.1792" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
 <feFlood flood-opacity="0" result="BackgroundImageFix"/>
 <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
 <feOffset dy="1.02808"/>
@@ -226,7 +226,7 @@
 <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_747_4003"/>
 <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_747_4003" result="shape"/>
 </filter>
-<filter id="filter1_d_747_4003" x="278.175" y="187.008" width="51.2065" height="12.1656" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<filter id="filter1_d_747_4003" x="278.175" y="185.008" width="51.2065" height="12.1656" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
 <feFlood flood-opacity="0" result="BackgroundImageFix"/>
 <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
 <feOffset dy="1.02808"/>
@@ -236,7 +236,27 @@
 <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_747_4003"/>
 <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_747_4003" result="shape"/>
 </filter>
-<filter id="filter2_d_747_4003" x="110.663" y="156.801" width="38.118" height="12.1792" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<filter id="filter2_d_747_4003" x="114.072" y="155" width="40.6806" height="12.9982" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="1.09719"/>
+<feGaussianBlur stdDeviation="0.464197"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_747_4003"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_747_4003" result="shape"/>
+</filter>
+<filter id="filter3_d_747_4003" x="157.876" y="155.008" width="54.649" height="12.9826" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="1.09719"/>
+<feGaussianBlur stdDeviation="0.464197"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_747_4003"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_747_4003" result="shape"/>
+</filter>
+<filter id="filter4_d_747_4003" x="99.6633" y="306.801" width="38.118" height="12.1792" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
 <feFlood flood-opacity="0" result="BackgroundImageFix"/>
 <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
 <feOffset dy="1.02808"/>
@@ -246,27 +266,7 @@
 <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_747_4003"/>
 <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_747_4003" result="shape"/>
 </filter>
-<filter id="filter3_d_747_4003" x="151.708" y="156.809" width="51.2065" height="12.1656" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
-<feFlood flood-opacity="0" result="BackgroundImageFix"/>
-<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
-<feOffset dy="1.02808"/>
-<feGaussianBlur stdDeviation="0.434956"/>
-<feComposite in2="hardAlpha" operator="out"/>
-<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
-<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_747_4003"/>
-<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_747_4003" result="shape"/>
-</filter>
-<filter id="filter4_d_747_4003" x="99.6633" y="299.801" width="38.118" height="12.1792" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
-<feFlood flood-opacity="0" result="BackgroundImageFix"/>
-<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
-<feOffset dy="1.02808"/>
-<feGaussianBlur stdDeviation="0.434956"/>
-<feComposite in2="hardAlpha" operator="out"/>
-<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
-<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_747_4003"/>
-<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_747_4003" result="shape"/>
-</filter>
-<filter id="filter5_d_747_4003" x="140.708" y="299.809" width="51.2065" height="12.1656" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<filter id="filter5_d_747_4003" x="140.708" y="306.809" width="51.2065" height="12.1656" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
 <feFlood flood-opacity="0" result="BackgroundImageFix"/>
 <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
 <feOffset dy="1.02808"/>
@@ -279,7 +279,7 @@
 <pattern id="pattern5_747_4003" patternContentUnits="objectBoundingBox" width="1" height="1">
 <use xlink:href="#image3_747_4003" transform="matrix(0.000762195 0 0 0.000594743 0 0.143451)"/>
 </pattern>
-<filter id="filter6_d_747_4003" x="102.663" y="455.801" width="38.118" height="12.1792" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<filter id="filter6_d_747_4003" x="102.663" y="459.801" width="38.118" height="12.1792" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
 <feFlood flood-opacity="0" result="BackgroundImageFix"/>
 <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
 <feOffset dy="1.02808"/>
@@ -289,7 +289,7 @@
 <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_747_4003"/>
 <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_747_4003" result="shape"/>
 </filter>
-<filter id="filter7_d_747_4003" x="143.708" y="455.809" width="51.2065" height="12.1656" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<filter id="filter7_d_747_4003" x="143.708" y="459.809" width="51.2065" height="12.1656" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
 <feFlood flood-opacity="0" result="BackgroundImageFix"/>
 <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
 <feOffset dy="1.02808"/>
@@ -335,7 +335,7 @@
 <pattern id="pattern7_747_4003" patternContentUnits="objectBoundingBox" width="1" height="1">
 <use xlink:href="#image5_747_4003" transform="matrix(0.000869565 0 0 0.000676329 0 0.0373913)"/>
 </pattern>
-<filter id="filter11_d_747_4003" x="230.13" y="495.4" width="38.118" height="12.1792" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<filter id="filter11_d_747_4003" x="230.13" y="506.4" width="38.118" height="12.1792" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
 <feFlood flood-opacity="0" result="BackgroundImageFix"/>
 <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
 <feOffset dy="1.02808"/>
@@ -345,7 +345,7 @@
 <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_747_4003"/>
 <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_747_4003" result="shape"/>
 </filter>
-<filter id="filter12_d_747_4003" x="271.175" y="495.408" width="51.2065" height="12.1656" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<filter id="filter12_d_747_4003" x="271.175" y="506.408" width="51.2065" height="12.1656" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
 <feFlood flood-opacity="0" result="BackgroundImageFix"/>
 <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
 <feOffset dy="1.02808"/>
@@ -387,16 +387,16 @@
 <rect width="449" height="558" fill="white"/>
 </clipPath>
 <clipPath id="clip1_747_4003">
-<rect width="6.32663" height="6.32663" fill="white" transform="translate(280.847 189.381)"/>
+<rect width="6.32663" height="6.32663" fill="white" transform="translate(280.847 187.381)"/>
 </clipPath>
 <clipPath id="clip2_747_4003">
-<rect width="6.32663" height="6.32663" fill="white" transform="translate(154.38 159.182)"/>
+<rect width="6.75196" height="6.75196" fill="white" transform="translate(160.87 157.539)"/>
 </clipPath>
 <clipPath id="clip3_747_4003">
-<rect width="6.32663" height="6.32663" fill="white" transform="translate(143.38 302.182)"/>
+<rect width="6.32663" height="6.32663" fill="white" transform="translate(143.38 309.182)"/>
 </clipPath>
 <clipPath id="clip4_747_4003">
-<rect width="6.32663" height="6.32663" fill="white" transform="translate(146.38 458.182)"/>
+<rect width="6.32663" height="6.32663" fill="white" transform="translate(146.38 462.182)"/>
 </clipPath>
 <clipPath id="clip5_747_4003">
 <rect width="151" height="155" fill="white" transform="translate(316 209)"/>

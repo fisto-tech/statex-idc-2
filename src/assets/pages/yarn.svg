@@ -32,94 +32,94 @@
 <rect id="57c75da1-6be8-4cc9-be6f-dfb4fc8226cb-Photoroom 1" x="152.891" y="23" width="118" height="47" transform="rotate(21.0621 152.891 23)" fill="url(#pattern4_747_3909)"/>
 <rect id="digital catalogue  (29.7 x 21 cm)_20261123_103936_0000 1" x="19" y="12" width="74" height="38" fill="url(#pattern5_747_3909)"/>
 <line id="Line 10" x1="216.067" y1="193.601" x2="216.067" y2="221.601" stroke-width="1.86667" stroke-linecap="square" stroke="#D0A63E"/>
-<text id="Robotic Hank Analyzer with Al Software" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="9.33333" font-weight="bold" letter-spacing="0em"><tspan x="97.0312" y="204.313">Robotic Hank Analyzer </tspan><tspan x="127.592" y="215.313">with Al Software</tspan></text>
-<text id="Fully automatic hank testing machine fitted on a trolley to test near the production machine" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.6" letter-spacing="0em"><tspan x="134.527" y="236.036">Fully automatic hank testing </tspan><tspan x="121.128" y="244.036">machine fitted on a trolley to test </tspan><tspan x="132.591" y="252.036">near the production machine</tspan></text>
+<text id="Robotic Hank Analyzer with Al Software" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="10" font-weight="bold" letter-spacing="0em"><tspan x="89.3906" y="204.585">Robotic Hank Analyzer </tspan><tspan x="122.135" y="216.585">with Al Software</tspan></text>
+<text id="Fully automatic hank testing machine fitted on a trolley to test near the production machine" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="7" letter-spacing="0em"><tspan x="140.758" y="233.045">Fully automatic hank </tspan><tspan x="120.223" y="242.045">testing machine fitted on a </tspan><tspan x="135.399" y="251.045">trolley to test near the </tspan><tspan x="143.062" y="260.045">production machine</tspan></text>
 <g id="Frame 178">
 <g id="button-robotic-hank-analyzer-with-ai-software" filter="url(#filter0_d_747_3909)">
-<rect x="118" y="260.801" width="36.3781" height="10.2808" rx="2.37249" fill="#085417" shape-rendering="crispEdges"/>
+<rect x="112" y="268" width="38.8238" height="10.9719" rx="2.53199" fill="#085417" shape-rendering="crispEdges"/>
 <g id="Frame 8">
 <g id="boxicons:play-filled">
-<path id="Vector" d="M126.451 268.147C126.49 268.171 126.535 268.182 126.58 268.182C126.625 268.182 126.675 268.169 126.714 268.145L129.351 266.563C129.43 266.516 129.48 266.429 129.48 266.336C129.48 266.244 129.432 266.157 129.351 266.11L126.714 264.528C126.674 264.504 126.629 264.491 126.582 264.49C126.535 264.49 126.489 264.502 126.448 264.525C126.367 264.573 126.314 264.66 126.314 264.755V267.918C126.314 268.013 126.364 268.1 126.448 268.147H126.451Z" fill="white"/>
+<path id="Vector" d="M121.023 275.839C121.066 275.864 121.113 275.875 121.161 275.875C121.209 275.875 121.263 275.861 121.305 275.836L124.118 274.148C124.202 274.097 124.256 274.004 124.256 273.906C124.256 273.807 124.205 273.715 124.118 273.664L121.305 271.976C121.262 271.95 121.213 271.936 121.163 271.936C121.113 271.935 121.064 271.948 121.021 271.973C120.933 272.024 120.877 272.117 120.877 272.218V275.594C120.877 275.695 120.931 275.788 121.021 275.839H121.023Z" fill="white"/>
 </g>
-<text id="VIDEO" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="4.74498" font-weight="600" letter-spacing="0em"><tspan x="132.778" y="268.063">VIDEO</tspan></text>
+<text id="VIDEO" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.06397" font-weight="600" letter-spacing="0em"><tspan x="127.771" y="275.75">VIDEO</tspan></text>
 </g>
 </g>
 <g id="view-details-robotic-hank-analyzer-with-ai-software" filter="url(#filter1_d_747_3909)">
-<rect x="159.045" y="260.809" width="49.4667" height="10.2667" rx="2.37249" fill="#E4E4E4" shape-rendering="crispEdges"/>
+<rect x="155.804" y="268.008" width="52.7922" height="10.9569" rx="2.53199" fill="#E4E4E4" shape-rendering="crispEdges"/>
 <g id="Frame 9">
 <g id="carbon:folder-details-reference" clip-path="url(#clip1_747_3909)">
-<path id="Vector_2" d="M164.01 268.718H165.394V269.113H164.01V268.718ZM164.01 267.927H166.778V268.322H164.01V267.927ZM164.01 267.136H166.778V267.531H164.01V267.136ZM161.638 267.136V267.531H162.544L161.242 268.833L161.522 269.113L162.824 267.811V268.718H163.219V267.136H161.638ZM166.383 264.763H164.01L163.335 264.089C163.261 264.014 163.16 263.973 163.056 263.973H161.638C161.533 263.973 161.432 264.014 161.358 264.088C161.284 264.163 161.242 264.263 161.242 264.368V266.741H161.638V264.368H163.056L163.731 265.043L163.846 265.159H166.383V266.741H166.778V265.159C166.778 265.054 166.736 264.953 166.662 264.879C166.588 264.805 166.487 264.763 166.383 264.763Z" fill="#B40303"/>
+<path id="Vector_2" d="M161.246 276.449H162.723V276.871H161.246V276.449ZM161.246 275.605H164.2V276.027H161.246V275.605ZM161.246 274.761H164.2V275.183H161.246V274.761ZM158.714 274.761V275.183H159.682L158.292 276.572L158.591 276.871L159.98 275.481V276.449H160.402V274.761H158.714ZM163.778 272.229H161.246L160.526 271.508C160.447 271.429 160.339 271.385 160.228 271.385H158.714C158.602 271.385 158.495 271.429 158.416 271.508C158.337 271.588 158.292 271.695 158.292 271.807V274.339H158.714V271.807H160.228L160.948 272.527L161.072 272.651H163.778V274.339H164.2V272.651C164.2 272.539 164.156 272.432 164.077 272.352C163.997 272.273 163.89 272.229 163.778 272.229Z" fill="#B40303"/>
 </g>
-<text id="VIEW DETAILS" fill="#565656" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="4.74498" font-weight="600" letter-spacing="0em"><tspan x="169.199" y="268.071">VIEW DETAILS</tspan></text>
+<text id="VIEW DETAILS" fill="#565656" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.06397" font-weight="600" letter-spacing="0em"><tspan x="166.641" y="275.757">VIEW DETAILS</tspan></text>
 </g>
 </g>
 </g>
 <line id="Line 10_2" x1="229.933" y1="261.933" x2="229.933" y2="290.067" stroke-width="1.86667" stroke-linecap="square" stroke="#D0A63E"/>
-<text id="Transit hank analyzer" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="9.33333" font-weight="bold" letter-spacing="0em"><tspan x="235" y="273.846">Transit hank </tspan><tspan x="235" y="284.846">analyzer</tspan></text>
-<text id="Manual hank testing machine fitted on a trolley to test near the production machine" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.6" letter-spacing="0em"><tspan x="235" y="304.036">Manual hank testing machine fitted on a </tspan><tspan x="235" y="312.036">trolley to test near the production </tspan><tspan x="235" y="320.036">machine</tspan></text>
+<text id="Transit hank analyzer" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="10" font-weight="bold" letter-spacing="0em"><tspan x="235" y="274.585">Transit hank </tspan><tspan x="235" y="286.585">analyzer</tspan></text>
+<text id="Manual hank testing machine fitted on a trolley to test near the production machine" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="7" letter-spacing="0em"><tspan x="235" y="304.045">Manual hank testing machine </tspan><tspan x="235" y="313.045">fitted on a trolley to test near the </tspan><tspan x="235" y="322.045">production machine</tspan></text>
 <g id="Frame 178_2">
 <g id="button-transit-hank-analyzer" filter="url(#filter2_d_747_3909)">
-<rect x="235" y="329" width="36.3781" height="10.2808" rx="2.37249" fill="#085417" shape-rendering="crispEdges"/>
+<rect x="235" y="332" width="38.8238" height="10.9719" rx="2.53199" fill="#085417" shape-rendering="crispEdges"/>
 <g id="Frame 8_2">
 <g id="boxicons:play-filled_2">
-<path id="Vector_3" d="M243.451 336.347C243.491 336.37 243.535 336.381 243.58 336.381C243.625 336.381 243.675 336.368 243.715 336.344L246.351 334.762C246.43 334.715 246.48 334.628 246.48 334.536C246.48 334.443 246.432 334.356 246.351 334.309L243.715 332.727C243.675 332.703 243.629 332.69 243.582 332.689C243.535 332.689 243.489 332.701 243.448 332.725C243.367 332.772 243.314 332.859 243.314 332.954V336.117C243.314 336.212 243.364 336.299 243.448 336.347H243.451Z" fill="white"/>
+<path id="Vector_3" d="M244.023 339.839C244.066 339.864 244.113 339.875 244.161 339.875C244.209 339.875 244.263 339.861 244.305 339.836L247.118 338.148C247.202 338.097 247.256 338.004 247.256 337.906C247.256 337.807 247.205 337.715 247.118 337.664L244.305 335.976C244.262 335.95 244.213 335.936 244.163 335.936C244.113 335.935 244.064 335.948 244.021 335.973C243.933 336.024 243.877 336.117 243.877 336.218V339.594C243.877 339.695 243.931 339.788 244.021 339.839H244.023Z" fill="white"/>
 </g>
-<text id="VIDEO_2" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="4.74498" font-weight="600" letter-spacing="0em"><tspan x="249.778" y="336.263">VIDEO</tspan></text>
+<text id="VIDEO_2" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.06397" font-weight="600" letter-spacing="0em"><tspan x="250.771" y="339.75">VIDEO</tspan></text>
 </g>
 </g>
 <g id="view-details-transit-hank-analyzer" filter="url(#filter3_d_747_3909)">
-<rect x="276.045" y="329.008" width="49.4667" height="10.2667" rx="2.37249" fill="#E4E4E4" shape-rendering="crispEdges"/>
+<rect x="278.804" y="332.008" width="52.7922" height="10.9569" rx="2.53199" fill="#E4E4E4" shape-rendering="crispEdges"/>
 <g id="Frame 9_2">
 <g id="carbon:folder-details-reference_2" clip-path="url(#clip2_747_3909)">
-<path id="Vector_4" d="M281.01 336.917H282.394V337.312H281.01V336.917ZM281.01 336.126H283.778V336.521H281.01V336.126ZM281.01 335.335H283.778V335.731H281.01V335.335ZM278.638 335.335V335.731H279.544L278.242 337.033L278.522 337.312L279.824 336.01V336.917H280.219V335.335H278.638ZM283.383 332.963H281.01L280.335 332.288C280.261 332.214 280.161 332.172 280.056 332.172H278.638C278.533 332.172 278.432 332.214 278.358 332.288C278.284 332.362 278.242 332.462 278.242 332.567V334.94H278.638V332.567H280.056L280.731 333.242L280.847 333.358H283.383V334.94H283.778V333.358C283.778 333.253 283.736 333.153 283.662 333.079C283.588 333.004 283.488 332.963 283.383 332.963Z" fill="#B40303"/>
+<path id="Vector_4" d="M284.246 340.447H285.723V340.869H284.246V340.447ZM284.246 339.603H287.2V340.025H284.246V339.603ZM284.246 338.759H287.2V339.181H284.246V338.759ZM281.714 338.759V339.181H282.682L281.292 340.57L281.591 340.869L282.98 339.479V340.447H283.402V338.759H281.714ZM286.778 336.227H284.246L283.526 335.506C283.447 335.427 283.34 335.383 283.228 335.383H281.714C281.602 335.383 281.495 335.427 281.416 335.506C281.337 335.586 281.292 335.693 281.292 335.805V338.337H281.714V335.805H283.228L283.948 336.525L284.072 336.649H286.778V338.337H287.2V336.649C287.2 336.537 287.156 336.43 287.077 336.35C286.998 336.271 286.89 336.227 286.778 336.227Z" fill="#B40303"/>
 </g>
-<text id="VIEW DETAILS_2" fill="#565656" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="4.74498" font-weight="600" letter-spacing="0em"><tspan x="286.199" y="336.27">VIEW DETAILS</tspan></text>
+<text id="VIEW DETAILS_2" fill="#565656" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.06397" font-weight="600" letter-spacing="0em"><tspan x="289.641" y="339.757">VIEW DETAILS</tspan></text>
 </g>
 </g>
 </g>
 <line id="Line 10_3" x1="209.067" y1="363.601" x2="209.067" y2="391.601" stroke-width="1.86667" stroke-linecap="square" stroke="#D0A63E"/>
-<text id="Transit Hank analyzer- Micromatic" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="9.33333" font-weight="bold" letter-spacing="0em"><tspan x="91.4648" y="374.313">Transit Hank analyzer- </tspan><tspan x="145.451" y="385.313">Micromatic</tspan></text>
-<text id="Semi - automatic hank testing machine fitted on a trolley to test near the production machine." fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.6" letter-spacing="0em"><tspan x="121.807" y="406.036">Semi - automatic hank testing </tspan><tspan x="113.462" y="414.036">machine fitted on a trolley to test </tspan><tspan x="123.382" y="422.036">near the production machine.</tspan></text>
+<text id="Transit Hank analyzer- Micromatic" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="10" font-weight="bold" letter-spacing="0em"><tspan x="134.387" y="375.052">Transit Hank </tspan><tspan x="90.7741" y="387.052">analyzer- Micromatic</tspan></text>
+<text id="Semi - automatic hank testing machine fitted on a trolley to test near the production machine." fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="7" letter-spacing="0em"><tspan x="126.775" y="401.045">Semi - automatic hank </tspan><tspan x="112.557" y="410.045">testing machine fitted on a </tspan><tspan x="127.732" y="419.045">trolley to test near the </tspan><tspan x="133.468" y="428.045">production machine.</tspan></text>
 <g id="Frame 178_3">
 <g id="button-transit-hank-analyzer-micromatic" filter="url(#filter4_d_747_3909)">
-<rect x="110" y="430.801" width="36.3781" height="10.2808" rx="2.37249" fill="#085417" shape-rendering="crispEdges"/>
+<rect x="105" y="437" width="38.8238" height="10.9719" rx="2.53199" fill="#085417" shape-rendering="crispEdges"/>
 <g id="Frame 8_3">
 <g id="boxicons:play-filled_3">
-<path id="Vector_5" d="M118.451 438.147C118.49 438.171 118.535 438.182 118.58 438.182C118.625 438.182 118.675 438.169 118.714 438.145L121.351 436.563C121.43 436.516 121.48 436.429 121.48 436.336C121.48 436.244 121.432 436.157 121.351 436.11L118.714 434.528C118.674 434.504 118.629 434.491 118.582 434.49C118.535 434.49 118.489 434.502 118.448 434.525C118.367 434.573 118.314 434.66 118.314 434.755V437.918C118.314 438.013 118.364 438.1 118.448 438.147H118.451Z" fill="white"/>
+<path id="Vector_5" d="M114.023 444.839C114.066 444.864 114.113 444.875 114.161 444.875C114.209 444.875 114.262 444.861 114.305 444.836L117.118 443.148C117.202 443.097 117.256 443.004 117.256 442.906C117.256 442.807 117.205 442.715 117.118 442.664L114.305 440.976C114.262 440.95 114.213 440.936 114.163 440.936C114.113 440.935 114.064 440.948 114.021 440.973C113.933 441.024 113.877 441.117 113.877 441.218V444.594C113.877 444.695 113.931 444.788 114.021 444.839H114.023Z" fill="white"/>
 </g>
-<text id="VIDEO_3" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="4.74498" font-weight="600" letter-spacing="0em"><tspan x="124.778" y="438.063">VIDEO</tspan></text>
+<text id="VIDEO_3" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.06397" font-weight="600" letter-spacing="0em"><tspan x="120.771" y="444.75">VIDEO</tspan></text>
 </g>
 </g>
 <g id="view-details-transit-hank-analyzer-micromatic" filter="url(#filter5_d_747_3909)">
-<rect x="151.045" y="430.809" width="49.4667" height="10.2667" rx="2.37249" fill="#E4E4E4" shape-rendering="crispEdges"/>
+<rect x="148.804" y="437.008" width="52.7922" height="10.9569" rx="2.53199" fill="#E4E4E4" shape-rendering="crispEdges"/>
 <g id="Frame 9_3">
 <g id="carbon:folder-details-reference_3" clip-path="url(#clip3_747_3909)">
-<path id="Vector_6" d="M156.01 438.718H157.394V439.113H156.01V438.718ZM156.01 437.927H158.778V438.322H156.01V437.927ZM156.01 437.136H158.778V437.531H156.01V437.136ZM153.638 437.136V437.531H154.544L153.242 438.833L153.522 439.113L154.824 437.811V438.718H155.219V437.136H153.638ZM158.383 434.763H156.01L155.335 434.089C155.261 434.014 155.16 433.973 155.056 433.973H153.638C153.533 433.973 153.432 434.014 153.358 434.088C153.284 434.163 153.242 434.263 153.242 434.368V436.741H153.638V434.368H155.056L155.731 435.043L155.846 435.159H158.383V436.741H158.778V435.159C158.778 435.054 158.736 434.953 158.662 434.879C158.588 434.805 158.487 434.763 158.383 434.763Z" fill="#B40303"/>
+<path id="Vector_6" d="M154.246 445.447H155.723V445.869H154.246V445.447ZM154.246 444.603H157.2V445.025H154.246V444.603ZM154.246 443.759H157.2V444.181H154.246V443.759ZM151.714 443.759V444.181H152.682L151.292 445.57L151.591 445.869L152.98 444.479V445.447H153.402V443.759H151.714ZM156.778 441.227H154.246L153.526 440.506C153.447 440.427 153.339 440.383 153.228 440.383H151.714C151.602 440.383 151.495 440.427 151.416 440.506C151.337 440.586 151.292 440.693 151.292 440.805V443.337H151.714V440.805H153.228L153.948 441.525L154.072 441.649H156.778V443.337H157.2V441.649C157.2 441.537 157.156 441.43 157.077 441.35C156.997 441.271 156.89 441.227 156.778 441.227Z" fill="#B40303"/>
 </g>
-<text id="VIEW DETAILS_3" fill="#565656" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="4.74498" font-weight="600" letter-spacing="0em"><tspan x="161.199" y="438.071">VIEW DETAILS</tspan></text>
+<text id="VIEW DETAILS_3" fill="#565656" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.06397" font-weight="600" letter-spacing="0em"><tspan x="159.641" y="444.757">VIEW DETAILS</tspan></text>
 </g>
 </g>
 </g>
-<line id="Line 10_4" x1="222.933" y1="431.933" x2="222.933" y2="460.067" stroke-width="1.86667" stroke-linecap="square" stroke="#D0A63E"/>
-<text id="Micromatic Wrap Block" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="9.33333" font-weight="bold" letter-spacing="0em"><tspan x="228" y="443.846">Micromatic Wrap </tspan><tspan x="228" y="454.846">Block</tspan></text>
-<text id="Semi-automatic wrap block to measure sliver and roving for hank testing." fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.6" letter-spacing="0em"><tspan x="228" y="474.036">Semi-automatic wrap block to measure sliver and roving for </tspan><tspan x="228" y="482.036">hank testing.</tspan></text>
+<line id="Line 10_4" x1="222.933" y1="437.933" x2="222.933" y2="466.067" stroke-width="1.86667" stroke-linecap="square" stroke="#D0A63E"/>
+<text id="Micromatic Wrap Block" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="9.33333" font-weight="bold" letter-spacing="0em"><tspan x="228" y="449.846">Micromatic Wrap </tspan><tspan x="228" y="460.846">Block</tspan></text>
+<text id="Semi-automatic wrap block to measure sliver and roving for hank testing." fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="7" letter-spacing="0em"><tspan x="228" y="479.045">Semi-automatic wrap block to measure sliver and </tspan><tspan x="228" y="488.045">roving for hank testing.</tspan></text>
 <g id="Frame 178_4">
 <g id="button-micromatic-wrap-block" filter="url(#filter6_d_747_3909)">
-<rect x="228" y="499" width="36.3781" height="10.2808" rx="2.37249" fill="#085417" shape-rendering="crispEdges"/>
+<rect x="229" y="499" width="38.8238" height="10.9719" rx="2.53199" fill="#085417" shape-rendering="crispEdges"/>
 <g id="Frame 8_4">
 <g id="boxicons:play-filled_4">
-<path id="Vector_7" d="M236.451 506.347C236.491 506.37 236.535 506.381 236.58 506.381C236.625 506.381 236.675 506.368 236.715 506.344L239.351 504.762C239.43 504.715 239.48 504.628 239.48 504.536C239.48 504.443 239.432 504.356 239.351 504.309L236.715 502.727C236.675 502.703 236.629 502.69 236.582 502.689C236.535 502.689 236.489 502.701 236.448 502.725C236.367 502.772 236.314 502.859 236.314 502.954V506.117C236.314 506.212 236.364 506.299 236.448 506.347H236.451Z" fill="white"/>
+<path id="Vector_7" d="M238.023 506.841C238.066 506.866 238.113 506.877 238.161 506.877C238.209 506.877 238.262 506.863 238.305 506.838L241.118 505.15C241.202 505.099 241.256 505.006 241.256 504.908C241.256 504.809 241.205 504.717 241.118 504.666L238.305 502.978C238.262 502.952 238.213 502.938 238.163 502.938C238.113 502.937 238.064 502.95 238.021 502.975C237.933 503.026 237.877 503.119 237.877 503.22V506.596C237.877 506.697 237.931 506.79 238.021 506.841H238.023Z" fill="white"/>
 </g>
-<text id="VIDEO_4" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="4.74498" font-weight="600" letter-spacing="0em"><tspan x="242.778" y="506.263">VIDEO</tspan></text>
+<text id="VIDEO_4" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.06397" font-weight="600" letter-spacing="0em"><tspan x="244.771" y="506.75">VIDEO</tspan></text>
 </g>
 </g>
 <g id="view-details-micromatic-wrap-block" filter="url(#filter7_d_747_3909)">
-<rect x="269.045" y="499.008" width="49.4667" height="10.2667" rx="2.37249" fill="#E4E4E4" shape-rendering="crispEdges"/>
+<rect x="272.804" y="499.008" width="52.7922" height="10.9569" rx="2.53199" fill="#E4E4E4" shape-rendering="crispEdges"/>
 <g id="Frame 9_4">
 <g id="carbon:folder-details-reference_4" clip-path="url(#clip4_747_3909)">
-<path id="Vector_8" d="M274.01 506.917H275.394V507.312H274.01V506.917ZM274.01 506.126H276.778V506.521H274.01V506.126ZM274.01 505.335H276.778V505.731H274.01V505.335ZM271.638 505.335V505.731H272.544L271.242 507.033L271.522 507.312L272.824 506.01V506.917H273.219V505.335H271.638ZM276.383 502.963H274.01L273.335 502.288C273.261 502.214 273.161 502.172 273.056 502.172H271.638C271.533 502.172 271.432 502.214 271.358 502.288C271.284 502.362 271.242 502.462 271.242 502.567V504.94H271.638V502.567H273.056L273.731 503.242L273.847 503.358H276.383V504.94H276.778V503.358C276.778 503.253 276.736 503.153 276.662 503.079C276.588 503.004 276.488 502.963 276.383 502.963Z" fill="#B40303"/>
+<path id="Vector_8" d="M278.246 507.447H279.723V507.869H278.246V507.447ZM278.246 506.603H281.2V507.025H278.246V506.603ZM278.246 505.759H281.2V506.181H278.246V505.759ZM275.714 505.759V506.181H276.682L275.292 507.57L275.591 507.869L276.98 506.479V507.447H277.402V505.759H275.714ZM280.778 503.227H278.246L277.526 502.506C277.447 502.427 277.339 502.383 277.228 502.383H275.714C275.602 502.383 275.495 502.427 275.416 502.506C275.337 502.586 275.292 502.693 275.292 502.805V505.337H275.714V502.805H277.228L277.948 503.525L278.072 503.649H280.778V505.337H281.2V503.649C281.2 503.537 281.156 503.43 281.077 503.35C280.997 503.271 280.89 503.227 280.778 503.227Z" fill="#B40303"/>
 </g>
-<text id="VIEW DETAILS_4" fill="#565656" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="4.74498" font-weight="600" letter-spacing="0em"><tspan x="279.199" y="506.27">VIEW DETAILS</tspan></text>
+<text id="VIEW DETAILS_4" fill="#565656" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.06397" font-weight="600" letter-spacing="0em"><tspan x="283.641" y="506.757">VIEW DETAILS</tspan></text>
 </g>
 </g>
 </g>
@@ -152,7 +152,7 @@
 </g>
 </g>
 <g id="Frame 198">
-<rect id="OK 2_3" x="300" y="359" width="130" height="94" fill="url(#pattern9_747_3909)"/>
+<rect id="OK 2_3" x="300" y="365" width="130" height="94" fill="url(#pattern9_747_3909)"/>
 </g>
 <g id="image 340" filter="url(#filter11_d_747_3909)">
 <rect x="246" y="-20" width="203" height="200" fill="url(#pattern10_747_3909)" shape-rendering="crispEdges"/>
@@ -177,81 +177,81 @@
 <pattern id="pattern5_747_3909" patternContentUnits="objectBoundingBox" width="1" height="1">
 <use xlink:href="#image3_747_3909" transform="matrix(0.000299424 0 0 0.000582553 -0.113221 -0.387755)"/>
 </pattern>
-<filter id="filter0_d_747_3909" x="117.13" y="260.801" width="38.118" height="12.1792" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<filter id="filter0_d_747_3909" x="111.072" y="268" width="40.6805" height="12.9982" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
 <feFlood flood-opacity="0" result="BackgroundImageFix"/>
 <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
-<feOffset dy="1.02808"/>
-<feGaussianBlur stdDeviation="0.434956"/>
+<feOffset dy="1.09719"/>
+<feGaussianBlur stdDeviation="0.464197"/>
 <feComposite in2="hardAlpha" operator="out"/>
 <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
 <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_747_3909"/>
 <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_747_3909" result="shape"/>
 </filter>
-<filter id="filter1_d_747_3909" x="158.175" y="260.809" width="51.2065" height="12.1656" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<filter id="filter1_d_747_3909" x="154.876" y="268.008" width="54.649" height="12.9826" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
 <feFlood flood-opacity="0" result="BackgroundImageFix"/>
 <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
-<feOffset dy="1.02808"/>
-<feGaussianBlur stdDeviation="0.434956"/>
+<feOffset dy="1.09719"/>
+<feGaussianBlur stdDeviation="0.464197"/>
 <feComposite in2="hardAlpha" operator="out"/>
 <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
 <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_747_3909"/>
 <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_747_3909" result="shape"/>
 </filter>
-<filter id="filter2_d_747_3909" x="234.13" y="329" width="38.118" height="12.1792" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<filter id="filter2_d_747_3909" x="234.072" y="332" width="40.6805" height="12.9982" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
 <feFlood flood-opacity="0" result="BackgroundImageFix"/>
 <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
-<feOffset dy="1.02808"/>
-<feGaussianBlur stdDeviation="0.434956"/>
+<feOffset dy="1.09719"/>
+<feGaussianBlur stdDeviation="0.464197"/>
 <feComposite in2="hardAlpha" operator="out"/>
 <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
 <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_747_3909"/>
 <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_747_3909" result="shape"/>
 </filter>
-<filter id="filter3_d_747_3909" x="275.175" y="329.008" width="51.2065" height="12.1656" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<filter id="filter3_d_747_3909" x="277.876" y="332.008" width="54.649" height="12.9826" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
 <feFlood flood-opacity="0" result="BackgroundImageFix"/>
 <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
-<feOffset dy="1.02808"/>
-<feGaussianBlur stdDeviation="0.434956"/>
+<feOffset dy="1.09719"/>
+<feGaussianBlur stdDeviation="0.464197"/>
 <feComposite in2="hardAlpha" operator="out"/>
 <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
 <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_747_3909"/>
 <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_747_3909" result="shape"/>
 </filter>
-<filter id="filter4_d_747_3909" x="109.13" y="430.801" width="38.118" height="12.1792" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<filter id="filter4_d_747_3909" x="104.072" y="437" width="40.6805" height="12.9982" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
 <feFlood flood-opacity="0" result="BackgroundImageFix"/>
 <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
-<feOffset dy="1.02808"/>
-<feGaussianBlur stdDeviation="0.434956"/>
+<feOffset dy="1.09719"/>
+<feGaussianBlur stdDeviation="0.464197"/>
 <feComposite in2="hardAlpha" operator="out"/>
 <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
 <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_747_3909"/>
 <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_747_3909" result="shape"/>
 </filter>
-<filter id="filter5_d_747_3909" x="150.175" y="430.809" width="51.2065" height="12.1656" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<filter id="filter5_d_747_3909" x="147.876" y="437.008" width="54.649" height="12.9826" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
 <feFlood flood-opacity="0" result="BackgroundImageFix"/>
 <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
-<feOffset dy="1.02808"/>
-<feGaussianBlur stdDeviation="0.434956"/>
+<feOffset dy="1.09719"/>
+<feGaussianBlur stdDeviation="0.464197"/>
 <feComposite in2="hardAlpha" operator="out"/>
 <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
 <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_747_3909"/>
 <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_747_3909" result="shape"/>
 </filter>
-<filter id="filter6_d_747_3909" x="227.13" y="499" width="38.118" height="12.1792" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<filter id="filter6_d_747_3909" x="228.072" y="499" width="40.6805" height="12.9982" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
 <feFlood flood-opacity="0" result="BackgroundImageFix"/>
 <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
-<feOffset dy="1.02808"/>
-<feGaussianBlur stdDeviation="0.434956"/>
+<feOffset dy="1.09719"/>
+<feGaussianBlur stdDeviation="0.464197"/>
 <feComposite in2="hardAlpha" operator="out"/>
 <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
 <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_747_3909"/>
 <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_747_3909" result="shape"/>
 </filter>
-<filter id="filter7_d_747_3909" x="268.175" y="499.008" width="51.2065" height="12.1656" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<filter id="filter7_d_747_3909" x="271.876" y="499.008" width="54.649" height="12.9826" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
 <feFlood flood-opacity="0" result="BackgroundImageFix"/>
 <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
-<feOffset dy="1.02808"/>
-<feGaussianBlur stdDeviation="0.434956"/>
+<feOffset dy="1.09719"/>
+<feGaussianBlur stdDeviation="0.464197"/>
 <feComposite in2="hardAlpha" operator="out"/>
 <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
 <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_747_3909"/>
@@ -316,16 +316,16 @@
 <rect width="449" height="558" fill="white"/>
 </clipPath>
 <clipPath id="clip1_747_3909">
-<rect width="6.32663" height="6.32663" fill="white" transform="translate(160.847 263.182)"/>
+<rect width="6.75196" height="6.75196" fill="white" transform="translate(157.87 270.539)"/>
 </clipPath>
 <clipPath id="clip2_747_3909">
-<rect width="6.32663" height="6.32663" fill="white" transform="translate(277.847 331.381)"/>
+<rect width="6.75196" height="6.75196" fill="white" transform="translate(280.87 334.539)"/>
 </clipPath>
 <clipPath id="clip3_747_3909">
-<rect width="6.32663" height="6.32663" fill="white" transform="translate(152.847 433.182)"/>
+<rect width="6.75196" height="6.75196" fill="white" transform="translate(150.87 439.539)"/>
 </clipPath>
 <clipPath id="clip4_747_3909">
-<rect width="6.32663" height="6.32663" fill="white" transform="translate(270.847 501.381)"/>
+<rect width="6.75196" height="6.75196" fill="white" transform="translate(274.87 501.539)"/>
 </clipPath>
 <clipPath id="clip5_747_3909">
 <rect width="151" height="155" fill="white" transform="translate(-16 172)"/>

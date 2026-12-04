@@ -256,7 +256,9 @@ button { font-family: inherit; }
   display: flex;
   align-items: stretch;
   border-radius: 0; /* No border-radius on the overall book */
-  filter: drop-shadow(0 38px 56px rgba(3, 14, 26, 0.56));
+  filter:
+    drop-shadow(0 44px 72px rgba(2, 10, 20, 0.78))
+    drop-shadow(0 16px 28px rgba(2, 10, 20, 0.48));
 }
 
 /* the two visible halves — crisp 90deg corners (border-radius: 0) */
@@ -309,7 +311,9 @@ button { font-family: inherit; }
   inset: 0;
   pointer-events: none;
   z-index: 3;
-  box-shadow: inset 0 0 0 1px rgba(8, 33, 58, 0.08);
+  box-shadow:
+    inset 0 0 0 1px rgba(8, 33, 58, 0.14),
+    0 24px 48px rgba(2, 10, 20, 0.55);
   border-radius: 0;
 }
 
@@ -829,11 +833,9 @@ button { font-family: inherit; }
 @keyframes svgRevealGroup {
   0% {
     opacity: 0;
-    transform: translateY(24px) scale(0.93);
   }
   100% {
     opacity: 1;
-    transform: translateY(0) scale(1);
   }
 }
 
