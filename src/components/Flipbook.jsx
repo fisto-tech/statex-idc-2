@@ -193,10 +193,14 @@ export default function Flipbook({
     return () => clearTimeout(t);
   }, [focusGroup]);
 
-  // Reset pan when zoom returns to 1
+  // Reset pan when zoom returns to 1, and disable turn.js corner drag/flip while zoomed
   useEffect(() => {
     if (zoom <= 1) {
       setPan({ x: 0, y: 0 });
+    }
+    const $el = $(turnContainerRef.current);
+    if (isTurnInitRef.current && $el.length && $el.turn('is')) {
+      $el.turn('disable', zoom > 1);
     }
   }, [zoom]);
 

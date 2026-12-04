@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { IconShare, IconZoomIn, IconZoomOut } from './icons';
 
 const ZOOM_MIN = 0.5;
@@ -15,6 +15,9 @@ export default function ImagePopupModal({
 }) {
   const [zoom, setZoom] = useState(1);
   const [loading, setLoading] = useState(true);
+  const [dragging, setDragging] = useState(false);
+  const stageRef = useRef(null);
+  const dragState = useRef({ active: false, startX: 0, startY: 0, scrollLeft: 0, scrollTop: 0 });
 
   useEffect(() => {
     if (open) {
@@ -32,10 +35,21 @@ export default function ImagePopupModal({
       else if (e.key === '0') setZoom(1);
     };
     window.addEventListener('keydown', onKey);
-    const images = Array.isArray(svgSrc) ? svgSrc.filter(Boolean) : svgSrc ? [svgSrc] : [];
-  const isMultiImage = images.length > 1;
-
-  return () => window.removeEventListener('keydown', onKey);
+    const onWheel = (e) => {
+      if (!e.ctrlKey && !e.metaKey) return;
+      e.preventDefault();
+      e.stopPropagation();
+      if (e.deltaY < 0) {
+        setZoom((z) => Math.min(ZOOM_MAX, +(z + ZOOM_STEP).toFixed(2)));
+      } else if (e.deltaY > 0) {
+        setZoom((z) => Math.max(ZOOM_MIN, +(z - ZOOM_STEP).toFixed(2)));
+      }
+    };
+    window.addEventListener('wheel', onWheel, { passive: false, capture: true });
+    return () => {
+      window.removeEventListener('keydown', onKey);
+      window.removeEventListener('wheel', onWheel, { capture: true });
+    };
   }, [open, onClose]);
 
   if (!open) return null;
@@ -96,8 +110,40 @@ export default function ImagePopupModal({
       </button>
 
       <div
+        ref={stageRef}
         className="image-modal__stage"
-        style={isMultiImage ? { alignItems: 'flex-start', overflowY: 'auto', paddingTop: '24px', paddingBottom: '96px' } : undefined}
+        style={{
+          overflow: zoom > 1 || isMultiImage ? 'auto' : 'hidden',
+          alignItems: zoom > 1 || isMultiImage ? 'flex-start' : 'center',
+          justifyContent: zoom > 1 ? 'flex-start' : 'center',
+          ...(isMultiImage ? { overflowY: 'auto', paddingTop: '24px', paddingBottom: '96px' } : {}),
+          ...(zoom > 1 ? { cursor: dragging ? 'grabbing' : 'grab' } : {}),
+        }}
+        onMouseDown={(e) => {
+          if (zoom <= 1 || !stageRef.current) return;
+          dragState.current = {
+            active: true,
+            startX: e.clientX,
+            startY: e.clientY,
+            scrollLeft: stageRef.current.scrollLeft,
+            scrollTop: stageRef.current.scrollTop,
+          };
+          setDragging(true);
+        }}
+        onMouseMove={(e) => {
+          if (!dragState.current.active || !stageRef.current) return;
+          e.preventDefault();
+          stageRef.current.scrollLeft = dragState.current.scrollLeft - (e.clientX - dragState.current.startX);
+          stageRef.current.scrollTop = dragState.current.scrollTop - (e.clientY - dragState.current.startY);
+        }}
+        onMouseUp={() => {
+          dragState.current.active = false;
+          setDragging(false);
+        }}
+        onMouseLeave={() => {
+          dragState.current.active = false;
+          setDragging(false);
+        }}
         onClick={(e) => {
           if (e.target === e.currentTarget) onClose();
         }}
@@ -105,8 +151,9 @@ export default function ImagePopupModal({
         <div
           className="image-modal__canvas"
           style={{
-            transform: `scale(${zoom})`,
-            ...(isMultiImage ? { display: 'flex', flexDirection: 'column', gap: '16px', alignItems: 'center', transformOrigin: 'top center' } : {}),
+            zoom: zoom,
+            margin: 'auto',
+            ...(isMultiImage ? { display: 'flex', flexDirection: 'column', gap: '16px', alignItems: 'center' } : {}),
           }}
         >
           {loading && (

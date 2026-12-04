@@ -213,15 +213,20 @@ export default function App() {
   // Autoplay interval
   useEffect(() => {
     if (!autoplay) return;
-    const id = setInterval(() => {
+    const step = () => {
       if (flip.isAnimating || zoom !== 1) return;
       if (flip.canNext) {
         flip.next('br');
       } else {
         flip.reset();
       }
-    }, AUTOPLAY_MS);
-    return () => clearInterval(id);
+    };
+    const firstId = setTimeout(step, 1000);
+    const id = setInterval(step, AUTOPLAY_MS);
+    return () => {
+      clearTimeout(firstId);
+      clearInterval(id);
+    };
   }, [autoplay, flip, zoom]);
 
   // Keyboard shortcuts
@@ -272,6 +277,21 @@ export default function App() {
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
   }, [tocOpen, shareOpen, flip, zoom, showToast]);
+
+  // Ctrl/Cmd + mouse wheel adjusts IDC zoom instead of browser zoom
+  useEffect(() => {
+    const onWheel = (e) => {
+      if (!e.ctrlKey && !e.metaKey) return;
+      e.preventDefault();
+      if (e.deltaY < 0) {
+        setZoom((z) => Math.min(ZOOM_MAX, +(z + ZOOM_STEP).toFixed(2)));
+      } else if (e.deltaY > 0) {
+        setZoom((z) => Math.max(ZOOM_MIN, +(z - ZOOM_STEP).toFixed(2)));
+      }
+    };
+    window.addEventListener('wheel', onWheel, { passive: false });
+    return () => window.removeEventListener('wheel', onWheel);
+  }, []);
 
   const zoomIn = () =>
     setZoom((z) => Math.min(ZOOM_MAX, +(z + ZOOM_STEP).toFixed(2)));
@@ -362,6 +382,18 @@ export default function App() {
           <button
             type="button"
             className="tool tool--icon"
+            onClick={() => setTocOpen(true)}
+            aria-haspopup="dialog"
+            aria-expanded={tocOpen}
+            title="Table of contents"
+            aria-label="Table of contents"
+          >
+            <IconMenu />
+          </button>
+
+          <button
+            type="button"
+            className="tool tool--icon"
             onClick={() => {
               setAutoplay(false);
               flip.goToPage(0);
@@ -406,18 +438,6 @@ export default function App() {
               <polyline points="13 17 18 12 13 7" />
               <polyline points="6 17 11 12 6 7" />
             </svg>
-          </button>
-
-          <button
-            type="button"
-            className="tool tool--icon"
-            onClick={() => setTocOpen(true)}
-            aria-haspopup="dialog"
-            aria-expanded={tocOpen}
-            title="Table of contents"
-            aria-label="Table of contents"
-          >
-            <IconMenu />
           </button>
 
           <button
@@ -626,12 +646,12 @@ export default function App() {
           <button
             type="button"
             className="tool tool--icon"
-            onClick={zoomIn}
-            disabled={zoom >= ZOOM_MAX}
-            aria-label="Zoom in"
-            title="Zoom in (+)"
+            onClick={zoomOut}
+            disabled={zoom <= ZOOM_MIN}
+            aria-label="Zoom out"
+            title="Zoom out (-)"
           >
-            <IconZoomIn />
+            <IconZoomOut />
           </button>
           <button
             type="button"
@@ -645,12 +665,12 @@ export default function App() {
           <button
             type="button"
             className="tool tool--icon"
-            onClick={zoomOut}
-            disabled={zoom <= ZOOM_MIN}
-            aria-label="Zoom out"
-            title="Zoom out (-)"
+            onClick={zoomIn}
+            disabled={zoom >= ZOOM_MAX}
+            aria-label="Zoom in"
+            title="Zoom in (+)"
           >
-            <IconZoomOut />
+            <IconZoomIn />
           </button>
         </div>
       </div>
