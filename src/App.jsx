@@ -470,6 +470,19 @@ export default function App() {
             className="tool"
             value={autoplayMs}
             onChange={(e) => {
+              if (e.target.value === 'custom') {
+                const raw = window.prompt('Enter autoplay interval in seconds (1 - 60):', String(autoplayMs / 1000));
+                if (raw === null) return;
+                const secs = Number(raw);
+                if (!Number.isFinite(secs) || secs < 1 || secs > 60) {
+                  showToast('Please enter a number between 1 and 60 seconds');
+                  return;
+                }
+                const nextMs = Math.round(secs * 1000);
+                setAutoplayMs(nextMs);
+                showToast(`Autoplay timer: ${secs}s`);
+                return;
+              }
               const nextMs = Number(e.target.value);
               setAutoplayMs(nextMs);
               showToast(`Autoplay timer: ${nextMs / 1000}s`);
@@ -489,6 +502,14 @@ export default function App() {
                 {opt.label}
               </option>
             ))}
+            {!AUTOPLAY_OPTIONS.some((opt) => opt.ms === autoplayMs) && (
+              <option value={autoplayMs} style={{ color: '#111827' }}>
+                {autoplayMs / 1000}s
+              </option>
+            )}
+            <option value="custom" style={{ color: '#111827' }}>
+              Custom…
+            </option>
           </select>
 
           <button
