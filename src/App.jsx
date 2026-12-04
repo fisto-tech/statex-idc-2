@@ -79,13 +79,7 @@ export default function App() {
   const [bgmOn, setBgmOn] = useState(false);
   const [isFullscreen, setIsFullscreen] = useState(false);
   const bgmRef = useRef(null);
-  const [autoplay, setAutoplay] = useState(() => {
-    try {
-      return localStorage.getItem('statex_autoplay') === 'true';
-    } catch {
-      return false;
-    }
-  });
+  const [autoplay, setAutoplay] = useState(false);
   const [autoplayMs, setAutoplayMs] = useState(() => {
     try {
       const saved = Number(localStorage.getItem('statex_autoplay_ms'));
@@ -238,15 +232,7 @@ export default function App() {
     }));
   }, [pages]);
 
-  // Persist autoplay state and timer to localStorage
-  useEffect(() => {
-    try {
-      localStorage.setItem('statex_autoplay', String(autoplay));
-    } catch {
-      // ignore storage errors
-    }
-  }, [autoplay]);
-
+  // Persist autoplay timer to localStorage
   useEffect(() => {
     try {
       localStorage.setItem('statex_autoplay_ms', String(autoplayMs));
