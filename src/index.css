@@ -971,7 +971,7 @@ button { font-family: inherit; }
   position: absolute;
   left: 50%;
   transform: translateX(-50%);
-  height: 44px;
+  height: 48px;
   width: auto;
   object-fit: contain;
   display: block;
@@ -1638,7 +1638,7 @@ button { font-family: inherit; }
 }
 
 .share-card__close {
-  width: 48px;
+  width: 30px;
   height: 30px;
   border-radius: 50%;
   border: 0;

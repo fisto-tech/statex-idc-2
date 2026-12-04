@@ -368,10 +368,7 @@ export default function App() {
     }
   };
 
-  const shareUrl = useMemo(() => {
-    if (typeof window === 'undefined') return catalogue.link;
-    return window.location.href;
-  }, []);
+  const shareUrl = 'https://statexengg.com/DigitalCatalogue/';
 
   return (
     <div className="app">

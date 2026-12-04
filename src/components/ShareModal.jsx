@@ -23,7 +23,7 @@ export default function ShareModal({ open, onClose, url, title, description, toa
     if (!open) setCopied(false);
   }, [open]);
 
-  const pageUrl = url || (typeof window !== 'undefined' ? window.location.href : '');
+  const pageUrl = url || 'https://statexengg.com/DigitalCatalogue/';
   const text = `${title} — ${description}`;
   const enc = encodeURIComponent;
 
