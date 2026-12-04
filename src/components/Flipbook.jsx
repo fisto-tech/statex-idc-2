@@ -342,6 +342,7 @@ export default function Flipbook({
                   revealTrigger={revealCount}
                   onNavigatePage={(pageIndex) => flip.goToPage(pageIndex)}
                   onOpenPopup={() => setPopupOpen(true)}
+                  onReady={idx === 0 ? () => window.__finishPreloader?.() : undefined}
                   style={{ width: '100%', height: '100%', position: 'absolute', inset: 0 }}
                 />
               </div>

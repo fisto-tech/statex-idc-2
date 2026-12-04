@@ -440,11 +440,13 @@
           }, 260);
         }
 
+        window.__finishPreloader = finishPreloader;
+
+        // Safety fallback in case first page takes too long
         if (document.readyState === 'complete') {
-          finishPreloader();
+          setTimeout(finishPreloader, 8000);
         } else {
-          window.addEventListener('load', finishPreloader, { once: true });
-          setTimeout(finishPreloader, 4500);
+          window.addEventListener('load', () => setTimeout(finishPreloader, 8000), { once: true });
         }
       })();
     </script>
