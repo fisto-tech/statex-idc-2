@@ -595,7 +595,7 @@ export default function App() {
                 }}
               >
                 <span className="mobile-menu__icon">
-                  {isFullscreen ? <IconFullscreenExit /> : <IconFullscreen />}
+                  {isFullscreen ? <IconExitFullscreen /> : <IconFullscreen />}
                 </span>
                 <span className="mobile-menu__label">Fullscreen</span>
                 <span className={`mobile-menu__pill ${isFullscreen ? 'is-on' : ''}`}>
