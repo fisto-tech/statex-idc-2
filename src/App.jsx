@@ -27,7 +27,14 @@ import {
 const ZOOM_MIN = 0.75;
 const ZOOM_MAX = 2.25;
 const ZOOM_STEP = 0.25;
-const AUTOPLAY_MS = 3200;
+const DEFAULT_AUTOPLAY_MS = 3200;
+const AUTOPLAY_OPTIONS = [
+  { label: '2s', ms: 2000 },
+  { label: '3s', ms: 3200 },
+  { label: '5s', ms: 5000 },
+  { label: '8s', ms: 8000 },
+  { label: '10s', ms: 10000 },
+];
 
 export default function App() {
   const [pages] = useState(() => catalogue.pages);
@@ -72,7 +79,21 @@ export default function App() {
   const [bgmOn, setBgmOn] = useState(false);
   const [isFullscreen, setIsFullscreen] = useState(false);
   const bgmRef = useRef(null);
-  const [autoplay, setAutoplay] = useState(false);
+  const [autoplay, setAutoplay] = useState(() => {
+    try {
+      return localStorage.getItem('statex_autoplay') === 'true';
+    } catch {
+      return false;
+    }
+  });
+  const [autoplayMs, setAutoplayMs] = useState(() => {
+    try {
+      const saved = Number(localStorage.getItem('statex_autoplay_ms'));
+      return saved >= 1000 ? saved : DEFAULT_AUTOPLAY_MS;
+    } catch {
+      return DEFAULT_AUTOPLAY_MS;
+    }
+  });
   const [zoom, setZoom] = useState(1);
   const [focusGroup, setFocusGroup] = useState(null);
   const [toastMsg, setToastMsg] = useState(null);
@@ -217,6 +238,23 @@ export default function App() {
     }));
   }, [pages]);
 
+  // Persist autoplay state and timer to localStorage
+  useEffect(() => {
+    try {
+      localStorage.setItem('statex_autoplay', String(autoplay));
+    } catch {
+      // ignore storage errors
+    }
+  }, [autoplay]);
+
+  useEffect(() => {
+    try {
+      localStorage.setItem('statex_autoplay_ms', String(autoplayMs));
+    } catch {
+      // ignore storage errors
+    }
+  }, [autoplayMs]);
+
   // Autoplay interval
   useEffect(() => {
     if (!autoplay) return;
@@ -229,12 +267,12 @@ export default function App() {
       }
     };
     const firstId = setTimeout(step, 1000);
-    const id = setInterval(step, AUTOPLAY_MS);
+    const id = setInterval(step, autoplayMs);
     return () => {
       clearTimeout(firstId);
       clearInterval(id);
     };
-  }, [autoplay, flip, zoom]);
+  }, [autoplay, autoplayMs, flip, zoom]);
 
   // Keyboard shortcuts
   useEffect(() => {
@@ -427,6 +465,31 @@ export default function App() {
           >
             {autoplay ? <IconPause /> : <IconPlay />}
           </button>
+
+          <select
+            className="tool"
+            value={autoplayMs}
+            onChange={(e) => {
+              const nextMs = Number(e.target.value);
+              setAutoplayMs(nextMs);
+              showToast(`Autoplay timer: ${nextMs / 1000}s`);
+            }}
+            title="Autoplay timer"
+            aria-label="Autoplay timer"
+            style={{
+              width: 'auto',
+              padding: '0 6px',
+              fontSize: '11px',
+              fontWeight: 600,
+              cursor: 'pointer',
+            }}
+          >
+            {AUTOPLAY_OPTIONS.map((opt) => (
+              <option key={opt.ms} value={opt.ms} style={{ color: '#111827' }}>
+                {opt.label}
+              </option>
+            ))}
+          </select>
 
           <button
             type="button"
