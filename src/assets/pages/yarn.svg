@@ -33,7 +33,7 @@
 <rect id="digital catalogue  (29.7 x 21 cm)_20261123_103936_0000 1" x="19" y="12" width="74" height="38" fill="url(#pattern5_747_3909)"/>
 <line id="Line 10" x1="216.067" y1="193.601" x2="216.067" y2="221.601" stroke-width="1.86667" stroke-linecap="square" stroke="#D0A63E"/>
 <g id="statex-robotic-hank-analyzer-with-ai-software-product-text">
-<text id="Robotic Hank Analyzer with Al Software" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="10" font-weight="bold" letter-spacing="0em"><tspan x="89.3906" y="204.585">Robotic Hank Analyzer </tspan><tspan x="122.135" y="216.585">with Al Software</tspan></text>
+<text id="Robotic Hank Analyzer with Al Software" fill="#FFCC00" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="10" font-weight="bold" letter-spacing="0em"><tspan x="89.3906" y="204.585">Robotic Hank Analyzer </tspan><tspan x="122.154" y="216.585">with Al Software</tspan></text>
 <text id="Fully automatic hank testing machine fitted on a trolley to test near the production machine" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="7" letter-spacing="0em"><tspan x="140.758" y="233.045">Fully automatic hank </tspan><tspan x="120.223" y="242.045">testing machine fitted on a </tspan><tspan x="135.399" y="251.045">trolley to test near the </tspan><tspan x="143.062" y="260.045">production machine</tspan></text>
 </g>
 <g id="Frame 178">
@@ -41,24 +41,24 @@
 <rect x="112" y="268" width="38.8238" height="10.9719" rx="2.53199" fill="#085417" shape-rendering="crispEdges"/>
 <g id="Frame 8">
 <g id="boxicons:play-filled">
-<path id="Vector" d="M121.023 275.839C121.066 275.864 121.113 275.875 121.161 275.875C121.209 275.875 121.263 275.861 121.305 275.836L124.118 274.148C124.202 274.097 124.256 274.004 124.256 273.906C124.256 273.807 124.205 273.715 124.118 273.664L121.305 271.976C121.262 271.95 121.213 271.936 121.163 271.936C121.113 271.935 121.064 271.948 121.021 271.973C120.933 272.024 120.877 272.117 120.877 272.218V275.594C120.877 275.695 120.931 275.788 121.021 275.839H121.023Z" fill="white"/>
+<path id="Vector" d="M121.023 275.417C121.066 275.442 121.113 275.453 121.161 275.453C121.209 275.453 121.263 275.439 121.305 275.414L124.118 273.726C124.202 273.675 124.256 273.582 124.256 273.484C124.256 273.386 124.205 273.293 124.118 273.242L121.305 271.554C121.262 271.528 121.213 271.514 121.163 271.514C121.113 271.513 121.064 271.526 121.021 271.551C120.933 271.602 120.877 271.695 120.877 271.796V275.172C120.877 275.273 120.931 275.366 121.021 275.417H121.023Z" fill="white"/>
 </g>
-<text id="VIDEO" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.06397" font-weight="600" letter-spacing="0em"><tspan x="127.771" y="275.75">VIDEO</tspan></text>
+<text id="VIDEO" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.06397" font-weight="600" letter-spacing="0em"><tspan x="127.771" y="275.328">VIDEO</tspan></text>
 </g>
 </g>
 <g id="view-details-robotic-hank-analyzer-with-ai-software" filter="url(#filter1_d_747_3909)">
 <rect x="155.804" y="268.008" width="52.7922" height="10.9569" rx="2.53199" fill="#E4E4E4" shape-rendering="crispEdges"/>
 <g id="Frame 9">
 <g id="carbon:folder-details-reference" clip-path="url(#clip1_747_3909)">
-<path id="Vector_2" d="M161.246 276.449H162.723V276.871H161.246V276.449ZM161.246 275.605H164.2V276.027H161.246V275.605ZM161.246 274.761H164.2V275.183H161.246V274.761ZM158.714 274.761V275.183H159.682L158.292 276.572L158.591 276.871L159.98 275.481V276.449H160.402V274.761H158.714ZM163.778 272.229H161.246L160.526 271.508C160.447 271.429 160.339 271.385 160.228 271.385H158.714C158.602 271.385 158.495 271.429 158.416 271.508C158.337 271.588 158.292 271.695 158.292 271.807V274.339H158.714V271.807H160.228L160.948 272.527L161.072 272.651H163.778V274.339H164.2V272.651C164.2 272.539 164.156 272.432 164.077 272.352C163.997 272.273 163.89 272.229 163.778 272.229Z" fill="#B40303"/>
+<path id="Vector_2" d="M163.356 276.019H164.833V276.441H163.356V276.019ZM163.356 275.175H166.31V275.597H163.356V275.175ZM163.356 274.331H166.31V274.753H163.356V274.331ZM160.824 274.331V274.753H161.792L160.402 276.143L160.701 276.441L162.09 275.051V276.019H162.512V274.331H160.824ZM165.888 271.799H163.356L162.636 271.079C162.557 271 162.449 270.955 162.338 270.955H160.824C160.712 270.955 160.605 271 160.526 271.079C160.447 271.158 160.402 271.265 160.402 271.377V273.909H160.824V271.377H162.338L163.058 272.097L163.182 272.221H165.888V273.909H166.31V272.221C166.31 272.109 166.266 272.002 166.187 271.923C166.107 271.844 166 271.799 165.888 271.799Z" fill="#B40303"/>
 </g>
-<text id="VIEW DETAILS" fill="#565656" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.06397" font-weight="600" letter-spacing="0em"><tspan x="166.641" y="275.757">VIEW DETAILS</tspan></text>
+<text id="VIEW DETAILS" fill="#565656" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.06397" font-weight="600" letter-spacing="0em"><tspan x="168.751" y="275.328">VIEW DETAILS</tspan></text>
 </g>
 </g>
 </g>
 <line id="Line 10_2" x1="229.933" y1="261.933" x2="229.933" y2="290.067" stroke-width="1.86667" stroke-linecap="square" stroke="#D0A63E"/>
 <g id="transit-hank-analyzer-product-text">
-<text id="Transit hank analyzer" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="10" font-weight="bold" letter-spacing="0em"><tspan x="235" y="274.585">Transit hank </tspan><tspan x="235" y="286.585">analyzer</tspan></text>
+<text id="Transit hank analyzer" fill="#FFCC00" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="10" font-weight="bold" letter-spacing="0em"><tspan x="235" y="274.585">Transit hank </tspan><tspan x="235" y="286.585">analyzer</tspan></text>
 <text id="Manual hank testing machine fitted on a trolley to test near the production machine" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="7" letter-spacing="0em"><tspan x="235" y="304.045">Manual hank testing machine </tspan><tspan x="235" y="313.045">fitted on a trolley to test near the </tspan><tspan x="235" y="322.045">production machine</tspan></text>
 </g>
 <g id="Frame 178_2">
@@ -66,24 +66,24 @@
 <rect x="235" y="332" width="38.8238" height="10.9719" rx="2.53199" fill="#085417" shape-rendering="crispEdges"/>
 <g id="Frame 8_2">
 <g id="boxicons:play-filled_2">
-<path id="Vector_3" d="M244.023 339.839C244.066 339.864 244.113 339.875 244.161 339.875C244.209 339.875 244.263 339.861 244.305 339.836L247.118 338.148C247.202 338.097 247.256 338.004 247.256 337.906C247.256 337.807 247.205 337.715 247.118 337.664L244.305 335.976C244.262 335.95 244.213 335.936 244.163 335.936C244.113 335.935 244.064 335.948 244.021 335.973C243.933 336.024 243.877 336.117 243.877 336.218V339.594C243.877 339.695 243.931 339.788 244.021 339.839H244.023Z" fill="white"/>
+<path id="Vector_3" d="M244.023 339.417C244.066 339.442 244.113 339.453 244.161 339.453C244.209 339.453 244.263 339.439 244.305 339.414L247.118 337.726C247.202 337.675 247.256 337.582 247.256 337.484C247.256 337.386 247.205 337.293 247.118 337.242L244.305 335.554C244.262 335.528 244.213 335.514 244.163 335.514C244.113 335.513 244.064 335.526 244.021 335.551C243.933 335.602 243.877 335.695 243.877 335.796V339.172C243.877 339.273 243.931 339.366 244.021 339.417H244.023Z" fill="white"/>
 </g>
-<text id="VIDEO_2" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.06397" font-weight="600" letter-spacing="0em"><tspan x="250.771" y="339.75">VIDEO</tspan></text>
+<text id="VIDEO_2" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.06397" font-weight="600" letter-spacing="0em"><tspan x="250.771" y="339.328">VIDEO</tspan></text>
 </g>
 </g>
 <g id="view-details-transit-hank-analyzer" filter="url(#filter3_d_747_3909)">
 <rect x="278.804" y="332.008" width="52.7922" height="10.9569" rx="2.53199" fill="#E4E4E4" shape-rendering="crispEdges"/>
 <g id="Frame 9_2">
 <g id="carbon:folder-details-reference_2" clip-path="url(#clip2_747_3909)">
-<path id="Vector_4" d="M284.246 340.447H285.723V340.869H284.246V340.447ZM284.246 339.603H287.2V340.025H284.246V339.603ZM284.246 338.759H287.2V339.181H284.246V338.759ZM281.714 338.759V339.181H282.682L281.292 340.57L281.591 340.869L282.98 339.479V340.447H283.402V338.759H281.714ZM286.778 336.227H284.246L283.526 335.506C283.447 335.427 283.34 335.383 283.228 335.383H281.714C281.602 335.383 281.495 335.427 281.416 335.506C281.337 335.586 281.292 335.693 281.292 335.805V338.337H281.714V335.805H283.228L283.948 336.525L284.072 336.649H286.778V338.337H287.2V336.649C287.2 336.537 287.156 336.43 287.077 336.35C286.998 336.271 286.89 336.227 286.778 336.227Z" fill="#B40303"/>
+<path id="Vector_4" d="M286.356 340.017H287.833V340.439H286.356V340.017ZM286.356 339.173H289.31V339.595H286.356V339.173ZM286.356 338.329H289.31V338.751H286.356V338.329ZM283.824 338.329V338.751H284.792L283.402 340.141L283.701 340.439L285.09 339.049V340.017H285.512V338.329H283.824ZM288.888 335.797H286.356L285.636 335.077C285.557 334.998 285.45 334.953 285.338 334.953H283.824C283.712 334.953 283.605 334.998 283.526 335.077C283.447 335.156 283.402 335.263 283.402 335.375V337.907H283.824V335.375H285.338L286.058 336.095L286.182 336.219H288.888V337.907H289.31V336.219C289.31 336.107 289.266 336 289.187 335.921C289.108 335.842 289 335.797 288.888 335.797Z" fill="#B40303"/>
 </g>
-<text id="VIEW DETAILS_2" fill="#565656" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.06397" font-weight="600" letter-spacing="0em"><tspan x="289.641" y="339.757">VIEW DETAILS</tspan></text>
+<text id="VIEW DETAILS_2" fill="#565656" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.06397" font-weight="600" letter-spacing="0em"><tspan x="291.751" y="339.328">VIEW DETAILS</tspan></text>
 </g>
 </g>
 </g>
 <line id="Line 10_3" x1="209.067" y1="363.601" x2="209.067" y2="391.601" stroke-width="1.86667" stroke-linecap="square" stroke="#D0A63E"/>
 <g id="transit-hank-analyzer-micromatic-product-text">
-<text id="Transit Hank analyzer- Micromatic" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="10" font-weight="bold" letter-spacing="0em"><tspan x="134.387" y="375.052">Transit Hank </tspan><tspan x="90.7741" y="387.052">analyzer- Micromatic</tspan></text>
+<text id="Transit Hank analyzer- Micromatic" fill="#FFCC00" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="10" font-weight="bold" letter-spacing="0em"><tspan x="134.387" y="375.052">Transit Hank </tspan><tspan x="90.7839" y="387.052">analyzer- Micromatic</tspan></text>
 <text id="Semi - automatic hank testing machine fitted on a trolley to test near the production machine." fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="7" letter-spacing="0em"><tspan x="126.775" y="401.045">Semi - automatic hank </tspan><tspan x="112.557" y="410.045">testing machine fitted on a </tspan><tspan x="127.732" y="419.045">trolley to test near the </tspan><tspan x="133.468" y="428.045">production machine.</tspan></text>
 </g>
 <g id="Frame 178_3">
@@ -91,24 +91,24 @@
 <rect x="105" y="437" width="38.8238" height="10.9719" rx="2.53199" fill="#085417" shape-rendering="crispEdges"/>
 <g id="Frame 8_3">
 <g id="boxicons:play-filled_3">
-<path id="Vector_5" d="M114.023 444.839C114.066 444.864 114.113 444.875 114.161 444.875C114.209 444.875 114.262 444.861 114.305 444.836L117.118 443.148C117.202 443.097 117.256 443.004 117.256 442.906C117.256 442.807 117.205 442.715 117.118 442.664L114.305 440.976C114.262 440.95 114.213 440.936 114.163 440.936C114.113 440.935 114.064 440.948 114.021 440.973C113.933 441.024 113.877 441.117 113.877 441.218V444.594C113.877 444.695 113.931 444.788 114.021 444.839H114.023Z" fill="white"/>
+<path id="Vector_5" d="M114.023 444.417C114.066 444.442 114.113 444.453 114.161 444.453C114.209 444.453 114.262 444.439 114.305 444.414L117.118 442.726C117.202 442.675 117.256 442.582 117.256 442.484C117.256 442.386 117.205 442.293 117.118 442.242L114.305 440.554C114.262 440.528 114.213 440.514 114.163 440.514C114.113 440.513 114.064 440.526 114.021 440.551C113.933 440.602 113.877 440.695 113.877 440.796V444.172C113.877 444.273 113.931 444.366 114.021 444.417H114.023Z" fill="white"/>
 </g>
-<text id="VIDEO_3" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.06397" font-weight="600" letter-spacing="0em"><tspan x="120.771" y="444.75">VIDEO</tspan></text>
+<text id="VIDEO_3" fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.06397" font-weight="600" letter-spacing="0em"><tspan x="120.771" y="444.328">VIDEO</tspan></text>
 </g>
 </g>
 <g id="view-details-transit-hank-analyzer-micromatic" filter="url(#filter5_d_747_3909)">
 <rect x="148.804" y="437.008" width="52.7922" height="10.9569" rx="2.53199" fill="#E4E4E4" shape-rendering="crispEdges"/>
 <g id="Frame 9_3">
 <g id="carbon:folder-details-reference_3" clip-path="url(#clip3_747_3909)">
-<path id="Vector_6" d="M154.246 445.447H155.723V445.869H154.246V445.447ZM154.246 444.603H157.2V445.025H154.246V444.603ZM154.246 443.759H157.2V444.181H154.246V443.759ZM151.714 443.759V444.181H152.682L151.292 445.57L151.591 445.869L152.98 444.479V445.447H153.402V443.759H151.714ZM156.778 441.227H154.246L153.526 440.506C153.447 440.427 153.339 440.383 153.228 440.383H151.714C151.602 440.383 151.495 440.427 151.416 440.506C151.337 440.586 151.292 440.693 151.292 440.805V443.337H151.714V440.805H153.228L153.948 441.525L154.072 441.649H156.778V443.337H157.2V441.649C157.2 441.537 157.156 441.43 157.077 441.35C156.997 441.271 156.89 441.227 156.778 441.227Z" fill="#B40303"/>
+<path id="Vector_6" d="M156.356 445.017H157.833V445.439H156.356V445.017ZM156.356 444.173H159.31V444.595H156.356V444.173ZM156.356 443.329H159.31V443.751H156.356V443.329ZM153.824 443.329V443.751H154.792L153.402 445.141L153.701 445.439L155.09 444.049V445.017H155.512V443.329H153.824ZM158.888 440.797H156.356L155.636 440.077C155.557 439.998 155.449 439.953 155.338 439.953H153.824C153.712 439.953 153.605 439.998 153.526 440.077C153.447 440.156 153.402 440.263 153.402 440.375V442.907H153.824V440.375H155.338L156.058 441.095L156.182 441.219H158.888V442.907H159.31V441.219C159.31 441.107 159.266 441 159.187 440.921C159.107 440.842 159 440.797 158.888 440.797Z" fill="#B40303"/>
 </g>
-<text id="VIEW DETAILS_3" fill="#565656" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.06397" font-weight="600" letter-spacing="0em"><tspan x="159.641" y="444.757">VIEW DETAILS</tspan></text>
+<text id="VIEW DETAILS_3" fill="#565656" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.06397" font-weight="600" letter-spacing="0em"><tspan x="161.751" y="444.328">VIEW DETAILS</tspan></text>
 </g>
 </g>
 </g>
 <line id="Line 10_4" x1="222.933" y1="437.933" x2="222.933" y2="466.067" stroke-width="1.86667" stroke-linecap="square" stroke="#D0A63E"/>
 <g id="statex-micromatic-wrap-block-product-text">
-<text id="Micromatic Wrap Block" fill="white" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="9.33333" font-weight="bold" letter-spacing="0em"><tspan x="228" y="449.846">Micromatic Wrap </tspan><tspan x="228" y="460.846">Block</tspan></text>
+<text id="Micromatic Wrap Block" fill="#FFCC00" style="white-space: pre" xml:space="preserve" font-family="Montserrat" font-size="9.33333" font-weight="bold" letter-spacing="0em"><tspan x="228" y="449.846">Micromatic Wrap </tspan><tspan x="228" y="460.846">Block</tspan></text>
 <text id="Semi-automatic wrap block to measure sliver and roving for hank testing." fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="7" letter-spacing="0em"><tspan x="228" y="479.045">Semi-automatic wrap block to measure sliver and </tspan><tspan x="228" y="488.045">roving for hank testing.</tspan></text>
 </g>
 <g id="Frame 178_4">
@@ -125,9 +125,9 @@
 <rect x="272.804" y="499.008" width="52.7922" height="10.9569" rx="2.53199" fill="#E4E4E4" shape-rendering="crispEdges"/>
 <g id="Frame 9_4">
 <g id="carbon:folder-details-reference_4" clip-path="url(#clip4_747_3909)">
-<path id="Vector_8" d="M278.246 507.447H279.723V507.869H278.246V507.447ZM278.246 506.603H281.2V507.025H278.246V506.603ZM278.246 505.759H281.2V506.181H278.246V505.759ZM275.714 505.759V506.181H276.682L275.292 507.57L275.591 507.869L276.98 506.479V507.447H277.402V505.759H275.714ZM280.778 503.227H278.246L277.526 502.506C277.447 502.427 277.339 502.383 277.228 502.383H275.714C275.602 502.383 275.495 502.427 275.416 502.506C275.337 502.586 275.292 502.693 275.292 502.805V505.337H275.714V502.805H277.228L277.948 503.525L278.072 503.649H280.778V505.337H281.2V503.649C281.2 503.537 281.156 503.43 281.077 503.35C280.997 503.271 280.89 503.227 280.778 503.227Z" fill="#B40303"/>
+<path id="Vector_8" d="M280.356 507.017H281.833V507.439H280.356V507.017ZM280.356 506.173H283.31V506.595H280.356V506.173ZM280.356 505.329H283.31V505.751H280.356V505.329ZM277.824 505.329V505.751H278.792L277.402 507.141L277.701 507.439L279.09 506.049V507.017H279.512V505.329H277.824ZM282.888 502.797H280.356L279.636 502.077C279.557 501.998 279.449 501.953 279.338 501.953H277.824C277.712 501.953 277.605 501.998 277.526 502.077C277.447 502.156 277.402 502.263 277.402 502.375V504.907H277.824V502.375H279.338L280.058 503.095L280.181 503.219H282.888V504.907H283.31V503.219C283.31 503.107 283.266 503 283.187 502.921C283.107 502.842 283 502.797 282.888 502.797Z" fill="#B40303"/>
 </g>
-<text id="VIEW DETAILS_4" fill="#565656" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.06397" font-weight="600" letter-spacing="0em"><tspan x="283.641" y="506.757">VIEW DETAILS</tspan></text>
+<text id="VIEW DETAILS_4" fill="#565656" style="white-space: pre" xml:space="preserve" font-family="Inter" font-size="5.06397" font-weight="600" letter-spacing="0em"><tspan x="285.751" y="506.328">VIEW DETAILS</tspan></text>
 </g>
 </g>
 </g>
@@ -324,16 +324,16 @@
 <rect width="449" height="558" fill="white"/>
 </clipPath>
 <clipPath id="clip1_747_3909">
-<rect width="6.75196" height="6.75196" fill="white" transform="translate(157.87 270.539)"/>
+<rect width="6.75196" height="6.75196" fill="white" transform="translate(159.98 270.109)"/>
 </clipPath>
 <clipPath id="clip2_747_3909">
-<rect width="6.75196" height="6.75196" fill="white" transform="translate(280.87 334.539)"/>
+<rect width="6.75196" height="6.75196" fill="white" transform="translate(282.98 334.109)"/>
 </clipPath>
 <clipPath id="clip3_747_3909">
-<rect width="6.75196" height="6.75196" fill="white" transform="translate(150.87 439.539)"/>
+<rect width="6.75196" height="6.75196" fill="white" transform="translate(152.98 439.109)"/>
 </clipPath>
 <clipPath id="clip4_747_3909">
-<rect width="6.75196" height="6.75196" fill="white" transform="translate(274.87 501.539)"/>
+<rect width="6.75196" height="6.75196" fill="white" transform="translate(276.98 501.109)"/>
 </clipPath>
 <clipPath id="clip5_747_3909">
 <rect width="151" height="155" fill="white" transform="translate(-16 172)"/>
