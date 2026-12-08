@@ -14,6 +14,12 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     jsonResponse(['success' => false, 'message' => 'Method not allowed.'], 405);
 }
 
+// Detect when PHP discarded $_POST/$_FILES because the request exceeded post_max_size
+if (empty($_POST) && empty($_FILES) && isset($_SERVER['CONTENT_LENGTH']) && (int)$_SERVER['CONTENT_LENGTH'] > 0) {
+    $maxPost = ini_get('post_max_size');
+    jsonResponse(['success' => false, 'message' => "Uploaded file exceeds server post_max_size limit ({$maxPost})."], 413);
+}
+
 $productId = isset($_POST['product_id']) ? (int)$_POST['product_id'] : 0;
 $mediaType = trim($_POST['media_type'] ?? 'video');
 $isReplace = isset($_POST['replace']) && ($_POST['replace'] === '1' || $_POST['replace'] === 'true');

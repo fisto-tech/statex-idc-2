@@ -7,3 +7,11 @@ RedirectMatch 403 ^.*/config/.*$
 
 RewriteEngine On
 RewriteRule ^media/([a-zA-Z0-9_-]+)/?$ media.php?slug=$1 [L,QSA,NC]
+
+# Allow up to 500MB video uploads (Apache mod_php)
+<IfModule mod_php.c>
+    php_value upload_max_filesize 512M
+    php_value post_max_size 520M
+    php_value max_execution_time 0
+    php_value max_input_time 600
+</IfModule>

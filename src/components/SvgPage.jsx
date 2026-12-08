@@ -121,8 +121,12 @@ export default function SvgPage({
     if (videoBtn) {
       e.stopPropagation();
       const rawId = videoBtn.getAttribute('data-group-id') || videoBtn.id || '';
+      const category = getCategoryFromSrc(src);
       const slug = rawId.replace(/^button-/, '');
-      const resolvedSlug = resolveAssetSlug(slug);
+      const resolvedSlug =
+        category === 'automation' && slug === 'vegum-fully-automatic-high-volume-instrument'
+          ? 'statex-robatic-unipack-909'
+          : resolveAssetSlug(slug);
       const productId = PRODUCT_ID_MAP[resolvedSlug] || PRODUCT_ID_MAP[slug] || null;
       window.openVideoPopup?.({
         productId,
