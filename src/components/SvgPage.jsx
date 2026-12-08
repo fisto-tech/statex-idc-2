@@ -129,9 +129,12 @@ export default function SvgPage({
     if (detailsBtn) {
       e.stopPropagation();
       const rawId = detailsBtn.getAttribute('data-group-id') || detailsBtn.id || '';
-      const rawSlug = rawId.replace(/^view-details-/, '');
-      const slug = resolveAssetSlug(rawSlug);
       const category = getCategoryFromSrc(src);
+      const rawSlug = rawId.replace(/^view-details-/, '');
+      const slug =
+        category === 'automation' && rawSlug === 'vegum-fully-automatic-high-volume-instrument'
+          ? 'statex-robatic-unipack-909'
+          : resolveAssetSlug(rawSlug);
       const svgSrc =
         category === 'automation' && slug === 'statex-robatic-unipack-909'
           ? [`/popup-images/${category}/${slug}.svg`, `/popup-images/${category}/${slug}-2.svg`]
