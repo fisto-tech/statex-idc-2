@@ -91,6 +91,7 @@ export default function SvgPage({
     'fabric-strength-tester': 'statex-fabric-strength-tester',
     'robotic-hank-analyzer-with-ai-software': 'statex-robotic-hank-analyzer-with-ai-software',
     'micromatic-wrap-block': 'statex-micromatic-wrap-block',
+    'transit-hank-analyzer': 'lab-data-software-csp',
   };
 
   const resolveAssetSlug = (slug) => {
@@ -145,14 +146,15 @@ export default function SvgPage({
         category === 'automation' && rawSlug === 'vegum-fully-automatic-high-volume-instrument'
           ? 'statex-robatic-unipack-909'
           : resolveAssetSlug(rawSlug);
+      const base = import.meta.env.BASE_URL || '/';
       const svgSrc =
         category === 'automation' && slug === 'statex-robatic-unipack-909'
-          ? [`/popup-images/${category}/${slug}.svg`, `/popup-images/${category}/${slug}-2.svg`]
-          : `/popup-images/${category}/${slug}.svg`;
+          ? [`${base}popup-images/${category}/${slug}.svg`, `${base}popup-images/${category}/${slug}-2.svg`]
+          : `${base}popup-images/${category}/${slug}.svg`;
       window.openImagePopup?.({
         title: slugToTitle(rawSlug),
         svgSrc,
-        pdfSrc: `/pdfs/${category}/${slug}.pdf`,
+        pdfSrc: `${base}pdfs/${category}/${slug}.pdf`,
       });
       return;
     }

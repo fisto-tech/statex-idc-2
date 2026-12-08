@@ -32,6 +32,11 @@ try {
 
     $source = $media['file_path'];
 
+    // If the stored URL points to this backend's own uploads/videos/ folder, serve from local disk
+    if (preg_match('#/uploads/videos/(.+)$#i', $source, $m)) {
+        $source = 'uploads/videos/' . $m[1];
+    }
+
     // Remote URL (Cloudinary) -> stream via cURL with Range support
     if (preg_match('#^https?://#i', $source)) {
         @set_time_limit(0);

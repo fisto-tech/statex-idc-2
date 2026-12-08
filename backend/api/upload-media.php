@@ -120,11 +120,11 @@ try {
 
     $newFileName = $safeBase . '.' . $rawExt;
     $destinationPath = $targetDir . DIRECTORY_SEPARATOR . $newFileName;
-    $relativeFilePath = $relativeDir . $newFileName;
+    $relativeFilePath = 'https://statexengg.com/DigitalCatalogue/backend/' . $relativeDir . $newFileName;
     $storedOriginalName = $newFileName;
     $uploadedToLocal = false;
 
-    if (isCloudinaryConfigured()) {
+    if (false && isCloudinaryConfigured()) {
         // Upload to Cloudinary (overwrite=true + invalidate=true handles in-place replacement)
         $cloudResult = uploadVideoToCloudinary($tmpPath, $safeBase, $mimeType ?: 'video/mp4');
         $relativeFilePath = $cloudResult['secure_url'];
