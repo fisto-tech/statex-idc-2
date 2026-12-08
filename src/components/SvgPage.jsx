@@ -93,7 +93,13 @@ export default function SvgPage({
     'micromatic-wrap-block': 'statex-micromatic-wrap-block',
   };
 
-  const resolveAssetSlug = (slug) => SLUG_ALIASES[slug] || slug;
+  const resolveAssetSlug = (slug) => {
+    if (SLUG_ALIASES[slug]) return SLUG_ALIASES[slug];
+    const cleaned = slug.replace(/(?:_\d+|\s+\d+)$/, '');
+    if (SLUG_ALIASES[cleaned]) return SLUG_ALIASES[cleaned];
+    const prefixMatch = Object.keys(SLUG_ALIASES).find((k) => slug.startsWith(k));
+    return prefixMatch ? SLUG_ALIASES[prefixMatch] : cleaned;
+  };
 
   const getCategoryFromSrc = (pageSrc) => {
     const lower = (pageSrc || '').toLowerCase();
