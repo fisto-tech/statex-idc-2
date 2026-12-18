@@ -33,7 +33,7 @@ try {
 
     $stmtUpdate = $pdo->prepare("
         UPDATE product_media 
-        SET title = ?, description = ?, updated_at = NOW() 
+        SET title = ?, description = ?, updated_at = CURRENT_TIMESTAMP 
         WHERE id = ?
     ");
     $stmtUpdate->execute([$title, $description, $mediaId]);

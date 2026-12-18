@@ -1,0 +1,568 @@
+{
+    "admin_users": [
+        {
+            "id": 1,
+            "username": "admin",
+            "password": "$2y$10$cQXGU4Bhs2Vyi7S2ftTN2elReRtSeLJtXNdp1TYOqSSinYk1lRjtu",
+            "created_at": "2026-11-24 07:41:18"
+        }
+    ],
+    "categories": [
+        {
+            "id": 1,
+            "category_name": "Automation",
+            "created_at": "2026-11-24 07:41:18"
+        },
+        {
+            "id": 2,
+            "category_name": "Cotton",
+            "created_at": "2026-11-24 07:41:18"
+        },
+        {
+            "id": 3,
+            "category_name": "Yarn",
+            "created_at": "2026-11-24 07:41:18"
+        },
+        {
+            "id": 4,
+            "category_name": "Bio-Tech Instruments",
+            "created_at": "2026-11-24 07:41:18"
+        }
+    ],
+    "product_media": [
+        {
+            "id": 18,
+            "product_id": 9,
+            "media_type": "video",
+            "file_name": "Statex_-_Carry_Mic_Model_-_400.mp4",
+            "original_name": "Statex_-_Carry_Mic_Model_-_400.mp4",
+            "file_path": "https://res.cloudinary.com/h40nej8f/video/upload/v1796355443/statex-idc/videos/Statex_-_Carry_Mic_Model_-_400.mp4",
+            "file_size": 12019791,
+            "title": "Statex - Carry Mic Model - 400",
+            "description": "",
+            "uploaded_at": "2026-12-03 22:37:24",
+            "updated_at": "2026-12-03 22:37:24"
+        },
+        {
+            "id": 19,
+            "product_id": 26,
+            "media_type": "video",
+            "file_name": "Statex_Precision_CSP_777.mp4",
+            "original_name": "Statex_Precision_CSP_777.mp4",
+            "file_path": "https://res.cloudinary.com/h40nej8f/video/upload/v1796376534/statex-idc/videos/Statex_Precision_CSP_777.mp4",
+            "file_size": 22035483,
+            "title": "Statex Precision CSP 777",
+            "description": "",
+            "uploaded_at": "2026-12-04 04:28:56",
+            "updated_at": "2026-12-04 04:28:56"
+        },
+        {
+            "id": 20,
+            "product_id": 33,
+            "media_type": "video",
+            "file_name": "Statex_-_Auto_Twist_Tester_609.mp4",
+            "original_name": "Statex_-_Auto_Twist_Tester_609.mp4",
+            "file_path": "https://res.cloudinary.com/h40nej8f/video/upload/v1796377333/statex-idc/videos/Statex_-_Auto_Twist_Tester_609.mp4",
+            "file_size": 7281553,
+            "title": "Statex - Auto Twist Tester 609",
+            "description": "",
+            "uploaded_at": "2026-12-04 04:42:14",
+            "updated_at": "2026-12-04 04:42:14"
+        },
+        {
+            "id": 21,
+            "product_id": 19,
+            "media_type": "video",
+            "file_name": "Transit_Hank_analyzer_-_Micromatic.mp4",
+            "original_name": "Transit_Hank_analyzer_-_Micromatic.mp4",
+            "file_path": "https://res.cloudinary.com/h40nej8f/video/upload/v1796378230/statex-idc/videos/Transit_Hank_analyzer_-_Micromatic.mp4",
+            "file_size": 20854174,
+            "title": "Transit Hank analyzer - Micromatic",
+            "description": "",
+            "uploaded_at": "2026-12-04 04:57:11",
+            "updated_at": "2026-12-04 04:57:11"
+        },
+        {
+            "id": 22,
+            "product_id": 34,
+            "media_type": "video",
+            "file_name": "Statex_-_Next_Gen_Twist_Tester.mp4",
+            "original_name": "Statex_-_Next_Gen_Twist_Tester.mp4",
+            "file_path": "https://res.cloudinary.com/h40nej8f/video/upload/v1796378349/statex-idc/videos/Statex_-_Next_Gen_Twist_Tester.mp4",
+            "file_size": 30516373,
+            "title": "Statex - Next Gen Twist Tester",
+            "description": "",
+            "uploaded_at": "2026-12-04 04:59:11",
+            "updated_at": "2026-12-04 04:59:11"
+        },
+        {
+            "id": 23,
+            "product_id": 27,
+            "media_type": "video",
+            "file_name": "Statex_Combined_CSP_789.mp4",
+            "original_name": "Statex_Combined_CSP_789.mp4",
+            "file_path": "https://res.cloudinary.com/h40nej8f/video/upload/v1796378708/statex-idc/videos/Statex_Combined_CSP_789.mp4",
+            "file_size": 16660295,
+            "title": "Statex Combined CSP 789",
+            "description": "",
+            "uploaded_at": "2026-12-04 05:05:09",
+            "updated_at": "2026-12-04 05:05:09"
+        },
+        {
+            "id": 24,
+            "product_id": 36,
+            "media_type": "video",
+            "file_name": "Statex_Elegant_Wrap_Reel.mp4",
+            "original_name": "Statex_Elegant_Wrap_Reel.mp4",
+            "file_path": "https://res.cloudinary.com/h40nej8f/video/upload/v1796378786/statex-idc/videos/Statex_Elegant_Wrap_Reel.mp4",
+            "file_size": 18736162,
+            "title": "Statex Elegant Wrap Reel",
+            "description": "",
+            "uploaded_at": "2026-12-04 05:06:27",
+            "updated_at": "2026-12-04 05:06:27"
+        },
+        {
+            "id": 25,
+            "product_id": 13,
+            "media_type": "video",
+            "file_name": "Statex_-_Digital_Cellular_Moisture_Meter.mp4",
+            "original_name": "Statex_-_Digital_Cellular_Moisture_Meter.mp4",
+            "file_path": "https://res.cloudinary.com/h40nej8f/video/upload/v1796380931/statex-idc/videos/Statex_-_Digital_Cellular_Moisture_Meter.mp4",
+            "file_size": 8774131,
+            "title": "Statex - Digital Cellular Moisture Meter",
+            "description": "",
+            "uploaded_at": "2026-12-04 05:42:12",
+            "updated_at": "2026-12-04 05:42:12"
+        },
+        {
+            "id": 26,
+            "product_id": 15,
+            "media_type": "video",
+            "file_name": "Moisture_meter_for_Cotton_bale.mp4",
+            "original_name": "Moisture_meter_for_Cotton_bale.mp4",
+            "file_path": "https://res.cloudinary.com/h40nej8f/video/upload/v1796380935/statex-idc/videos/Moisture_meter_for_Cotton_bale.mp4",
+            "file_size": 11306306,
+            "title": "Moisture meter for Cotton bale",
+            "description": "",
+            "uploaded_at": "2026-12-04 05:42:16",
+            "updated_at": "2026-12-04 05:42:16"
+        },
+        {
+            "id": 27,
+            "product_id": 3,
+            "media_type": "video",
+            "file_name": "Statex_Compact_High-Volume_Instrument.mp4",
+            "original_name": "Statex_Compact_High-Volume_Instrument.mp4",
+            "file_path": "https://res.cloudinary.com/h40nej8f/video/upload/v1796382351/statex-idc/videos/Statex_Compact_High-Volume_Instrument.mp4",
+            "file_size": 36188792,
+            "title": "Statex Compact High-Volume Instrument",
+            "description": "",
+            "uploaded_at": "2026-12-04 06:05:53",
+            "updated_at": "2026-12-04 06:05:53"
+        },
+        {
+            "id": 28,
+            "product_id": 37,
+            "media_type": "video",
+            "file_name": "Statex_Electro_Mechanical_Wrap_Reel.mp4",
+            "original_name": "Statex_Electro_Mechanical_Wrap_Reel.mp4",
+            "file_path": "https://res.cloudinary.com/h40nej8f/video/upload/v1796386482/statex-idc/videos/Statex_Electro_Mechanical_Wrap_Reel.mp4",
+            "file_size": 10605788,
+            "title": "Statex Electro Mechanical Wrap Reel",
+            "description": "",
+            "uploaded_at": "2026-12-04 07:14:43",
+            "updated_at": "2026-12-04 07:14:43"
+        },
+        {
+            "id": 32,
+            "product_id": 1,
+            "media_type": "video",
+            "file_name": "Statex_Robatic-Unipack_-_909.webm",
+            "original_name": "Statex_Robatic-Unipack_-_909.webm",
+            "file_path": "https://statexengg.com/DigitalCatalogue/backend/uploads/videos/Statex_Robatic-Unipack_-_909.webm",
+            "file_size": 83402138,
+            "title": "Statex Robatic-Unipack - 909",
+            "description": "",
+            "uploaded_at": "2026-12-08 06:37:08",
+            "updated_at": "2026-12-08 07:57:14"
+        }
+    ],
+    "products": [
+        {
+            "id": 1,
+            "category_id": 1,
+            "product_name": "Statex Robatic-Unipack - 909",
+            "description": null,
+            "created_at": "2026-11-24 07:41:18",
+            "updated_at": "2026-11-24 07:41:18"
+        },
+        {
+            "id": 2,
+            "category_id": 2,
+            "product_name": "Statex - Vegum, Fully Automatic High Volume Instrument",
+            "description": null,
+            "created_at": "2026-11-24 07:41:18",
+            "updated_at": "2026-11-24 07:41:18"
+        },
+        {
+            "id": 3,
+            "category_id": 2,
+            "product_name": "Statex Compact High-Volume Instrument",
+            "description": null,
+            "created_at": "2026-11-24 07:41:18",
+            "updated_at": "2026-11-24 07:41:18"
+        },
+        {
+            "id": 4,
+            "category_id": 2,
+            "product_name": "Electrospan",
+            "description": null,
+            "created_at": "2026-11-24 07:41:18",
+            "updated_at": "2026-11-24 07:41:18"
+        },
+        {
+            "id": 5,
+            "category_id": 2,
+            "product_name": "Statex - Auto Trash Separator",
+            "description": null,
+            "created_at": "2026-11-24 07:41:18",
+            "updated_at": "2026-11-24 07:41:18"
+        },
+        {
+            "id": 6,
+            "category_id": 2,
+            "product_name": "Statex - Supreme Trash Separator",
+            "description": null,
+            "created_at": "2026-11-24 07:41:18",
+            "updated_at": "2026-11-24 07:41:18"
+        },
+        {
+            "id": 7,
+            "category_id": 2,
+            "product_name": "Statex - Trash Separator - 600",
+            "description": null,
+            "created_at": "2026-11-24 07:41:18",
+            "updated_at": "2026-11-24 07:41:18"
+        },
+        {
+            "id": 8,
+            "category_id": 2,
+            "product_name": "Statex - Trash Separator - 400",
+            "description": null,
+            "created_at": "2026-11-24 07:41:18",
+            "updated_at": "2026-11-24 07:41:18"
+        },
+        {
+            "id": 9,
+            "category_id": 2,
+            "product_name": "Statex - Carry Mic Model - 400",
+            "description": null,
+            "created_at": "2026-11-24 07:41:18",
+            "updated_at": "2026-11-24 07:41:18"
+        },
+        {
+            "id": 10,
+            "category_id": 2,
+            "product_name": "Statex - Digital Fiber Fineness Tester - 500 Model",
+            "description": null,
+            "created_at": "2026-11-24 07:41:18",
+            "updated_at": "2026-11-24 07:41:18"
+        },
+        {
+            "id": 11,
+            "category_id": 2,
+            "product_name": "Statex - Fiber Fineness Tester Model - 900 (All Inbuilt)",
+            "description": null,
+            "created_at": "2026-11-24 07:41:18",
+            "updated_at": "2026-11-24 07:41:18"
+        },
+        {
+            "id": 12,
+            "category_id": 2,
+            "product_name": "Statex - Fiber Bundle Strength Tester",
+            "description": null,
+            "created_at": "2026-11-24 07:41:18",
+            "updated_at": "2026-11-24 07:41:18"
+        },
+        {
+            "id": 13,
+            "category_id": 2,
+            "product_name": "Statex - Digital Cellular Moisture Meter",
+            "description": null,
+            "created_at": "2026-11-24 07:41:18",
+            "updated_at": "2026-11-24 07:41:18"
+        },
+        {
+            "id": 14,
+            "category_id": 2,
+            "product_name": "Moisture meter for Cotton kapas",
+            "description": null,
+            "created_at": "2026-11-24 07:41:18",
+            "updated_at": "2026-11-24 07:41:18"
+        },
+        {
+            "id": 15,
+            "category_id": 2,
+            "product_name": "Moisture meter for Cotton bale",
+            "description": null,
+            "created_at": "2026-11-24 07:41:18",
+            "updated_at": "2026-11-24 07:41:18"
+        },
+        {
+            "id": 16,
+            "category_id": 2,
+            "product_name": "Statex - Mini Ginning Machine",
+            "description": null,
+            "created_at": "2026-11-24 07:41:18",
+            "updated_at": "2026-11-24 07:41:18"
+        },
+        {
+            "id": 17,
+            "category_id": 3,
+            "product_name": "Statex \u2013 Robotic Hank Analyzer with AI Software",
+            "description": null,
+            "created_at": "2026-11-24 07:41:18",
+            "updated_at": "2026-11-24 07:41:18"
+        },
+        {
+            "id": 18,
+            "category_id": 3,
+            "product_name": "Transit hank analyzer",
+            "description": null,
+            "created_at": "2026-11-24 07:41:18",
+            "updated_at": "2026-11-24 07:41:18"
+        },
+        {
+            "id": 19,
+            "category_id": 3,
+            "product_name": "Transit Hank analyzer - Micromatic",
+            "description": null,
+            "created_at": "2026-11-24 07:41:18",
+            "updated_at": "2026-11-24 07:41:18"
+        },
+        {
+            "id": 20,
+            "category_id": 3,
+            "product_name": "Statex \u2013 Micromatic Wrap Block",
+            "description": null,
+            "created_at": "2026-11-24 07:41:18",
+            "updated_at": "2026-11-24 07:41:18"
+        },
+        {
+            "id": 21,
+            "category_id": 3,
+            "product_name": "Statex \u2013 Mechanical Wrap Block",
+            "description": null,
+            "created_at": "2026-11-24 07:41:18",
+            "updated_at": "2026-11-24 07:41:18"
+        },
+        {
+            "id": 22,
+            "category_id": 3,
+            "product_name": "Statex Yarn Hairiness Tester",
+            "description": null,
+            "created_at": "2026-11-24 07:41:18",
+            "updated_at": "2026-11-24 07:41:18"
+        },
+        {
+            "id": 23,
+            "category_id": 3,
+            "product_name": "Statex \u2013 Weetwo Evenness Tester",
+            "description": null,
+            "created_at": "2026-11-24 07:41:18",
+            "updated_at": "2026-11-24 07:41:18"
+        },
+        {
+            "id": 24,
+            "category_id": 3,
+            "product_name": "Statex \u2013 Evenness Tester 600",
+            "description": null,
+            "created_at": "2026-11-24 07:41:18",
+            "updated_at": "2026-11-24 07:41:18"
+        },
+        {
+            "id": 25,
+            "category_id": 3,
+            "product_name": "Statex CSP Table Top",
+            "description": null,
+            "created_at": "2026-11-24 07:41:18",
+            "updated_at": "2026-11-24 07:41:18"
+        },
+        {
+            "id": 26,
+            "category_id": 3,
+            "product_name": "Statex Precision CSP 777",
+            "description": null,
+            "created_at": "2026-11-24 07:41:18",
+            "updated_at": "2026-11-24 07:41:18"
+        },
+        {
+            "id": 27,
+            "category_id": 3,
+            "product_name": "Statex Combined CSP 789",
+            "description": null,
+            "created_at": "2026-11-24 07:41:18",
+            "updated_at": "2026-11-24 07:41:18"
+        },
+        {
+            "id": 28,
+            "category_id": 3,
+            "product_name": "Statex universal CSP 2000",
+            "description": null,
+            "created_at": "2026-11-24 07:41:18",
+            "updated_at": "2026-11-24 07:41:18"
+        },
+        {
+            "id": 29,
+            "category_id": 3,
+            "product_name": "Statex Tensostate \u2013 Junior",
+            "description": null,
+            "created_at": "2026-11-24 07:41:18",
+            "updated_at": "2026-11-24 07:41:18"
+        },
+        {
+            "id": 30,
+            "category_id": 3,
+            "product_name": "Statex Tensostate (Fully automatic Single Yarn Strength Tester)",
+            "description": null,
+            "created_at": "2026-11-24 07:41:18",
+            "updated_at": "2026-11-24 07:41:18"
+        },
+        {
+            "id": 31,
+            "category_id": 3,
+            "product_name": "Statex Electronic Lea Strength Tester - 505",
+            "description": null,
+            "created_at": "2026-11-24 07:41:18",
+            "updated_at": "2026-11-24 07:41:18"
+        },
+        {
+            "id": 32,
+            "category_id": 3,
+            "product_name": "Statex \u2013 Mechanical Lea Strength Tester 504",
+            "description": null,
+            "created_at": "2026-11-24 07:41:18",
+            "updated_at": "2026-11-24 07:41:18"
+        },
+        {
+            "id": 33,
+            "category_id": 3,
+            "product_name": "Statex - Auto Twist Tester 609",
+            "description": null,
+            "created_at": "2026-11-24 07:41:18",
+            "updated_at": "2026-11-24 07:41:18"
+        },
+        {
+            "id": 34,
+            "category_id": 3,
+            "product_name": "Statex - Next Gen Twist Tester",
+            "description": null,
+            "created_at": "2026-11-24 07:41:18",
+            "updated_at": "2026-11-24 07:41:18"
+        },
+        {
+            "id": 35,
+            "category_id": 3,
+            "product_name": "Statex - Multiple Yarn Twist Tester",
+            "description": null,
+            "created_at": "2026-11-24 07:41:18",
+            "updated_at": "2026-11-24 07:41:18"
+        },
+        {
+            "id": 36,
+            "category_id": 3,
+            "product_name": "Statex Elegant Wrap Reel",
+            "description": null,
+            "created_at": "2026-11-24 07:41:18",
+            "updated_at": "2026-11-24 07:41:18"
+        },
+        {
+            "id": 37,
+            "category_id": 3,
+            "product_name": "Statex Electro Mechanical Wrap Reel",
+            "description": null,
+            "created_at": "2026-11-24 07:41:18",
+            "updated_at": "2026-11-24 07:41:18"
+        },
+        {
+            "id": 38,
+            "category_id": 3,
+            "product_name": "Statex - Synchronised Yarn Appearance Board Winder",
+            "description": null,
+            "created_at": "2026-11-24 07:41:18",
+            "updated_at": "2026-11-24 07:41:18"
+        },
+        {
+            "id": 39,
+            "category_id": 3,
+            "product_name": "Statex - Fabric Strength Tester",
+            "description": null,
+            "created_at": "2026-11-24 07:41:18",
+            "updated_at": "2026-11-24 07:41:18"
+        },
+        {
+            "id": 40,
+            "category_id": 3,
+            "product_name": "Statex - Motorised Yarn Appearance Board Winder",
+            "description": null,
+            "created_at": "2026-11-24 07:41:18",
+            "updated_at": "2026-11-24 07:41:18"
+        },
+        {
+            "id": 41,
+            "category_id": 3,
+            "product_name": "Statex - Carry Splice Strength Tester",
+            "description": null,
+            "created_at": "2026-11-24 07:41:18",
+            "updated_at": "2026-11-24 07:41:18"
+        },
+        {
+            "id": 42,
+            "category_id": 3,
+            "product_name": "Yarn appearance board winder - ECNO",
+            "description": null,
+            "created_at": "2026-11-24 07:41:18",
+            "updated_at": "2026-11-24 07:41:18"
+        },
+        {
+            "id": 43,
+            "category_id": 3,
+            "product_name": "Lab data software - CSP",
+            "description": null,
+            "created_at": "2026-11-24 07:41:18",
+            "updated_at": "2026-11-24 07:41:18"
+        },
+        {
+            "id": 44,
+            "category_id": 4,
+            "product_name": "DNA/RNA EXTRACTOR HT-900 (Fully automatic compact)",
+            "description": null,
+            "created_at": "2026-11-24 07:41:18",
+            "updated_at": "2026-11-24 07:41:18"
+        },
+        {
+            "id": 45,
+            "category_id": 4,
+            "product_name": "DNA/RNA EXTRACTOR HT-400 (Semi automatic compact)",
+            "description": null,
+            "created_at": "2026-11-24 07:41:18",
+            "updated_at": "2026-11-24 07:41:18"
+        },
+        {
+            "id": 46,
+            "category_id": 4,
+            "product_name": "Statex TissueLyser \u2013 Model 600 (Bead Beater Instrument)",
+            "description": null,
+            "created_at": "2026-11-24 07:41:18",
+            "updated_at": "2026-11-24 07:41:18"
+        },
+        {
+            "id": 47,
+            "category_id": 4,
+            "product_name": "Fully Automatic Pipetting - 96",
+            "description": null,
+            "created_at": "2026-11-24 07:41:18",
+            "updated_at": "2026-11-24 07:41:18"
+        }
+    ]
+}

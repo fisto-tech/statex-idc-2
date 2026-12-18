@@ -51,18 +51,24 @@ require_once __DIR__ . '/cloudinary.php';
 
 // Root and Upload Paths
 if (!defined('BASE_PATH')) define('BASE_PATH', dirname(__DIR__));
+if (!defined('DATA_PATH')) define('DATA_PATH', BASE_PATH . DIRECTORY_SEPARATOR . 'data');
+if (!defined('SQLITE_DB_PATH')) define('SQLITE_DB_PATH', DATA_PATH . DIRECTORY_SEPARATOR . 'database.sqlite');
 if (!defined('UPLOADS_PATH')) define('UPLOADS_PATH', BASE_PATH . DIRECTORY_SEPARATOR . 'uploads');
 if (!defined('VIDEOS_PATH')) define('VIDEOS_PATH', UPLOADS_PATH . DIRECTORY_SEPARATOR . 'videos');
 
 /**
- * Returns the PDO database connection instance.
- * Automatically initializes database and tables if missing.
+ * Returns the PDO SQLite database connection instance.
+ * Automatically initializes database, tables, and seed data if missing.
  */
 function getDB() {
     static $pdo = null;
 
     if ($pdo === null) {
-        $dsn = sprintf('mysql:host=%s;port=%s;dbname=%s;charset=utf8mb4', DB_HOST, DB_PORT, DB_NAME);
+        if (!is_dir(DATA_PATH)) {
+            @mkdir(DATA_PATH, 0755, true);
+        }
+
+        $dsn = 'sqlite:' . SQLITE_DB_PATH;
         $options = [
             PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
             PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
@@ -70,9 +76,10 @@ function getDB() {
         ];
 
         try {
-            $pdo = new PDO($dsn, DB_USER, DB_PASS, $options);
-            
-            // Check if tables are created, if not run migration
+            $pdo = new PDO($dsn, null, null, $options);
+            $pdo->exec('PRAGMA foreign_keys = ON');
+            $pdo->exec('PRAGMA journal_mode = WAL');
+
             ensureDatabaseTables($pdo);
 
         } catch (PDOException $e) {
@@ -90,29 +97,79 @@ function getDB() {
 }
 
 /**
- * Ensures required tables and seed data exist.
+ * Ensures required SQLite tables and seed data exist.
  */
 function ensureDatabaseTables(PDO $pdo) {
-    $stmt = $pdo->query("SHOW TABLES LIKE 'products'");
-    if ($stmt->rowCount() === 0) {
-        $sqlFile = BASE_PATH . DIRECTORY_SEPARATOR . 'database' . DIRECTORY_SEPARATOR . 'database.sql';
-        if (file_exists($sqlFile)) {
-            $sql = file_get_contents($sqlFile);
-            $pdo->exec($sql);
-        }
-        return;
-    }
+    $pdo->exec("
+        CREATE TABLE IF NOT EXISTS admin_users (
+            id INTEGER PRIMARY KEY AUTOINCREMENT,
+            username TEXT NOT NULL UNIQUE,
+            password TEXT NOT NULL,
+            created_at DATETIME DEFAULT CURRENT_TIMESTAMP
+        );
 
-    // Remove legacy PDF and SVG media rows and restrict media_type to video only
-    $colStmt = $pdo->query("SHOW COLUMNS FROM `product_media` LIKE 'media_type'");
-    $col = $colStmt->fetch();
-    if ($col && (stripos($col['Type'], "'pdf'") !== false || stripos($col['Type'], "'svg'") !== false)) {
-        $legacyRows = $pdo->query("SELECT file_path FROM `product_media` WHERE `media_type` IN ('pdf', 'svg')")->fetchAll();
-        foreach ($legacyRows as $row) {
-            safeDeleteFile($row['file_path']);
+        CREATE TABLE IF NOT EXISTS categories (
+            id INTEGER PRIMARY KEY AUTOINCREMENT,
+            category_name TEXT NOT NULL UNIQUE,
+            display_order INTEGER NOT NULL DEFAULT 0,
+            created_at DATETIME DEFAULT CURRENT_TIMESTAMP
+        );
+
+        CREATE TABLE IF NOT EXISTS products (
+            id INTEGER PRIMARY KEY AUTOINCREMENT,
+            category_id INTEGER NOT NULL,
+            product_name TEXT NOT NULL,
+            description TEXT DEFAULT NULL,
+            display_order INTEGER NOT NULL DEFAULT 0,
+            created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+            updated_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+            FOREIGN KEY (category_id) REFERENCES categories(id) ON DELETE CASCADE
+        );
+
+        CREATE TABLE IF NOT EXISTS product_media (
+            id INTEGER PRIMARY KEY AUTOINCREMENT,
+            product_id INTEGER NOT NULL,
+            media_type TEXT NOT NULL DEFAULT 'video',
+            file_name TEXT NOT NULL,
+            original_name TEXT DEFAULT NULL,
+            file_path TEXT NOT NULL,
+            file_size INTEGER NOT NULL DEFAULT 0,
+            title TEXT DEFAULT NULL,
+            description TEXT DEFAULT NULL,
+            uploaded_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+            updated_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+            FOREIGN KEY (product_id) REFERENCES products(id) ON DELETE CASCADE
+        );
+    ");
+
+    // Seed from data_export.json if tables are empty
+    $count = (int)$pdo->query("SELECT COUNT(*) FROM admin_users")->fetchColumn();
+    if ($count === 0) {
+        $exportFile = BASE_PATH . DIRECTORY_SEPARATOR . 'data_export.json';
+        if (file_exists($exportFile)) {
+            $data = json_decode(file_get_contents($exportFile), true);
+            if (is_array($data)) {
+                $pdo->beginTransaction();
+                try {
+                    foreach (['admin_users', 'categories', 'products', 'product_media'] as $table) {
+                        if (empty($data[$table]) || !is_array($data[$table])) {
+                            continue;
+                        }
+                        foreach ($data[$table] as $row) {
+                            $cols = array_keys($row);
+                            $placeholders = implode(', ', array_fill(0, count($cols), '?'));
+                            $colList = implode(', ', $cols);
+                            $stmt = $pdo->prepare("INSERT OR IGNORE INTO {$table} ({$colList}) VALUES ({$placeholders})");
+                            $stmt->execute(array_values($row));
+                        }
+                    }
+                    $pdo->commit();
+                } catch (Throwable $e) {
+                    $pdo->rollBack();
+                    throw $e;
+                }
+            }
         }
-        $pdo->exec("DELETE FROM `product_media` WHERE `media_type` IN ('pdf', 'svg')");
-        $pdo->exec("ALTER TABLE `product_media` MODIFY COLUMN `media_type` ENUM('video') NOT NULL DEFAULT 'video'");
     }
 }
 

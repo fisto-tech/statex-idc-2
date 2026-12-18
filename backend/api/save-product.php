@@ -48,7 +48,7 @@ try {
 
         $stmt = $pdo->prepare("
             UPDATE products 
-            SET category_id = ?, product_name = ?, description = ?, updated_at = NOW() 
+            SET category_id = ?, product_name = ?, description = ?, updated_at = CURRENT_TIMESTAMP 
             WHERE id = ?
         ");
         $stmt->execute([$categoryId, $productName, $description, $id]);

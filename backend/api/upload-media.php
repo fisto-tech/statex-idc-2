@@ -162,7 +162,7 @@ try {
         // Update existing record
         $stmtUpdate = $pdo->prepare("
             UPDATE product_media 
-            SET file_name = ?, original_name = ?, file_path = ?, file_size = ?, title = ?, description = ?, updated_at = NOW()
+            SET file_name = ?, original_name = ?, file_path = ?, file_size = ?, title = ?, description = ?, updated_at = CURRENT_TIMESTAMP
             WHERE id = ?
         ");
         $stmtUpdate->execute([

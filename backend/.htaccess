@@ -1,9 +1,9 @@
-# Protect sensitive files and config directory
-<FilesMatch "^\.env">
+# Protect sensitive files, config, and data directories
+<FilesMatch "^(\.env|data_export\.json)">
     Require all denied
 </FilesMatch>
 
-RedirectMatch 403 ^.*/config/.*$
+RedirectMatch 403 ^.*/(config|data)/.*$
 
 RewriteEngine On
 RewriteRule ^media/([a-zA-Z0-9_-]+)/?$ media.php?slug=$1 [L,QSA,NC]
