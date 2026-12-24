@@ -147,7 +147,7 @@ export default function App() {
   }, []);
 
   useEffect(() => {
-    const audio = new Audio('/bgm.mp3');
+    const audio = new Audio(`${import.meta.env.BASE_URL}bgm.mp3`);
     audio.loop = true;
     audio.volume = 0.35;
     bgmRef.current = audio;
@@ -552,7 +552,7 @@ export default function App() {
 
           <a
             className="tool tool--icon"
-            href="/statex-catalogue.pdf"
+            href={`${import.meta.env.BASE_URL}statex-catalogue.pdf`}
             download="Statex-Digital-Catalogue.pdf"
             title="Download catalogue PDF"
             aria-label="Download catalogue PDF"
@@ -676,7 +676,7 @@ export default function App() {
               <a
                 className="mobile-menu__item"
                 role="menuitem"
-                href="/statex-catalogue.pdf"
+                href={`${import.meta.env.BASE_URL}statex-catalogue.pdf`}
                 download="Statex-Digital-Catalogue.pdf"
                 onClick={() => setMobileMenuOpen(false)}
               >
