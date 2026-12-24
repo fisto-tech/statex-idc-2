@@ -47,7 +47,7 @@ export default function Flipbook({
       const rect = el.getBoundingClientRect();
       const padX = isWide ? 88 : 16;
       const isCompact = window.innerWidth <= 1024;
-      const padY = isCompact ? 64 : 16;
+      const padY = isCompact ? 64 : (document.fullscreenElement ? 48 : 16);
       const availW = Math.max(240, rect.width - padX);
       const availH = Math.max(240, rect.height - padY);
 
